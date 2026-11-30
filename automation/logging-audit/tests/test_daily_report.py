@@ -46,9 +46,12 @@ class DailyTests(unittest.TestCase):
                 self.assertEqual(path,'blocks/managed');state['text']=''.join(x['text']['content'] for x in payload['paragraph']['rich_text'])
                 return paragraph('managed',state['text'])
             return paragraph('managed',state['text'])
-        result=publish('test',MARKER+'\n새 요약','https://github.com/BCSDLab/KOIN-DATA-LOGGING/actions/runs/1',request)
+        detail_url='https://github.com/BCSDLab/KOIN_DATA_LOGGING/actions/runs/1#summary-2'
+        result=publish('test',MARKER+'\n새 요약',detail_url,request)
         self.assertTrue(result['readback_verified']);self.assertEqual(sum(c[0]=='PATCH' for c in calls),1)
         self.assertTrue(all(c[1]!='blocks/manual' for c in calls))
+        patch_payload=next(c[2] for c in calls if c[0]=='PATCH')
+        self.assertEqual(patch_payload['paragraph']['rich_text'][-1]['text']['link']['url'],detail_url)
 
     def test_missing_or_duplicate_marker_does_not_write(self):
         for n in (0,2):
