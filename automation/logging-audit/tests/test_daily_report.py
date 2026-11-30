@@ -1,5 +1,5 @@
 import unittest
-from daily_report import summary_text,publish,probe_write,MARKER,PAGE
+from daily_report import summary_text,publish,probe_write,update_summary_table,MARKER,PAGE,TABLE_HEADER
 
 
 def reports():
@@ -9,6 +9,41 @@ def reports():
 
 
 class DailyTests(unittest.TestCase):
+    def test_table_has_six_platforms_and_errors_are_not_counted_as_zero(self):
+        source=reports()
+        source['stage']['failure_type']='PermissionDenied'
+        rows=[]
+        text=summary_text(source,{'by_label':{}},rows)
+        self.assertEqual(len(rows),6)
+        self.assertEqual(rows[0],['Stage','iOS','—','—','—','—','조회 실패'])
+        self.assertEqual(rows[-1][:2],['Production','Web'])
+        self.assertNotIn('Stage Web :',text)
+
+    def test_creates_one_table_and_updates_only_changed_rows(self):
+        summary={'id':'managed','type':'paragraph'}
+        history={'id':'history','type':'heading_2'}
+        rows=[['Stage','iOS','0','0','0','0','잠정'] for _ in range(6)]
+        table={'id':'managed-table','type':'table','table':{'table_width':7}}
+        calls=[];saved=[]
+        def request(method,path,payload=None):
+            calls.append((method,path))
+            if path=='blocks/'+PAGE+'/children':
+                self.assertEqual(payload['after'],'managed')
+                saved.extend(dict(block,id=str(i)) for i,block in enumerate(payload['children'][0]['table']['children']))
+                return {'results':[table]}
+            if method=='GET':
+                self.assertEqual(path,'blocks/managed-table/children?page_size=100')
+                return {'results':saved}
+            row_id=int(path.split('/')[-1])
+            saved[row_id]['table_row']=payload['table_row']
+        self.assertEqual(update_summary_table(request,[summary,history],summary,rows),'managed-table')
+        self.assertEqual([x[0]['text']['content'] for x in saved[0]['table_row']['cells']],TABLE_HEADER)
+        calls.clear()
+        changed=[rows[0][:],*rows[1:]]
+        changed[0][2]='4'
+        update_summary_table(request,[summary,table,history],summary,changed)
+        self.assertEqual([call for call in calls if call[0]=='PATCH'],[('PATCH','blocks/1')])
+
     def test_write_probe_keeps_the_existing_text_and_does_not_collect(self):
         calls=[];paragraph={'id':'managed','type':'paragraph','paragraph':{'rich_text':[{'type':'text','text':{'content':MARKER+'\n기존 요약'},'plain_text':MARKER+'\n기존 요약'}]}}
         def request(method,path,payload=None):
