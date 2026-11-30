@@ -15,7 +15,7 @@ from koin_weekly_audit.github_source import GitHubSource
 from koin_weekly_audit.actions import summary_url
 from koin_weekly_audit.handoff import developer_handoff
 from koin_weekly_audit.source_value import audit_markdown
-from koin_weekly_audit.version_scope import targets_for, select_scope
+from koin_weekly_audit.version_scope import targets_for, select_scope, audit_newer_versions
 from koin_weekly_audit.environment_evidence import observations, compare_environments, value_collections
 from koin_weekly_audit.normalization import normalize_observation, normalization_summary
 
@@ -49,7 +49,7 @@ def custom_range(start_value, end_value, today=None):
     return start, end
 
 
-def audit(start, output, state, send=False, collector=None, query=fetch, sender=send_once, investigator=investigate, end=None, include_intraday=False):
+def audit(start, output, state, send=False, collector=None, query=fetch, sender=send_once, investigator=investigate, end=None, include_intraday=False, discover_versions=False):
     custom = end is not None
     end = end or start + timedelta(days=6)
     period_key = start.isoformat() + ('_to_' + end.isoformat() if custom else '')
@@ -88,14 +88,20 @@ def audit(start, output, state, send=False, collector=None, query=fetch, sender=
             try:
                 targets = targets_for(environment)
                 query_options = {'include_intraday': True} if include_intraday else {}
+                detect_versions = discover_versions and environment == 'production'
+                if detect_versions:
+                    query_options['include_first_seen'] = True
                 fetched = query(project, dataset, (start - timedelta(days=3)).isoformat(), end.isoformat(),
                                 max_bytes=int(os.getenv('AUDIT_MAX_BYTES', str(5 * 1024**3))), **query_options)
                 fetched = dict(fetched, rows=[normalize_observation(row) for row in fetched['rows']])
                 primary = [r for r in fetched['rows'] if start.strftime('%Y%m%d') <= r['event_date'] <= end.strftime('%Y%m%d')]
                 late = [r for r in fetched['rows'] if r['event_date'] < start.strftime('%Y%m%d')]
+                candidates = audit_newer_versions(catalog, primary, fetched['rows'], targets) if detect_versions else []
                 primary, version_scope = select_scope(primary, targets)
                 late, previous_scope = select_scope(late, targets)
                 report = compare(catalog, primary)
+                if detect_versions:
+                    report['version_candidates'] = candidates
                 report['version_scope'] = version_scope
                 report['normalization'] = normalization_summary(primary)
                 report['observed_evidence'] = observations(catalog, primary)

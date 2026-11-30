@@ -1,5 +1,5 @@
 import unittest
-from daily_report import summary_text,publish,probe_write,update_summary_table,MARKER,PAGE,TABLE_HEADER
+from daily_report import append_version_rows,summary_text,publish,probe_write,update_summary_table,MARKER,PAGE,TABLE_HEADER
 
 
 def reports():
@@ -34,6 +34,9 @@ class DailyTests(unittest.TestCase):
             if method=='GET':
                 self.assertEqual(path,'blocks/managed-table/children?page_size=100')
                 return {'results':saved}
+            if path=='blocks/managed-table/children':
+                saved.extend(dict(block,id=str(i)) for i,block in enumerate(payload['children'],start=len(saved)))
+                return {'results':saved[-2:]}
             row_id=int(path.split('/')[-1])
             saved[row_id]['table_row']=payload['table_row']
         self.assertEqual(update_summary_table(request,[summary,history],summary,rows),'managed-table')
@@ -43,6 +46,17 @@ class DailyTests(unittest.TestCase):
         changed[0][2]='4'
         update_summary_table(request,[summary,table,history],summary,changed)
         self.assertEqual([call for call in calls if call[0]=='PATCH'],[('PATCH','blocks/1')])
+        append_version_rows(changed, {'complete':True, 'version_candidates':[
+            dict(platform='ANDROID',app_version='5.2.5',first_seen_kst='2026-11-29T22:43:16+09:00',
+                 events=10,normal=2,mismatch=1,unobserved=3,outside=4)]})
+        self.assertEqual(changed[-2][-1],'새 버전 미관측')
+        self.assertEqual(changed[-1][1:6],['Android 5.2.5','2','1','3','4'])
+        calls.clear()
+        update_summary_table(request,[summary,table,history],summary,changed)
+        self.assertEqual([call for call in calls if call[0]=='PATCH'],[('PATCH','blocks/managed-table/children')])
+        calls.clear()
+        update_summary_table(request,[summary,table,history],summary,changed)
+        self.assertFalse(any(method=='PATCH' for method,_ in calls))
 
     def test_write_probe_keeps_the_existing_text_and_does_not_collect(self):
         calls=[];paragraph={'id':'managed','type':'paragraph','paragraph':{'rich_text':[{'type':'text','text':{'content':MARKER+'\n기존 요약'},'plain_text':MARKER+'\n기존 요약'}]}}
