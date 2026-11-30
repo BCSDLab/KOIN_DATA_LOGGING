@@ -2,6 +2,7 @@
 import json
 import re
 from collections import defaultdict
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 
@@ -43,3 +44,38 @@ def select_scope(rows, targets):
                  for (p, v, kind), g in sorted(groups.items())]
     return selected, dict(targets=dict(targets), reference=reference,
                           excluded_events=sum(g['events'] for g in reference))
+
+
+def audit_newer_versions(catalog, primary, all_rows, targets):
+    """Audit each newer Production version separately using the existing query results."""
+    from .contracts import compare
+    from .environment_evidence import value_collections
+
+    groups = defaultdict(list)
+    for row in primary:
+        platform, release = row.get('platform'), row.get('app_version')
+        parsed = version(release)
+        if platform in targets and parsed and parsed > version(targets[platform]):
+            groups[platform, release].append(row)
+    earliest = {}
+    for row in all_rows:
+        key = row.get('platform'), row.get('app_version')
+        ts = row.get('first_event_ts')
+        if key in groups and ts is not None:
+            earliest[key] = min(ts, earliest.get(key, ts))
+
+    candidates = []
+    for (platform, release), rows in sorted(groups.items(), key=lambda item: (item[0][0], version(item[0][1])), reverse=True):
+        expected = {label for label, contracts in catalog['by_label'].items()
+                    if any(platform in contract['platforms'] for contract in contracts)}
+        seen = {item['label'] for item in value_collections(catalog, rows)}
+        findings = compare(catalog, rows)['findings']
+        mismatch = {item['label'] for item in findings} & seen & expected
+        observed = earliest.get((platform, release))
+        kst = timezone(timedelta(hours=9))
+        candidates.append(dict(platform=platform, app_version=release, baseline=targets[platform],
+            first_seen_kst=datetime.fromtimestamp(observed / 1_000_000, kst).isoformat(timespec='seconds') if observed is not None else None,
+            events=sum(int(row['event_count']) for row in rows),
+            normal=len((seen & expected) - mismatch), mismatch=len(mismatch),
+            unobserved=len(expected - seen), outside=len(seen - expected), findings=findings))
+    return candidates

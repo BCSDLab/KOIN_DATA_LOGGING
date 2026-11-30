@@ -4,7 +4,8 @@ import unittest
 from datetime import date
 from pathlib import Path
 
-from koin_weekly_audit.version_scope import targets_for, select_scope, VersionScopeError
+from koin_weekly_audit.version_scope import audit_newer_versions, targets_for, select_scope, VersionScopeError
+from koin_weekly_audit.contracts import build_catalog
 from koin_weekly_audit.notify import slack_text, detail_markdown
 from run import audit
 from test_runner import Collector
@@ -17,6 +18,18 @@ def row(platform, version, count=1, day='20261118'):
 
 
 class VersionScopeTest(unittest.TestCase):
+    def test_newer_versions_are_audited_individually_with_lookback_for_first_seen(self):
+        baseline={'IOS':'5.2.9','ANDROID':'5.2.4'}
+        primary=[dict(row('IOS','5.2.10',3),first_event_ts=2_000_000),
+                 row('IOS','5.2.11',4),row('IOS','5.2.9',5),row('ANDROID','5.2.5',6)]
+        late=dict(row('IOS','5.2.10',23),first_event_ts=1_000_000)
+        catalog=build_catalog(Collector().collect()['pages'])
+        candidates=audit_newer_versions(catalog,primary,[late,*primary],baseline)
+        self.assertEqual([(r['platform'],r['app_version'],r['events'],r['outside']) for r in candidates],
+                         [('IOS','5.2.11',4,1),('IOS','5.2.10',3,1),('ANDROID','5.2.5',6,1)])
+        self.assertEqual(candidates[1]['first_seen_kst'],'1970-01-01T09:00:01+09:00')
+        self.assertNotIn('private@example.com',json.dumps(candidates))
+
     def test_mobile_exact_targets_and_web_unchanged(self):
         rows = [row('IOS','5.2.6'), row('IOS','5.2.5',2), row('IOS','5.3.0',3),
                 row('ANDROID','5.2.4'), row('ANDROID','4.9.9',4), row('WEB',None,5)]

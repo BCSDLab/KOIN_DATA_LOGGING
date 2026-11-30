@@ -125,10 +125,45 @@ def probe_write(token,request=None):
     return {'notion_write_verified':True,'content_unchanged':True,'bigquery_queried':False,'slack_sent':False}
 
 
+def append_version_rows(rows, production):
+    for platform, name in [('IOS','iOS'),('ANDROID','Android')]:
+        matches=[candidate for candidate in production.get('version_candidates',[]) if candidate['platform']==platform]
+        if not matches:
+            status='조회 실패' if production.get('failure_type') else '입력 대기' if not production.get('complete') else '새 버전 미관측'
+            rows.append(['Production · 후보',name,'—','—','—','—',status])
+            continue
+        candidate=matches[0]
+        first=candidate['first_seen_kst']
+        seen='최근 4일 첫 관측 '+first[5:16].replace('T',' ')+' KST' if first else '관측 시각 확인 불가'
+        extra=f' · 외 {len(matches)-1}개는 상세' if len(matches)>1 else ''
+        rows.append(['Production · 후보',name+' '+candidate['app_version'],
+            *[str(candidate[key]) for key in ('normal','mismatch','unobserved','outside')],
+            f"검수 로그 {candidate['events']:,}건 · {seen}{extra}"])
+
+
+def version_details(production):
+    lines=['## 운영 iOS·Android 새 버전 검수', '',
+           '기준 버전보다 높은 버전의 오늘 로그를 각각 검수합니다. 관측 시각은 조회한 최근 4일 범위에 해당합니다.', '']
+    candidates=production.get('version_candidates',[])
+    if not candidates:
+        lines.append('조회 실패' if production.get('failure_type') else
+                     '입력 대기' if not production.get('complete') else '새 버전 관측 없음')
+    for row in candidates:
+        lines += [f"### {row['platform']} {row['app_version']} (기준 {row['baseline']})", '',
+                  f"첫 관측 {row['first_seen_kst'] or '미확인'} · 검수 로그 {row['events']:,}건",
+                  f"정상 {row['normal']} · 불일치 {row['mismatch']} · 미관측 {row['unobserved']} · 명세 밖 {row['outside']}", '']
+        for finding in row['findings']:
+            label=finding.get('label','')
+            label=label if re.fullmatch(r'[A-Za-z0-9_ ()-]{1,180}',label) else '라벨 형식 확인 필요'
+            lines.append(f"- `{label}` · {REASONS.get(finding['reason'],'확인 필요')} · {finding['platform_counts'].get(row['platform'],0)}건")
+        lines.append('')
+    return '\n'.join(lines)
+
+
 def update_summary_table(call, page_blocks, summary, rows):
     """Only the table immediately after the managed paragraph belongs to the daily summary."""
     expected=[TABLE_HEADER,*rows]
-    if len(rows)!=6 or any(len(row)!=len(TABLE_HEADER) for row in rows):
+    if len(rows) not in (6,8) or any(len(row)!=len(TABLE_HEADER) for row in rows):
         raise ValueError('Invalid daily report table dimensions')
 
     def cells(row):
@@ -137,7 +172,7 @@ def update_summary_table(call, page_blocks, summary, rows):
     def read_rows(table):
         page=call('GET','blocks/'+table['id']+'/children?page_size=100')
         blocks=page['results']
-        if page.get('has_more') or len(blocks)!=len(expected) or any(b['type']!='table_row' for b in blocks):
+        if page.get('has_more') or len(blocks) not in (7,len(expected)) or any(b['type']!='table_row' for b in blocks):
             raise RuntimeError('Unexpected daily report table rows')
         values=[[''.join(t.get('plain_text',t.get('text',{}).get('content','')) for t in cell)
                  for cell in b['table_row']['cells']] for b in blocks]
@@ -149,6 +184,9 @@ def update_summary_table(call, page_blocks, summary, rows):
         blocks,old=read_rows(table)
         if old[0]!=TABLE_HEADER or table['table']['table_width']!=len(TABLE_HEADER):
             raise RuntimeError('Table after daily summary has an unexpected header')
+        if len(old)<len(expected):
+            call('PATCH','blocks/'+table['id']+'/children',{'children':[
+                {'type':'table_row','table_row':{'cells':cells(row)}} for row in expected[len(old):]]})
         for block,before,after in zip(blocks[1:],old[1:],rows):
             if before!=after:
                 call('PATCH','blocks/'+block['id'],{'table_row':{'cells':cells(after)}})
@@ -207,13 +245,14 @@ def main():
         if page.get('id','').replace('-','')!=PAGE:raise RuntimeError('Unexpected report page')
         print(json.dumps({'notion_report_access':True,'writes':False,'slack_sent':False}));return
     # send is explicitly false and no webhook is needed by this entry point.
-    reports=audit(start,args.output,'.audit-state/daily',send=False,end=today,include_intraday=True)
+    reports=audit(start,args.output,'.audit-state/daily',send=False,end=today,include_intraday=True,discover_versions=True)
     if os.getenv('GITHUB_STEP_SUMMARY'):
-        Path(os.environ['GITHUB_STEP_SUMMARY']).write_text(detail_markdown(reports),encoding='utf8')
+        Path(os.environ['GITHUB_STEP_SUMMARY']).write_text(version_details(reports['production'])+'\n\n'+detail_markdown(reports),encoding='utf8')
     folder=Path(args.output)/(start.isoformat()+'_to_'+today.isoformat())
     catalog=json.loads((folder/'contract-snapshot.json').read_text(encoding='utf8')) if (folder/'contract-snapshot.json').is_file() else {'by_label':{}}
     rows=[]
     text=summary_text(reports,catalog,rows);(folder/'notion-summary.txt').write_text(text,encoding='utf8')
+    append_version_rows(rows,reports['production'])
     (folder/'notion-table.json').write_text(json.dumps([TABLE_HEADER,*rows],ensure_ascii=False),encoding='utf8')
     detail=next((r.get('detail_url') for r in reports.values() if r.get('detail_url')),'')
     if args.publish:

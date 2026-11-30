@@ -2,7 +2,7 @@ import re
 from datetime import date, timedelta, datetime, timezone
 
 
-def build_query(project, dataset, intraday_date=None):
+def build_query(project, dataset, intraday_date=None, *, include_first_seen=False):
     if not re.fullmatch(r'[a-z][a-z0-9-]+', project) or not re.fullmatch(r'[A-Za-z0-9_]+', dataset):
         raise ValueError('Invalid BigQuery identifier')
     if intraday_date is not None and not re.fullmatch(r'[0-9]{8}', intraday_date):
@@ -12,8 +12,10 @@ def build_query(project, dataset, intraday_date=None):
         suffix_filter = "(" + suffix_filter + " OR _TABLE_SUFFIX = 'intraday_" + intraday_date + "')"
     def param(key):
         return "(SELECT ANY_VALUE(COALESCE(p.value.string_value, CAST(p.value.int_value AS STRING), CAST(p.value.double_value AS STRING), CAST(p.value.float_value AS STRING))) FROM UNNEST(event_params) p WHERE p.key='" + key + "')"
+    timestamp = 'event_timestamp, ' if include_first_seen else ''
+    grouped_fields = '* EXCEPT(event_timestamp), MIN(event_timestamp) AS first_event_ts' if include_first_seen else '*'
     return f"""WITH events AS (
-      SELECT event_date, platform, stream_id, app_info.version AS app_version, event_name,
+      SELECT {timestamp}event_date, platform, stream_id, app_info.version AS app_version, event_name,
         {param('event_label')} AS event_label,
         EXISTS(SELECT 1 FROM UNNEST(event_params) p WHERE p.key='event_label') AS event_label_parameter_present,
         {param('screen_view')} AS screen_view,
@@ -27,10 +29,10 @@ def build_query(project, dataset, intraday_date=None):
           OR (platform = 'ANDROID' AND (event_name IN ('DA1_debug','DA2_debug') OR UPPER(event_name) IN ('CAMPUS_DEBUG','BUSINESS_DEBUG','USER_DEBUG')))
           OR EXISTS(SELECT 1 FROM UNNEST(event_params) p WHERE p.key='event_label'))
     )
-    SELECT *, COUNT(*) AS event_count FROM events GROUP BY ALL"""
+    SELECT {grouped_fields}, COUNT(*) AS event_count FROM events GROUP BY ALL"""
 
 
-def fetch(project, dataset, start, end, max_bytes=5 * 1024**3, include_intraday=False):
+def fetch(project, dataset, start, end, max_bytes=5 * 1024**3, include_intraday=False, include_first_seen=False):
     from google.cloud import bigquery
     client = bigquery.Client(project=project)
     # Missing daily tables must never be reported as zero traffic / success.
@@ -50,7 +52,7 @@ def fetch(project, dataset, start, end, max_bytes=5 * 1024**3, include_intraday=
         query_parameters=[bigquery.ScalarQueryParameter('start_suffix', 'STRING', start.replace('-', '')),
                           bigquery.ScalarQueryParameter('end_suffix', 'STRING', end.replace('-', ''))],
         maximum_bytes_billed=max_bytes, use_legacy_sql=False)
-    job = client.query(build_query(project, dataset, intraday_date), job_config=config)
+    job = client.query(build_query(project, dataset, intraday_date, include_first_seen=include_first_seen), job_config=config)
     observations = []
     for row in job.result(timeout=600):
         observations.append(dict(row))
