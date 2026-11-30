@@ -796,6 +796,51 @@
           "28876784-88f3-4e70-afd5-0d905b213893"
         ]
       }
+    },
+    {
+      "source": {
+        "id": "5180221954bc83b38d658175c3fb3481",
+        "title": "2-10 뒤로가기 클릭 (모바일)",
+        "service": "복덕방",
+        "url": "https://app.notion.com/p/5180221954bc83b38d658175c3fb3481",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/5180221954bc83b38d658175c3fb3481",
+          "상태": "로깅 필요",
+          "생성일": "2026-11-23T13:39:05.856Z",
+          "이벤트 이름": "2-10 뒤로가기 클릭 (모바일)"
+        },
+        "original_body": "상태: 명세 초안 · 사용자 제공 모바일 디자인 기준. 실제 플랫폼별 구현·배포·수집 미확인.\n\n## 새 로깅 (26.11.17)\n\n- 설명: 복덕방 목록·검색·매물 상세 화면에서 뒤로가기 버튼을 누를 때 클릭 1회당 기록한다. 화면에 관계없이 동일한 event\\_label을 사용하고, 클릭이 발생한 출발 화면은 source\\_screen으로 구분한다.\n- screen\\_view: <code>room_common</code>\n- event\\_name: <code>DA1</code>\n- event\\_label: <code>real_estate__room_common__navigation__back__click</code>\n- value: 뒤로가기\n- event\\_category: <code>click</code>\n- 웹에서는 모바일 복덕방 목록·검색·매물 상세 화면의 헤더 뒤로가기 화살표를 누를 때 기록한다. 브라우저 자체 뒤로가기, 스와이프, PC 웹은 적용 범위에서 제외한다.\n\n### 참고사진\n\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n<image source=\"notion-file-block://b6f02219-54bc-82c0-ae77-017b9cbfab8e/7140b200-21d5-4b7b-8b69-83cfb1c92d1d?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=mobile_map_back_20261117.png\">\n모바일 — 빨간 네모 = 해당 클릭 위치. 사용자 제공 모바일 디자인을 편집한 참고사진이며 iOS·Android별 SDK 구현·배포·실수집 검증 사진은 아니다.\n</image>",
+        "last_edited_at": "2026-11-30T05:10:31.035Z"
+      },
+      "manifest": {
+        "notion_id": "5180221954bc83b38d658175c3fb3481",
+        "title": "2-10 뒤로가기 클릭 (모바일)",
+        "service": "복덕방",
+        "path": "event-log/02-복덕방/2-10-뒤로가기-클릭-(모바일).md",
+        "notion_url": "https://app.notion.com/p/5180221954bc83b38d658175c3fb3481",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "로깅 필요",
+        "source_last_edited_at": "2026-11-30T05:10:31.035Z",
+        "source_body_sha256": "5b05e61fe66cce61be444cee433fa23d29300ddd294eb1f08b62319ab9633ffa",
+        "output_sha256": "dfe89c4f32496c3d7143539d3c23df083187aca4e12b1298f67fe7d2ec9c34a7",
+        "image_ids": [
+          "7140b200-21d5-4b7b-8b69-83cfb1c92d1d"
+        ]
+      }
     }
   ]
 }
