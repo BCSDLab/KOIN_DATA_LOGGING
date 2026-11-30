@@ -3,6 +3,7 @@ import argparse
 import json
 import os
 import re
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -14,6 +15,7 @@ from koin_weekly_audit.notify import detail_markdown
 
 PAGE = '4230221954bc815fa3e0e2323d99ff8c'
 MARKER = '오늘의 로깅 검수'
+TABLE_HEADER = ['환경', '플랫폼', '정상', '불일치', '미관측', '명세 밖', '검수 상태']
 REASONS = {'value_missing':'value 누락', 'fixed_value_mismatch':'고정 value 불일치',
            'enum_value_mismatch':'허용 value 불일치', 'event_name_mismatch':'event_name 불일치',
            'event_category_mismatch':'category 불일치', 'screen_view_mismatch':'화면 불일치',
@@ -22,15 +24,16 @@ REASONS = {'value_missing':'value 누락', 'fixed_value_mismatch':'고정 value 
            'specification_conflict':'명세 확인 필요', 'platform_mismatch':'미지원 플랫폼'}
 
 
-def summary_text(reports, catalog):
+def summary_text(reports, catalog, table_rows=None):
     """Count unique labels; never add overlapping field-failure counts."""
     periods = {(r['start'],r['end']) for r in reports.values()}
     if len(periods)!=1 or set(reports)!={'stage','production'}:
         raise ValueError('Both environments and one period are required')
     start,end=next(iter(periods))
     lines=[MARKER, (f'{end} 하루 기준' if start==end else f'{start} ~ {end}')+' · 오늘 수집은 잠정',
-           '갱신: '+max(r['as_of_kst'] for r in reports.values()),
-           '플랫폼별 수집 상태']
+           '갱신: '+max(r['as_of_kst'] for r in reports.values())]
+    if table_rows is None:
+        lines.append('플랫폼별 수집 상태')
     priorities=[]
     for env,name in [('stage','Stage'),('production','Production')]:
         r=reports[env]
@@ -42,10 +45,18 @@ def summary_text(reports, catalog):
             bad={f['label'] for f in findings}&supported&seen
             counts=[len((seen&supported)-bad),len(bad),len(supported-seen),len(seen-supported)]
             version=r.get('version_scope',{}).get('targets',{}).get(platform,'')
+            display_platform=' '.join(filter(None,(short,version)))
             if r.get('failure_type'):
-                lines.append(f'{name} {short} {version}: 조회 실패 · 기존 상세를 정상으로 간주하지 않음')
+                if table_rows is None:
+                    lines.append(f'{name} {short} {version}: 조회 실패 · 기존 상세를 정상으로 간주하지 않음')
+                else:
+                    table_rows.append([name,display_platform,'—','—','—','—','조회 실패'])
                 continue
-            lines.append(f'{name} {short} {version}: 불일치 {counts[1]} · 미관측 {counts[2]} · 명세 밖 {counts[3]} · 정상 {counts[0]} · '+status)
+            if table_rows is None:
+                lines.append(f'{name} {short} {version}: 불일치 {counts[1]} · 미관측 {counts[2]} · 명세 밖 {counts[3]} · 정상 {counts[0]} · '+status)
+            else:
+                table_rows.append([name,display_platform,*map(str,counts),status])
+                continue
             for f in findings:
                 label=f.get('label') or '(라벨 없음)'
                 if not re.fullmatch(r'[A-Za-z0-9_ ()-]{1,180}',label):label='라벨 형식 확인 필요'
@@ -63,6 +74,8 @@ def summary_text(reports, catalog):
                     action=REASONS.get(f['reason'],'파라미터 확인')+(' '+shown if shown else '')+(' → '+target if target else '')
                 tier=0 if f['reason'] in ('value_missing','fixed_value_mismatch','enum_value_mismatch','event_name_mismatch','event_category_mismatch','screen_view_mismatch') and not label.startswith('cafeteria__dining__') else 1
                 priorities.append((tier,f.get('platform_counts',{}).get(platform,0),env,platform,label,action,title))
+    if table_rows is not None:
+        return '\n'.join(lines)
     lines+=['','우선 확인']
     used=set()
     for tier,count,env,p,label,reason,title in sorted(priorities,key=lambda x:(x[0],-x[1],x[2:])):
@@ -79,11 +92,16 @@ def notion_request(token,method,path,payload=None):
     req=urllib.request.Request('https://api.notion.com/v1/'+path,method=method,
         headers={'Authorization':'Bearer '+token,'Notion-Version':'2025-09-03','Content-Type':'application/json'},
         data=None if payload is None else json.dumps(payload).encode('utf8'))
-    try:
-        with urllib.request.urlopen(req,timeout=40) as response:return json.load(response)
-    except urllib.error.HTTPError as exc:
-        raise RuntimeError('Notion HTTP '+str(exc.code)+'; report page access/write capability required') from None
-    except (OSError,ValueError):raise RuntimeError('Notion request failed; check report before retrying') from None
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req,timeout=40) as response:return json.load(response)
+        except urllib.error.HTTPError as exc:
+            if exc.code==429 and attempt<3:
+                delay=exc.headers.get('Retry-After','1')
+                time.sleep(min(10,int(delay)) if delay.isdigit() else 1)
+                continue
+            raise RuntimeError('Notion HTTP '+str(exc.code)+'; check report access and API response') from None
+        except (OSError,ValueError):raise RuntimeError('Notion request failed; check report before retrying') from None
 
 
 def plain(block):
@@ -107,8 +125,47 @@ def probe_write(token,request=None):
     return {'notion_write_verified':True,'content_unchanged':True,'bigquery_queried':False,'slack_sent':False}
 
 
-def publish(token,text,detail_url,request=None):
-    """Never recurse, append/delete blocks, or touch checklists and history."""
+def update_summary_table(call, page_blocks, summary, rows):
+    """Only the table immediately after the managed paragraph belongs to the daily summary."""
+    expected=[TABLE_HEADER,*rows]
+    if len(rows)!=6 or any(len(row)!=len(TABLE_HEADER) for row in rows):
+        raise ValueError('Invalid daily report table dimensions')
+
+    def cells(row):
+        return [[{'type':'text','text':{'content':value}}] for value in row]
+
+    def read_rows(table):
+        page=call('GET','blocks/'+table['id']+'/children?page_size=100')
+        blocks=page['results']
+        if page.get('has_more') or len(blocks)!=len(expected) or any(b['type']!='table_row' for b in blocks):
+            raise RuntimeError('Unexpected daily report table rows')
+        values=[[''.join(t.get('plain_text',t.get('text',{}).get('content','')) for t in cell)
+                 for cell in b['table_row']['cells']] for b in blocks]
+        return blocks,values
+
+    following=page_blocks[page_blocks.index(summary)+1:]
+    if following and following[0]['type']=='table':
+        table=following[0]
+        blocks,old=read_rows(table)
+        if old[0]!=TABLE_HEADER or table['table']['table_width']!=len(TABLE_HEADER):
+            raise RuntimeError('Table after daily summary has an unexpected header')
+        for block,before,after in zip(blocks[1:],old[1:],rows):
+            if before!=after:
+                call('PATCH','blocks/'+block['id'],{'table_row':{'cells':cells(after)}})
+    else:
+        body={'type':'table','table':{'table_width':len(TABLE_HEADER),
+              'has_column_header':True,'has_row_header':False,'children':[
+                  {'type':'table_row','table_row':{'cells':cells(row)}} for row in expected]}}
+        result=call('PATCH','blocks/'+PAGE+'/children',{'after':summary['id'],'children':[body]})
+        table,=result['results']
+    _,saved=read_rows(table)
+    if saved!=expected:
+        raise RuntimeError('Notion daily table readback mismatch')
+    return table['id']
+
+
+def publish(token,text,detail_url,request=None,*,table_rows=None):
+    """Update the managed summary and its table while preserving historical blocks."""
     if not token:raise RuntimeError('Notion report token missing')
     if not text.startswith(MARKER+'\n'):raise ValueError('Summary marker missing')
     if not re.fullmatch(r'https://github.com/BCSDLab/(?:KOIN_DATA_LOGGING|KOIN-DATA-LOGGING)/actions/runs/\d+(?:#summary-\d+)?',detail_url):
@@ -125,13 +182,14 @@ def publish(token,text,detail_url,request=None):
         seen.add(cursor)
     matches=[b for b in blocks if b.get('type')=='paragraph' and plain(b).splitlines()[0:1]==[MARKER]]
     if len(matches)!=1:raise RuntimeError('Expected exactly one managed summary paragraph')
+    table_id=update_summary_table(call,blocks,matches[0],table_rows) if table_rows is not None else None
     rich=[{'type':'text','text':{'content':text[i:i+1800]}} for i in range(0,len(text),1800)]
     rich.append({'type':'text','text':{'content':'\n상세 결과 보기','link':{'url':detail_url}}})
     payload={'paragraph':{'rich_text':rich}}
     block_id=matches[0]['id'];call('PATCH','blocks/'+block_id,payload)
     final=call('GET','blocks/'+block_id)
     if plain(final)!=text+'\n상세 결과 보기':raise RuntimeError('Notion summary readback mismatch')
-    return {'page_id':PAGE,'block_id':block_id,'readback_verified':True}
+    return {'page_id':PAGE,'block_id':block_id,'table_id':table_id,'readback_verified':True}
 
 
 def main():
@@ -154,10 +212,12 @@ def main():
         Path(os.environ['GITHUB_STEP_SUMMARY']).write_text(detail_markdown(reports),encoding='utf8')
     folder=Path(args.output)/(start.isoformat()+'_to_'+today.isoformat())
     catalog=json.loads((folder/'contract-snapshot.json').read_text(encoding='utf8')) if (folder/'contract-snapshot.json').is_file() else {'by_label':{}}
-    text=summary_text(reports,catalog);(folder/'notion-summary.txt').write_text(text,encoding='utf8')
+    rows=[]
+    text=summary_text(reports,catalog,rows);(folder/'notion-summary.txt').write_text(text,encoding='utf8')
+    (folder/'notion-table.json').write_text(json.dumps([TABLE_HEADER,*rows],ensure_ascii=False),encoding='utf8')
     detail=next((r.get('detail_url') for r in reports.values() if r.get('detail_url')),'')
     if args.publish:
-        receipt=publish(os.getenv('NOTION_REPORT_TOKEN',''),text,detail)
+        receipt=publish(os.getenv('NOTION_REPORT_TOKEN',''),text,detail,table_rows=rows)
         (folder/'notion-publish.json').write_text(json.dumps(receipt),encoding='utf8')
     print(json.dumps({'daily_summary_written':True,'notion_published':args.publish,'slack_sent':False}))
     if any(r.get('failure_type') for r in reports.values()):raise SystemExit(1)
