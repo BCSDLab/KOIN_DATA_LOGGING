@@ -47,7 +47,7 @@ def select_scope(rows, targets):
 
 
 def audit_newer_versions(catalog, primary, all_rows, targets):
-    """Audit each newer Production version separately using the existing query results."""
+    """Audit each newer version separately using the environment's existing query results."""
     from .contracts import compare
     from .environment_evidence import value_collections
 

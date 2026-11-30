@@ -5,6 +5,7 @@ from pathlib import Path
 from unittest.mock import patch
 from run import audit
 from koin_weekly_audit.notify import detail_markdown
+from koin_weekly_audit.version_scope import targets_for
 
 
 class SyntheticSource:
@@ -21,9 +22,10 @@ class SyntheticSource:
 def synthetic_query(project, *args, **kwargs):
     common = dict(event_date='20261118', event_name='DA1', event_label='demo__screen__button__click',
                   screen_view='screen', event_category='click', value='확인', value_parameter_present=True)
-    rows = [dict(common, platform='ANDROID', app_version='5.2.4', event_count=2,
+    targets = targets_for('stage' if project.startswith('koin-stage') else 'production')
+    rows = [dict(common, platform='ANDROID', app_version=targets['ANDROID'], event_count=2,
                  event_name='DA2_debug', event_label=common['event_label'] + ' (debug)', event_category='click_debug'),
-            dict(common, platform='IOS', app_version='5.2.6' if project.startswith('koin-stage') else '5.2.5',
+            dict(common, platform='IOS', app_version=targets['IOS'],
                  event_count=3, value=None),
             dict(common, platform='WEB', app_version=None, event_count=4, event_label='unknown__screen__button__click')]
     return dict(rows=rows, complete=True, missing_daily_tables=[])
