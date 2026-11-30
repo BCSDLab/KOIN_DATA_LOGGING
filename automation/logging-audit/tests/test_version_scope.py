@@ -58,7 +58,7 @@ class VersionScopeTest(unittest.TestCase):
             seen.append((report['environment'],rows))
             return dict(status='completed')
         rows=[row('IOS','5.2.6'),row('IOS','5.2.5',2),row('IOS','5.3.0',3),
-              row('ANDROID','5.2.4',4),row('ANDROID','5.2.3',5),row('WEB',None,6),
+              row('ANDROID',targets_for('stage')['ANDROID'],4),row('ANDROID','4.9.9',5),row('WEB',None,6),
               row('IOS','4.7.0',7,'20261114')]
         with tempfile.TemporaryDirectory() as folder:
             reports=audit(date(2026,11,16),folder,folder+'/state',collector=Collector(),

@@ -1,5 +1,5 @@
 import unittest
-from daily_report import append_version_rows,summary_text,publish,probe_write,update_summary_table,MARKER,PAGE,TABLE_HEADER
+from daily_report import version_rows,summary_text,publish,probe_write,update_summary_table,MARKER,PAGE,TABLE_HEADER
 
 
 def reports():
@@ -46,11 +46,15 @@ class DailyTests(unittest.TestCase):
         changed[0][2]='4'
         update_summary_table(request,[summary,table,history],summary,changed)
         self.assertEqual([call for call in calls if call[0]=='PATCH'],[('PATCH','blocks/1')])
-        append_version_rows(changed, {'complete':True, 'version_candidates':[
+        changed.extend(version_rows({'complete':True, 'version_candidates':[
             dict(platform='ANDROID',app_version='5.2.5',first_seen_kst='2026-11-29T22:43:16+09:00',
-                 events=10,normal=2,mismatch=1,unobserved=3,outside=4)]})
+                 events=10,normal=2,mismatch=1,unobserved=3,outside=4)]},'Production'))
         self.assertEqual(changed[-2][-1],'새 버전 미관측')
         self.assertEqual(changed[-1][1:6],['Android 5.2.5','2','1','3','4'])
+        calls.clear()
+        update_summary_table(request,[summary,table,history],summary,changed)
+        self.assertEqual([call for call in calls if call[0]=='PATCH'],[('PATCH','blocks/managed-table/children')])
+        changed.extend(version_rows({'complete':True},'Stage'))
         calls.clear()
         update_summary_table(request,[summary,table,history],summary,changed)
         self.assertEqual([call for call in calls if call[0]=='PATCH'],[('PATCH','blocks/managed-table/children')])
