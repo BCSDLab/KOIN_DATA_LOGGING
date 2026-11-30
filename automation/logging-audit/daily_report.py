@@ -111,7 +111,7 @@ def publish(token,text,detail_url,request=None):
     """Never recurse, append/delete blocks, or touch checklists and history."""
     if not token:raise RuntimeError('Notion report token missing')
     if not text.startswith(MARKER+'\n'):raise ValueError('Summary marker missing')
-    if not re.fullmatch(r'https://github.com/BCSDLab/KOIN-DATA-LOGGING/actions/runs/\d+(?:#summary-\d+)?',detail_url):
+    if not re.fullmatch(r'https://github.com/BCSDLab/(?:KOIN_DATA_LOGGING|KOIN-DATA-LOGGING)/actions/runs/\d+(?:#summary-\d+)?',detail_url):
         raise ValueError('Invalid detail URL')
     call=request or (lambda method,path,payload=None:notion_request(token,method,path,payload))
     blocks=[];cursor=None;seen=set()
