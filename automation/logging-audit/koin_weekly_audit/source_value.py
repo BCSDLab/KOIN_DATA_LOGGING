@@ -48,8 +48,10 @@ def audit_markdown(coverage):
              'GitHub 고정 커밋의 모든 문서를 기록합니다. 새 로깅 구간의 value 원문을 규칙 해석과 별도로 보존합니다. 과거/레거시와 미해석 문서는 현행 계약으로 자동 간주하지 않습니다.', '']
     for row in coverage:
         lines += ['## ' + html.escape(row['title']), '', '[원문](' + row['url'] + ') · 파싱 상태: ' + row['status'], '']
+        if row.get('reason'):
+            lines += [row['reason'], '']
         if not row.get('value_source'):
-            lines += ['새 로깅 구간의 value 표기를 추출하지 못함 — 원문 구조·현행 여부 확인 필요', '']
+            lines += [('현행 계약의 value 표기 미확인' if row['status'] == 'parsed' else '독립 현행 value 검사 대상 없음'), '']
         for source in row.get('value_source', []):
             lines += ['[원문 ' + str(source['line']) + '행](' + source['url'] + ')', '', '<pre>' + html.escape(source['raw_text']) + '</pre>', '']
     return '\n'.join(lines)

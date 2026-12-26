@@ -30,6 +30,17 @@ class VersionScopeTest(unittest.TestCase):
         self.assertEqual(candidates[1]['first_seen_kst'],'1970-01-01T09:00:01+09:00')
         self.assertNotIn('private@example.com',json.dumps(candidates))
 
+    def test_newer_version_fields_are_in_weekly_developer_handoff(self):
+        rows = [row('IOS', '5.2.6', 7)]
+        with tempfile.TemporaryDirectory() as folder:
+            reports = audit(date(2026, 11, 16), folder, folder + '/state', collector=Collector(),
+                            query=lambda *a, **kw: dict(rows=rows, complete=True, missing_daily_tables=[]),
+                            discover_versions=True)
+        detail = detail_markdown(reports)
+        self.assertIn('상위 관측 버전 IOS 5.2.6', detail)
+        self.assertIn('unregistered_5.2.6', detail)
+        self.assertIn('5.2.6 상위 관측 버전: 7건 별도 검수', slack_text('production', '2026-11-16', '2026-11-22', reports['production']))
+
     def test_mobile_exact_targets_and_web_unchanged(self):
         rows = [row('IOS','5.2.6'), row('IOS','5.2.5',2), row('IOS','5.3.0',3),
                 row('ANDROID','5.2.4'), row('ANDROID','4.9.9',4), row('WEB',None,5)]

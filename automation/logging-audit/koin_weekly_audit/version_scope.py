@@ -69,13 +69,16 @@ def audit_newer_versions(catalog, primary, all_rows, targets):
         expected = {label for label, contracts in catalog['by_label'].items()
                     if any(platform in contract['platforms'] for contract in contracts)}
         seen = {item['label'] for item in value_collections(catalog, rows)}
-        findings = compare(catalog, rows)['findings']
+        result = compare(catalog, rows)
+        findings = result['findings']
         mismatch = {item['label'] for item in findings} & seen & expected
         observed = earliest.get((platform, release))
         kst = timezone(timedelta(hours=9))
         candidates.append(dict(platform=platform, app_version=release, baseline=targets[platform],
             first_seen_kst=datetime.fromtimestamp(observed / 1_000_000, kst).isoformat(timespec='seconds') if observed is not None else None,
-            events=sum(int(row['event_count']) for row in rows),
+            events=sum(int(row['event_count']) for row in rows), observed_labels=result['observed_labels'],
+            platform_summary=result['platform_summary'],
+            unobserved_platform_contracts=result['unobserved_platform_contracts'],
             normal=len((seen & expected) - mismatch), mismatch=len(mismatch),
             unobserved=len(expected - seen), outside=len(seen - expected), findings=findings))
     return candidates

@@ -54,6 +54,11 @@ def notification_sections(report):
         else:
             labels = list(dict.fromkeys(f['label'] for f in findings))
             lines.append(f'{name}: 이상·확인 필요 {len(labels)}개 label')
+    for candidate in report.get('version_candidates', []):
+        labels = {f['label'] for f in candidate['findings']}
+        name = dict(PLATFORM_NAMES).get(candidate['platform'], candidate['platform'])
+        lines.append(name + ' ' + candidate['app_version'] + ' 상위 관측 버전: ' + str(candidate['events']) +
+                     '건 별도 검수 · 확인 ' + str(len(labels)) + '개 label · 배포 여부 미확정')
     return lines
 
 
@@ -108,6 +113,11 @@ def detail_markdown(reports):
             lines += ['**' + safe(report['start']) + ' ~ ' + safe(report['end']) + ' · 당일 수집 진행 중 · 조회 시점: ' + safe(report.get('as_of_kst')) + '**', '']
             break
     lines += ['## 문제 로그 바로가기', '', '[Stage · Prod 실제 수집 비교](#user-content-audit-environments) · [개발자 전달용 상세](#user-content-developer-handoff)', '']
+    for env, report in reports.items():
+        coverage = report.get('coverage', {}).get('document_classification')
+        if coverage:
+            lines += ['문서 검수 범위 (' + env + '): ' + str(coverage['accounted_documents']) + '/' + str(coverage['total_documents']) +
+                      '개 분류 · 현행 추출 확인 필요 ' + str(coverage['review_required']) + '개. 전체 목록은 document-coverage.md에 보존합니다.', '']
     for env, report in reports.items():
         title = 'Stage' if env == 'stage' else 'Prod'
         links = ['[' + name + ' (' + str(len(platform_findings(report, platform))) + '개 항목)](#user-content-audit-' + env + '-' + platform.lower() + ')' for platform, name in PLATFORM_NAMES]

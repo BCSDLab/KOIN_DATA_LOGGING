@@ -20,15 +20,17 @@ def developer_handoff(reports, reasons=None):
     lines = ['<a name="developer-handoff"></a>', '', '# 개발자 전달용 상세', '',
              '실제 수집 근거에 따른 필드별 확인 목록입니다. 같은 로그의 여러 필드 오류는 각각 기록하며 건수를 중복 합산하지 않습니다. 명세 미확정은 SDK 오류 확정과 구분합니다.', '']
     for env, report in reports.items():
-        lines += ['## ' + ('Stage' if env == 'stage' else 'Prod'), '',
+        lines += ['## ' + report.get('scope_title', 'Stage' if env == 'stage' else 'Prod'), '',
             '기간: ' + report['start'] + ' ~ ' + report['end'],
             '명세 커밋: ' + text(report.get('source_revision') or '미확인'),
             'BigQuery 조회 job: ' + text(report.get('query_job_id') or '미확인'), '']
         if not report.get('complete'):
             lines += ['조회/명세 수집 불완전 — 정상 판정 불가', '']
         for platform, name in (('IOS','iOS'),('ANDROID','Android'),('WEB','Web')):
+            if report.get('audit_platforms') and platform not in report['audit_platforms']:
+                continue
             target = report.get('version_scope', {}).get('targets', {}).get(platform)
-            lines += ['<a name="audit-' + env + '-' + platform.lower() + '"></a>', '', '### ' + name + (' ' + target if target else ''), '']
+            lines += ['<a name="audit-' + env + '-' + platform.lower() + report.get('anchor_suffix', '') + '"></a>', '', '### ' + name + (' ' + target if target else ''), '']
             findings = [f for f in report.get('findings', []) if platform in f.get('platforms', [])]
             if not findings:
                 stats = report.get('platform_summary', {}).get(platform, {})
@@ -86,4 +88,12 @@ def developer_handoff(reports, reasons=None):
                     urls = [u for u in f.get('specification_urls', []) if u.startswith('https://github.com/BCSDLab/KOIN-DATA-LOGGING/')]
                     lines += ['- 명세: ' + (' · '.join('[원문 명세](' + u + ')' for u in urls) or '등록된 명세 없음 — 계약 등록 또는 SDK label 확인 필요'), '']
                 lines += ['</details>', '']
+        for candidate in report.get('version_candidates', []):
+            platform, release = candidate['platform'], candidate['app_version']
+            newer = dict(candidate, audit_platforms=[platform],
+                         scope_title=('Stage' if env == 'stage' else 'Prod') + ' · 상위 관측 버전 ' + platform + ' ' + release + ' · 배포 여부 미확정',
+                         version_scope=dict(targets={platform: release}),
+                         anchor_suffix='-observed-' + release.replace('.', '-'))
+            lines += ['', '기준 버전보다 높은 관측 버전을 별도로 전수 비교합니다. 수집 사실만으로 정식 배포 버전으로 승격하지 않습니다.', '',
+                      developer_handoff({env: newer}, reasons)]
     return '\n'.join(lines)

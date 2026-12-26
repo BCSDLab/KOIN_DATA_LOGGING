@@ -18,6 +18,7 @@ from koin_weekly_audit.source_value import audit_markdown
 from koin_weekly_audit.version_scope import targets_for, select_scope, audit_newer_versions
 from koin_weekly_audit.environment_evidence import observations, compare_environments, value_collections
 from koin_weekly_audit.normalization import normalize_observation, normalization_summary
+from koin_weekly_audit.coverage import summarize_coverage, coverage_markdown
 
 ROOT = 'f820221954bc82cfbe7e813b975c5be1'
 SOURCES = {'stage': ('koin-stage-438512', 'analytics_427218788'),
@@ -64,6 +65,11 @@ def audit(start, output, state, send=False, collector=None, query=fetch, sender=
         if not source.get('complete') or len(source['databases']) < 21 or source['row_count'] < 700:
             raise IncompleteSource('Source completeness check failed')
         catalog = build_catalog(source['pages'])
+        document_coverage = summarize_coverage(catalog['coverage'])
+        (output / 'document-coverage.json').write_text(json.dumps(catalog['coverage'], ensure_ascii=False, indent=2), encoding='utf8')
+        (output / 'document-coverage.md').write_text(coverage_markdown(catalog['coverage']), encoding='utf8')
+        if not document_coverage['complete']:
+            raise IncompleteSource('Current specification fields were not parsed', code='github_current_contract_unparsed')
         if not catalog['by_label']:
             raise IncompleteSource('No current DA1/DA2 contracts found')
         (output / 'spec-value-audit.md').write_text(audit_markdown(catalog['coverage']), encoding='utf8')
@@ -115,8 +121,12 @@ def audit(start, output, state, send=False, collector=None, query=fetch, sender=
                               query_job_id=fetched.get('job_id'), bytes_processed=fetched.get('bytes_processed'),
                               coverage=dict(rows=source['row_count'], databases=len(source['databases']),
                                             parsed_pages=sum(r['status'] == 'parsed' for r in catalog['coverage']),
-                                            unparsed_pages=sum(r['status'] != 'parsed' for r in catalog['coverage']),
+                                            unparsed_pages=document_coverage['review_required'],
+                                            document_classification=document_coverage,
                                             historical_labels=len(catalog['legacy_by_label'])))
+                for candidate in candidates:
+                    candidate.update(complete=report['complete'], start=start.isoformat(), end=end.isoformat(),
+                                     source_revision=source.get('source_revision'), query_job_id=fetched.get('job_id'))
             except Exception as exc:
                 report = dict(complete=False, failure_type=type(exc).__name__, snapshot_sha256=catalog['snapshot_sha256'])
         report.update(environment=environment, start=start.isoformat(), end=end.isoformat(),
@@ -188,7 +198,7 @@ def main(argv=None):
     if args.print_week_start:
         print(start.isoformat())
         return 0
-    reports = audit(start, args.output, args.state, send=args.send, **range_options)
+    reports = audit(start, args.output, args.state, send=args.send, discover_versions=True, **range_options)
     summary = {k: {**{field: r.get(field) for field in ('complete', 'events', 'observed_labels', 'failure_type', 'delivery_status', 'delivery_reused', 'delivery_payload_matches', 'delivery_current_confirmed', 'delivery_sent_at', 'source_diagnostics', 'version_scope')},
                    'investigation_mode': r.get('investigation', {}).get('mode'),
                    'investigation_status': r.get('investigation', {}).get('status'),
