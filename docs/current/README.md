@@ -2,7 +2,7 @@
 
 [← 서비스별 로깅 명세](../../README.md) · [Notion Event Log](https://app.notion.com/p/f820221954bc82cfbe7e813b975c5be1)
 
-2026-11-27 현재 조회 가능한 원문을 동기화한 안내입니다. _archive/original/의 과거 보존본과 구분합니다.
+2026-12-27 최신 Event Log의 23개 서비스·832개 문서와 공통 문서 8개를 다시 대조했습니다. [전체 대조 결과](../../automation/logging-audit/verification/notion-github-comparison.md)에서 반영한 차이와 보류 항목을 확인할 수 있습니다. _archive/original/의 과거 보존본과 구분합니다.
 
 | 문서 | 범위 |
 | --- | --- |

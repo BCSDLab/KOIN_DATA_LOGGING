@@ -1,6 +1,6 @@
 {
   "base_sha": "597224574fa02f7126d5aadde2a3591141edcd04",
-  "checked_date": "2026-11-28",
+  "checked_date": "2026-12-27",
   "pages": [
     {
       "path": "docs/current/board-overview.md",
@@ -13,12 +13,12 @@
     },
     {
       "path": "docs/current/team-recruitment-review-20260912.md",
-      "notion_id": "2d30221954bc820eac2001262e4505e9",
+      "notion_id": "1c30221954bc823dab638185e6590f45",
       "title": "팀원모집 로깅 검수 (09.12)",
-      "source_url": "https://app.notion.com/p/2d30221954bc820eac2001262e4505e9",
-      "source_last_edited_at": "2026-10-21T12:29:26.417Z",
+      "source_url": "https://app.notion.com/p/1c30221954bc823dab638185e6590f45",
+      "source_last_edited_at": "2026-11-23T13:38:30.136Z",
       "source_body_sha256": "324bd91d9547b56b3863f6b7322f3db12bd347d91bbbacfe97403bd106fe8674",
-      "output_sha256": "81deb558a52b8d51751c973c6f4cb5c280c2e9f10ec2303c5aebe02f862e553e"
+      "output_sha256": "baedc62cba414d83906af4f9f9c059acab2511ad6f313f44be1885a004ff84c1"
     },
     {
       "path": "docs/current/owner-web-entry-legacy.md",
@@ -68,11 +68,11 @@
     {
       "path": "docs/current/club-overview.md",
       "notion_id": "4260221954bc80ceab95e8c9e4cac8f1",
-      "title": "👨‍👨‍👧 동아리",
+      "title": "동아리",
       "source_url": "https://app.notion.com/p/4260221954bc80ceab95e8c9e4cac8f1",
-      "source_last_edited_at": "2026-11-28T04:43:57.171Z",
-      "source_body_sha256": "7def76b87aa94ff8d9a601a38ca40f3e92816307fbb763ffb8846c5e4f612c4f",
-      "output_sha256": "c313e9937dda96cd7715988830a026b4348774b3efa7073a830bb537fdedbb8b"
+      "source_last_edited_at": "2026-11-28T10:09:14.102Z",
+      "source_body_sha256": "8ff3f7644a5cf0131449a719e864e4c4aed7315cd73f3a5526d1f16b13da03e8",
+      "output_sha256": "999971276abbc6e21c1bdbc75369e3bd5064616b6ac1824f2337b06279de8470"
     }
   ],
   "image": {
@@ -99,5 +99,12 @@
     "scope": "Notion Event Log·문서 이력 및 현행 GitHub 안내",
     "target_pages_deleted": false,
     "original_content_verified": false
+  },
+  "current_reference_refresh": {
+    "reason": "현재 Event Log 하위 페이지의 참조 ID와 삭제된 개요 설명 동기화",
+    "previous_team_review_id": "2d30221954bc820eac2001262e4505e9",
+    "team_review_body_changed": false,
+    "club_overview_deleted_paragraphs": 2,
+    "individual_spec_fields_changed": false
   }
 }
