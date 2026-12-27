@@ -1,5 +1,5 @@
 {
-  "reason": "2026-11-27 사용자 확정: 현행 swipe 계약은 IOS 전용. 혼합 페이지의 click은 개별 범위를 보존하며 원본 동기화 스냅샷은 변경하지 않는다.; 2026-11-28 프로필 시간표 명세에 PC 홈의 별도 계약 연결; 2026-11-28 구형 WEB 햄버거 레거시 안내의 실제 적용 범위 정정",
+  "reason": "2026-11-27 사용자 확정: 현행 swipe 계약은 IOS 전용. 혼합 페이지의 click은 개별 범위를 보존하며 원본 동기화 스냅샷은 변경하지 않는다.; 2026-11-28 프로필 시간표 명세에 PC 홈의 별도 계약 연결; 2026-11-28 구형 WEB 햄버거 레거시 안내의 실제 적용 범위 정정; 2026-12-28 사용자 확정: 콜밴팟 개별 알림 삭제 click은 IOS·ANDROID, swipe는 IOS 유지",
   "pages": [
     {
       "source": {
@@ -450,11 +450,13 @@
         "service": "콜밴팟",
         "url": "https://app.notion.com/p/7740221954bc8367a3ca01ec993e4170",
         "platforms": [
-          "IOS"
+          "IOS",
+          "ANDROID"
         ],
         "properties": {
           "platform": [
-            "IOS"
+            "IOS",
+            "ANDROID"
           ],
           "url": "https://app.notion.com/p/7740221954bc8367a3ca01ec993e4170",
           "상태": "로깅 필요",
@@ -463,8 +465,8 @@
             "1. 메인 -> 콜밴팟"
           ]
         },
-        "original_body": "### 플랫폼별 계약 범위\n\n2026-11-27 사용자 확정: <b>swipe는 IOS 전용</b>이다. Android·Web의 기존 swipe 수집은 지원 범위 밖 전송으로 검수하며, 과거 기록을 개명하거나 click으로 자동 치환하지 않는다. 아래 표는 이 페이지의 개별 계약 범위이며 페이지 platform 속성은 확정된 범위의 합집합이다. 문서 수정은 SDK 배포·실수집 정상 완료를 뜻하지 않는다.\n\n| event\\_label | platform |\n| --- | --- |\n| <code>callvan__callvan_notification__notification_list__delete__click</code> | 미확정 |\n| <code>callvan__callvan_notification__notification_list__delete__swipe</code> | IOS |\n\n<toggle>\n새 로깅 (26.11.11)\n\n- 설명: 콜밴팟 전용 알림 목록에서 사용자가 개별 알림의 삭제 버튼을 누를 때 1회 기록한다.\n- screen\\_view: <code>callvan_notification</code>\n- event\\_name: <code>DA2</code>\n- event\\_label: <code>callvan__callvan_notification__notification_list__delete__click</code> /  <code>callvan__callvan_notification__notification_list__delete__swipe</code>\n- value: 알림 삭제\n- event\\_category: <code>click</code> / <code>swipe</code>\n\n<toggle>\n검토사항\n\n- 지원 검토 중. 확인한 WEB 팀원 모집 NotificationCard에는 개별 삭제 버튼이 없다. ANDROID·IOS의 전용 알림함에 같은 동작이 있는지 확인 후 해당 플랫폼에만 적용한다. 버튼이 없는 플랫폼에 새 버튼 구현을 요구하는 명세가 아니다.\n- [WEB 화면 코드](https://github.com/BCSDLab/KOIN_WEB_RECODE/blob/9b6b7a2a29e70f59409bb1136cf2ec7bb9765ab6/src/pages/team/notifications/index.tsx) · [상단 메뉴 코드](https://github.com/BCSDLab/KOIN_WEB_RECODE/blob/9b6b7a2a29e70f59409bb1136cf2ec7bb9765ab6/src/components/Team/components/TeamNotificationHeader/index.tsx)\n- 문서·기능 코드 대조이며 배포·단일 전송·실수집 완료는 미확인이다. Silver·Gold 매핑과 데이터는 이번 작업에서 변경하지 않는다.\n- 기존 원문: <mention url=\"https://app.notion.com/p/4010221954bc82a9b0b7819eafa98396\">1-2 알림 클릭 내부</mention>\n</toggle>\n</toggle>\n\n### 참고사진 (개별 삭제 버튼 클릭)\n\n<b>웹</b>\n\n<b>참고사진 · 웹 (모바일)</b>\n\n<p />\n\n<b>모바일</b>\n\n<b>참고사진 · 모바일 앱</b>\n\n<image source=\"notion-file-block://ebb02219-54bc-83e5-b838-8146bff9b5f4/7ebd76de-07e1-4f6b-8434-a6ed3b664b8f?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />",
-        "last_edited_time": "2026-11-27T07:50:32.933Z"
+        "original_body": "### 플랫폼별 계약 범위\n\n2026-11-27 사용자 확정: <b>swipe는 IOS 전용</b>이다. Android·Web의 기존 swipe 수집은 지원 범위 밖 전송으로 검수하며, 과거 기록을 개명하거나 click으로 자동 치환하지 않는다. 아래 표는 이 페이지의 개별 계약 범위이며 페이지 platform 속성은 확정된 범위의 합집합이다. 문서 수정은 SDK 배포·실수집 정상 완료를 뜻하지 않는다.\n\n| event\\_label | platform |\n| --- | --- |\n| <code>callvan__callvan_notification__notification_list__delete__click</code> | IOS, ANDROID |\n| <code>callvan__callvan_notification__notification_list__delete__swipe</code> | IOS |\n\n<toggle>\n새 로깅 (26.11.11)\n\n- 설명: 콜밴팟 전용 알림 목록에서 사용자가 개별 알림의 삭제 버튼을 누를 때 1회 기록한다.\n- screen\\_view: <code>callvan_notification</code>\n- event\\_name: <code>DA2</code>\n- event\\_label: <code>callvan__callvan_notification__notification_list__delete__click</code> /  <code>callvan__callvan_notification__notification_list__delete__swipe</code>\n- value: 알림 삭제\n- event\\_category: <code>click</code> / <code>swipe</code>\n\n<toggle>\n검토사항\n\n- 사용자 확정: 개별 삭제 버튼 click은 IOS·ANDROID에 적용한다. 확인한 WEB 팀원 모집 NotificationCard에는 개별 삭제 버튼이 없으므로 WEB은 적용하지 않는다. 버튼이 없는 플랫폼에 새 버튼 구현을 요구하는 명세가 아니다.\n- [WEB 화면 코드](https://github.com/BCSDLab/KOIN_WEB_RECODE/blob/9b6b7a2a29e70f59409bb1136cf2ec7bb9765ab6/src/pages/team/notifications/index.tsx) · [상단 메뉴 코드](https://github.com/BCSDLab/KOIN_WEB_RECODE/blob/9b6b7a2a29e70f59409bb1136cf2ec7bb9765ab6/src/components/Team/components/TeamNotificationHeader/index.tsx)\n- 문서·기능 코드 대조이며 배포·단일 전송·실수집 완료는 미확인이다. Silver·Gold 매핑과 데이터는 이번 작업에서 변경하지 않는다.\n- 기존 원문: <mention url=\"https://app.notion.com/p/4010221954bc82a9b0b7819eafa98396\">1-2 알림 클릭 내부</mention>\n</toggle>\n</toggle>\n\n### 참고사진 (개별 삭제 버튼 클릭)\n\n<b>웹</b>\n\n<b>참고사진 · 웹 (모바일)</b>\n\n<p />\n\n<b>모바일</b>\n\n<b>참고사진 · 모바일 앱</b>\n\n<image source=\"notion-file-block://ebb02219-54bc-83e5-b838-8146bff9b5f4/7ebd76de-07e1-4f6b-8434-a6ed3b664b8f?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />",
+        "last_edited_time": "2026-12-27T23:55:48.094Z"
       },
       "manifest": {
         "notion_id": "7740221954bc8367a3ca01ec993e4170",
@@ -473,12 +475,13 @@
         "path": "event-log/11-콜밴팟/1-9.-콜밴팟-알림-개별-삭제-버튼-클릭-or-스와이프.md",
         "notion_url": "https://app.notion.com/p/7740221954bc8367a3ca01ec993e4170",
         "platforms": [
-          "IOS"
+          "IOS",
+          "ANDROID"
         ],
         "status": "로깅 필요",
-        "source_last_edited_at": "2026-11-27T07:50:32.933Z",
-        "source_body_sha256": "a3b6a18b80b40d0f5017995150c5873146907f068f8d87d84c221d0d7405cee9",
-        "output_sha256": "b3b774f114964485e71eae35ff96e9b198ba88635878d28680b9dcc11b4a7d9b",
+        "source_last_edited_at": "2026-12-27T23:55:48.094Z",
+        "source_body_sha256": "c89bcf79b4a222abe4b5c6ec206309cfd6533996245e59f2ff3b18e58ce99a8b",
+        "output_sha256": "96a514568fbbdf452d6b437ceb3136b87cb8f86f6ee081f52332dcc84501ba96",
         "image_ids": [
           "7ebd76de-07e1-4f6b-8434-a6ed3b664b8f"
         ]

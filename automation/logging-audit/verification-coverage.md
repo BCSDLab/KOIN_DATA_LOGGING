@@ -16,6 +16,8 @@
 
 강제 업데이트 화면 이탈과 콜밴팟 알림 개별 삭제는 기존 플랫폼·계약 미확정 상태를 유지합니다. 원문 명세나 지원 플랫폼을 변경하지 않았습니다.
 
+후속 2026-12-28: 사용자 확인으로 [콜밴팟 개별 삭제 click을 IOS·ANDROID로 확정](verification/callvan-delete-platform-confirmation.md)했습니다. swipe는 IOS를 유지합니다. 현재 남은 미확정 계약은 강제 업데이트 이탈 1개입니다.
+
 ## 앱 버전 근거
 
 - Prod iOS 기준 5.2.5. [Apple 공식 조회](https://itunes.apple.com/lookup?id=1500848622&country=kr)에서 2026-11-30 배포 확인.
