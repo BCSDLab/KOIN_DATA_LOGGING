@@ -1,5 +1,5 @@
 {
-  "reason": "2026-11-27 사용자 확정: 현행 swipe 계약은 IOS 전용. 혼합 페이지의 click은 개별 범위를 보존하며 원본 동기화 스냅샷은 변경하지 않는다.; 2026-11-28 프로필 시간표 명세에 PC 홈의 별도 계약 연결; 2026-11-28 구형 WEB 햄버거 레거시 안내의 실제 적용 범위 정정; 2026-12-28 사용자 확정: 콜밴팟 개별 알림 삭제 click은 IOS·ANDROID, swipe는 IOS 유지; 2026-12-28 사용자 확정: 강제 업데이트 화면 이탈은 IOS·ANDROID",
+  "reason": "2026-11-27 사용자 확정: 현행 swipe 계약은 IOS 전용. 혼합 페이지의 click은 개별 범위를 보존하며 원본 동기화 스냅샷은 변경하지 않는다.; 2026-11-28 프로필 시간표 명세에 PC 홈의 별도 계약 연결; 2026-11-28 구형 WEB 햄버거 레거시 안내의 실제 적용 범위 정정; 2026-12-28 사용자 확정: 콜밴팟 개별 알림 삭제 click은 IOS·ANDROID, swipe는 IOS 유지; 2026-12-28 사용자 확정: 강제 업데이트 화면 이탈은 IOS·ANDROID; 사용자 확인: 복덕방 3-2 사진 확대 클릭은 WEB 버튼과 ANDROID·IOS 사진 탭을 동일 계약으로 지원",
   "pages": [
     {
       "source": {
@@ -883,6 +883,52 @@
         "output_sha256": "2d1237d2ba50aba43d2b8b291bf5fc8424a59afb0cba160b15daf70f8f27f9ab",
         "image_ids": [
           "0ddbea7e-c8bb-413e-8f2d-7301a725cfbd"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "d710221954bc831980a281db9081a2c6",
+        "title": "3-2 복덕방 상세_사진 크게 보기 클릭",
+        "service": "복덕방",
+        "url": "https://app.notion.com/p/d710221954bc831980a281db9081a2c6",
+        "platforms": [
+          "WEB",
+          "ANDROID",
+          "IOS"
+        ],
+        "properties": {
+          "platform": [
+            "WEB",
+            "ANDROID",
+            "IOS"
+          ],
+          "url": "https://app.notion.com/p/d710221954bc831980a281db9081a2c6",
+          "상태": "로깅 필요",
+          "생성일": "2026-11-23T13:39:06.144Z",
+          "이벤트 이름": "3-2 복덕방 상세\\_사진 크게 보기 클릭"
+        },
+        "original_body": "## 새 로깅 (26.11.17)\n\n- 설명: WEB에서는 복덕방 상세 패널의 사진 오른쪽 아래 크게 보기 버튼을 클릭하고, IOS·ANDROID에서는 상세 화면의 사진을 탭해 사진 확대 뷰 열기를 요청할 때 동작 1회당 기록한다.\n- screen\\_view: <code>room_detail</code>\n- event\\_name: <code>DA1</code>\n- event\\_label: <code>real_estate__room_detail__photo_view__expand__click</code>\n- value: 크게 보기\n- event\\_category: <code>click</code>\n\n### 전송 기준\n\nWEB의 크게 보기 버튼 클릭과 IOS·ANDROID의 사진 탭은 같은 event\\_label·screen\\_view·event\\_name·value·event\\_category를 사용한다. 한 동작을 사진과 버튼의 중복 처리로 두 번 전송하지 않는다.\n\n상세 사진의 이전·다음 화살표는 기존 3-1 명세다. 확대 뷰가 실제 열렸다는 노출 이벤트나 사진 변경 완료를 뜻하지 않는다.\n\n### 참고사진\n\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n사용자 제공 복덕방 WEB 리디자인 참고 이미지다. 실기기·SDK 검증 사진이 아니며 앱 화면으로 분류하지 않는다.\n\n<image source=\"notion-file-block://4f802219-54bc-83da-ad22-81c34cc8007f/aa311b11-50bf-4f6f-a225-7c3e3777f2db?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=boxed_3-2_expand.png\">\n웹 — 빨간 네모가 이 명세의 클릭 대상이다. 같은 화면의 다른 동작은 표시하지 않았다. 사용자 제공 WEB 디자인을 편집한 참고사진이며 실기기·SDK 검증 사진은 아니다.\n</image>\n\n<b>모바일 · IOS·ANDROID</b>\n\n<image source=\"notion-file-block://44402219-54bc-8160-b39c-ff34d6812ad7/f539475e-bfb4-43e0-8267-fb8a78e01797?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=room-detail-photo-expand-mobile.png\">\n모바일 — 빨간 네모 안의 사진을 탭해 크게 보기를 요청할 때 기록한다. 사용자 제공 화면을 편집한 참고사진이며 IOS·ANDROID의 실제 SDK 전송 검증 사진은 아니다.\n</image>",
+        "last_edited_at": "2026-12-28T05:27:27.240Z"
+      },
+      "manifest": {
+        "notion_id": "d710221954bc831980a281db9081a2c6",
+        "service": "복덕방",
+        "title": "3-2 복덕방 상세_사진 크게 보기 클릭",
+        "path": "event-log/02-복덕방/3-2-복덕방-상세_사진-크게-보기-클릭.md",
+        "notion_url": "https://app.notion.com/p/d710221954bc831980a281db9081a2c6",
+        "platforms": [
+          "WEB",
+          "ANDROID",
+          "IOS"
+        ],
+        "status": "로깅 필요",
+        "source_last_edited_at": "2026-12-28T05:27:27.240Z",
+        "source_body_sha256": "1fd6e341cd6479e2235cb0293fe24bca8d271592ef5231f6d5c5c46ed3bc0d26",
+        "output_sha256": "34f482df5385498d3e619fb69020e9275e46da55979c50a1bb0e0b93a2135b20",
+        "image_ids": [
+          "aa311b11-50bf-4f6f-a225-7c3e3777f2db",
+          "f539475e-bfb4-43e0-8267-fb8a78e01797"
         ]
       }
     }
