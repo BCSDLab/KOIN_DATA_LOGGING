@@ -1900,6 +1900,13 @@
       "bytes": 103200,
       "sha256": "2f46cd1a221eae88056353a9ce42125374321ee5321221cebb0f3d498b1dfa55",
       "git_blob_sha": "7aa0b89230a30bc184d522aba8aa69f7122fc5de"
+    },
+    {
+      "id": "f539475e-bfb4-43e0-8267-fb8a78e01797",
+      "asset": "current-assets/f539475e-bfb4-43e0-8267-fb8a78e01797.png",
+      "bytes": 1272856,
+      "sha256": "8681c102664cb52ccd837775b5b159dac22bb11305dee6986d3db8b946957d43",
+      "git_blob_sha": "12bd897c0b968e2c11dcb6316e9b13619b8c9f18"
     }
   ],
   "services": [
