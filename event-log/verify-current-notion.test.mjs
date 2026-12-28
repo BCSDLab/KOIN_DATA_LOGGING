@@ -36,6 +36,25 @@ function fixture(t){
  return {root,write,read,doc,mutate,a,b,md,manifest};
 }
 test('current source snapshot, metadata, references and image bytes all pass',t=>{const f=fixture(t);assert.deepEqual(verifyCurrent(f.root).errors,[]);});
+
+test('a linked subsection index retains canonical document coverage',t=>{
+ const f=fixture(t),index='event-log/01-service/README.md';
+ f.write(index,f.read(index).replace('[Sample](sample.md)','[Lost items](lost/README.md)'));
+ f.write('event-log/01-service/lost/README.md','[Back](../README.md)\n[Sample](../sample.md)\n');
+ assert.deepEqual(verifyCurrent(f.root).errors,[]);
+});
+test('an unlinked subsection cannot hide a missing service entry',t=>{
+ const f=fixture(t),index='event-log/01-service/README.md';
+ f.write(index,f.read(index).replace('[Sample](sample.md)',''));
+ f.write('event-log/01-service/lost/README.md','[Sample](../sample.md)\n');
+ assert.ok(verifyCurrent(f.root).errors.some(e=>e.includes('Service index entry')));
+});
+test('a different service index cannot supply canonical navigation coverage',t=>{
+ const f=fixture(t),index='event-log/01-service/README.md';
+ f.write(index,f.read(index).replace('[Sample](sample.md)','[Other](../other-service/README.md)'));
+ f.write('event-log/other-service/README.md','[Sample](../01-service/sample.md)\n');
+ assert.ok(verifyCurrent(f.root).errors.some(e=>e.includes('Service index entry')));
+});
 test('changed current value fails even after refreshing output hash',t=>{const f=fixture(t);f.mutate(s=>s.replace('- value: 새 값','- value: 다른 값'));assert.ok(verifyCurrent(f.root).errors.some(e=>e.includes('Source prose')));});
 test('changed past value is rejected',t=>{const f=fixture(t);f.mutate(s=>s.replace('- value: 예전','- value: 손실'));assert.ok(verifyCurrent(f.root).errors.some(e=>e.includes('Source prose')));});
 test('moving a photo into the wrong section fails with its page sequence intact',t=>{const f=fixture(t);f.mutate(s=>s.replace(f.md(f.a)+'\n## 새 로깅','## 새 로깅\n'+f.md(f.a)));assert.ok(verifyCurrent(f.root).errors.some(e=>e.includes('Source prose')));});
