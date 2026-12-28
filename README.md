@@ -10,7 +10,11 @@
 
 과거 보존본은 당시 기록입니다. 신규 구현에는 현행 가이드와 서비스별 개별 명세를 사용합니다.
 
-## 서비스
+## 새 로깅을 서비스 접두어로 찾기
+
+[게시판 관련 새 로깅: board · account · chat · facility](event-log/08-%EA%B2%8C%EC%8B%9C%ED%8C%90/%EC%84%9C%EB%B9%84%EC%8A%A4%EB%B3%84/README.md)
+
+## 화면·기능별 목차
 
 | 순서 | 서비스 |
 | --- | --- |
@@ -21,17 +25,19 @@
 | 5 | [버스](event-log/07-%EB%B2%84%EC%8A%A4/README.md) |
 | 6 | [게시판](event-log/08-%EA%B2%8C%EC%8B%9C%ED%8C%90/README.md) |
 | 7 | [분실물](event-log/08-%EA%B2%8C%EC%8B%9C%ED%8C%90/%EB%B6%84%EC%8B%A4%EB%AC%BC/README.md) |
-| 8 | [배너](event-log/09-%EB%B0%B0%EB%84%88/README.md) |
-| 9 | [홈화면 리디자인](event-log/10-%ED%99%88%ED%99%94%EB%A9%B4-%EB%A6%AC%EB%94%94%EC%9E%90%EC%9D%B8/README.md) |
-| 10 | [콜밴팟](event-log/11-%EC%BD%9C%EB%B0%B4%ED%8C%9F/README.md) |
-| 11 | [학교 부서 정보](event-log/12-%ED%95%99%EA%B5%90-%EB%B6%80%EC%84%9C-%EC%A0%95%EB%B3%B4/README.md) |
-| 12 | [팀원 모집](event-log/13-%ED%8C%80%EC%9B%90-%EB%AA%A8%EC%A7%91/README.md) |
-| 13 | [로그인/회원가입/정보수정 V2](event-log/15-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95-V2/README.md) |
-| 14 | [시간표](event-log/16-%EC%8B%9C%EA%B0%84%ED%91%9C/README.md) |
-| 15 | [모의수강신청](event-log/17-%EB%AA%A8%EC%9D%98%EC%88%98%EA%B0%95%EC%8B%A0%EC%B2%AD/README.md) |
-| 16 | [강제 업데이트](event-log/18-%EA%B0%95%EC%A0%9C-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8/README.md) |
-| 17 | [다국어 지원](event-log/21-%EB%8B%A4%EA%B5%AD%EC%96%B4-%EC%A7%80%EC%9B%90/README.md) |
-| 18 | [동아리](event-log/23-%EB%8F%99%EC%95%84%EB%A6%AC/README.md) |
+| 8 | [쪽지](event-log/08-%EA%B2%8C%EC%8B%9C%ED%8C%90/%EC%AA%BD%EC%A7%80/README.md) |
+| 9 | [교내 시설물 정보](event-log/08-%EA%B2%8C%EC%8B%9C%ED%8C%90/%EA%B5%90%EB%82%B4%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%A0%95%EB%B3%B4/README.md) |
+| 10 | [배너](event-log/09-%EB%B0%B0%EB%84%88/README.md) |
+| 11 | [홈화면 리디자인](event-log/10-%ED%99%88%ED%99%94%EB%A9%B4-%EB%A6%AC%EB%94%94%EC%9E%90%EC%9D%B8/README.md) |
+| 12 | [콜밴팟](event-log/11-%EC%BD%9C%EB%B0%B4%ED%8C%9F/README.md) |
+| 13 | [학교 부서 정보](event-log/12-%ED%95%99%EA%B5%90-%EB%B6%80%EC%84%9C-%EC%A0%95%EB%B3%B4/README.md) |
+| 14 | [팀원 모집](event-log/13-%ED%8C%80%EC%9B%90-%EB%AA%A8%EC%A7%91/README.md) |
+| 15 | [로그인/회원가입/정보수정 V2](event-log/15-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95-V2/README.md) |
+| 16 | [시간표](event-log/16-%EC%8B%9C%EA%B0%84%ED%91%9C/README.md) |
+| 17 | [모의수강신청](event-log/17-%EB%AA%A8%EC%9D%98%EC%88%98%EA%B0%95%EC%8B%A0%EC%B2%AD/README.md) |
+| 18 | [강제 업데이트](event-log/18-%EA%B0%95%EC%A0%9C-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8/README.md) |
+| 19 | [다국어 지원](event-log/21-%EB%8B%A4%EA%B5%AD%EC%96%B4-%EC%A7%80%EC%9B%90/README.md) |
+| 20 | [동아리](event-log/23-%EB%8F%99%EC%95%84%EB%A6%AC/README.md) |
 
 ## 레거시 서비스
 
