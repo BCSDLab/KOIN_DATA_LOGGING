@@ -42,18 +42,6 @@
 | --- | --- | --- |
 | [11-18.분실물_게시물종류_클릭 (11-23 통합)](../11-18.%EB%B6%84%EC%8B%A4%EB%AC%BC_%EA%B2%8C%EC%8B%9C%EB%AC%BC%EC%A2%85%EB%A5%98_%ED%81%B4%EB%A6%AD-%2811-23-%ED%86%B5%ED%95%A9%29.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/04a0221954bc83c987980191e4eea42a) |
 
-## 쪽지 공통 동작
-
-[쪽지 공통 명세·이미지 목차](../%EC%AA%BD%EC%A7%80/README.md)
-
-분실물 전용 계약으로 복제하지 않고 기존 게시판 공통 명세를 참조합니다.
-
-| 명세 | 플랫폼 | Notion |
-| --- | --- | --- |
-| [11-16.쪽지리스트_대화창_클릭](../11-16.%EC%AA%BD%EC%A7%80%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%8C%80%ED%99%94%EC%B0%BD_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/81d0221954bc8228b14a81c69a363603) |
-| [11-17.헤더_쪽지_클릭](../11-17.%ED%97%A4%EB%8D%94_%EC%AA%BD%EC%A7%80_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/b5b0221954bc83c084f6813c7f8c3190) |
-| [11-19.푸터_쪽지_클릭](../11-19.%ED%91%B8%ED%84%B0_%EC%AA%BD%EC%A7%80_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/34e0221954bc8330a11c01f382d52066) |
-
 ## 레거시 원문
 
 현재 전송 대상으로 새로 등록하지 않고 이력·이미지를 보존합니다.
