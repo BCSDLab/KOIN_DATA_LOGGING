@@ -43,6 +43,23 @@ export function verifyCurrent(root,{imageCache}={}){
  const safe=rel=>{const full=path.resolve(root,rel);if(path.relative(root,full).startsWith('..')||path.isAbsolute(path.relative(root,full)))throw new Error('Path escapes repository: '+rel);return full;};
  const read=rel=>fs.readFileSync(safe(rel));
  const json=rel=>JSON.parse(read(rel));
+ const serviceIndexCache=new Map();
+ const indexedDocuments=serviceDir=>{
+  if(serviceIndexCache.has(serviceDir))return serviceIndexCache.get(serviceDir);
+  const targets=new Set(),visited=new Set(),pending=[serviceDir+'/README.md'];
+  while(pending.length){
+   const indexPath=pending.pop();if(visited.has(indexPath))continue;visited.add(indexPath);
+   if(!fs.existsSync(safe(indexPath))){errors.push('Missing linked service index '+indexPath);continue;}
+   for(const link of read(indexPath).toString().matchAll(/\]\(([^)\s]+)\)/g)){
+    if(/^[a-z]+:|^#/i.test(link[1]))continue;
+    const target=path.posix.normalize(path.posix.join(path.posix.dirname(indexPath),decodeURIComponent(link[1].split('#')[0])));
+    if(!target.startsWith(serviceDir+'/'))continue;
+    if(path.posix.basename(target)==='README.md')pending.push(target);
+    else if(target.endsWith('.md'))targets.add(target);
+   }
+  }
+  serviceIndexCache.set(serviceDir,targets);return targets;
+ };
  const summary=json(META+'/summary.json');
  const compressed=read(summary.source_snapshot.path);
  check(sha256(compressed)===summary.source_snapshot.sha256,'Source snapshot file hash');
@@ -147,9 +164,7 @@ export function verifyCurrent(root,{imageCache}={}){
   const hashes=actualImages.map(asset=>{const i=[...images.values()].find(i=>i.asset===asset);return i?.git_blob_sha;});
   check(same(hashes,sourceIds.map(id=>images.get(id)?.git_blob_sha)),'Image hash sequence '+m.path);
   references+=sourceIds.length;
-  const index=read(path.posix.dirname(m.path)+'/README.md').toString();
-  const indexTargets=[...index.matchAll(/\]\(([^)\s]+)\)/g)].map(link=>decodeURIComponent(link[1]));
-  check(indexTargets.includes(path.posix.basename(m.path)),'Service index entry '+m.path);
+  check(indexedDocuments(path.posix.dirname(m.path)).has(m.path),'Service index entry '+m.path);
   for(const link of text.matchAll(/(!?)\[[^\n]*?\]\(([^\n]+)\)/g)){
    const target=link[2];
    if(/^[a-z]+:|^#/i.test(target)){if(target.startsWith('https://app.notion.com/p/'))notionLinks++;continue;}

@@ -19,7 +19,7 @@
 | 3 | [사장님](event-log/03-%EC%82%AC%EC%9E%A5%EB%8B%98/README.md) |
 | 4 | [식단](event-log/06-%EC%8B%9D%EB%8B%A8/README.md) |
 | 5 | [버스](event-log/07-%EB%B2%84%EC%8A%A4/README.md) |
-| 6 | [게시판](event-log/08-%EA%B2%8C%EC%8B%9C%ED%8C%90/README.md) |
+| 6 | [게시판](event-log/08-%EA%B2%8C%EC%8B%9C%ED%8C%90/README.md) · [분실물 명세·사진](event-log/08-%EA%B2%8C%EC%8B%9C%ED%8C%90/%EB%B6%84%EC%8B%A4%EB%AC%BC/README.md) |
 | 7 | [배너](event-log/09-%EB%B0%B0%EB%84%88/README.md) |
 | 8 | [홈화면 리디자인](event-log/10-%ED%99%88%ED%99%94%EB%A9%B4-%EB%A6%AC%EB%94%94%EC%9E%90%EC%9D%B8/README.md) |
 | 9 | [콜밴팟](event-log/11-%EC%BD%9C%EB%B0%B4%ED%8C%9F/README.md) |
