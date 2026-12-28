@@ -1,5 +1,11 @@
 {
-  "confirmed_on": "2026-11-30",
+  "confirmed_on": "2026-12-26",
   "stage": {"IOS": "5.2.6", "ANDROID": "5.2.5"},
-  "production": {"IOS": "5.2.5", "ANDROID": "5.2.5"}
+  "production": {"IOS": "5.2.5", "ANDROID": "5.2.5"},
+  "evidence": {
+    "production_IOS": "https://apps.apple.com/kr/app/id1500848622",
+    "production_ANDROID": "https://play.google.com/store/apps/details?id=in.koreatech.koin&hl=ko",
+    "stage": "기존 담당자 확인 기준을 유지. 2026-12-14~25 Stage 스트림에서도 IOS 5.2.6·ANDROID 5.2.5 관측 확인",
+    "production_IOS_newer_observed": "Prod 스트림에 5.2.6 관측. 스토어 표시 5.2.5와 상이하므로 상위 관측 버전으로 별도 전수 검수"
+  }
 }

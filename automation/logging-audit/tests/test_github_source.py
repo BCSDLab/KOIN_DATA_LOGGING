@@ -53,7 +53,7 @@ class CanonicalGitHubSourceTest(unittest.TestCase):
         for rel in paths:
             p = root / rel
             p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(body, encoding='utf8')
+            p.write_bytes(body.encode('utf8'))
         base = root / '_archive/updates/2026-11-27/notion-sync'
         base.mkdir(parents=True)
         entries = [dict(path=rel, notion_id=str(i).zfill(32),
@@ -107,7 +107,7 @@ class CurrentPageUpdateTest(unittest.TestCase):
             original = (root / '_archive/updates/2026-11-27/notion-sync/service.json').read_bytes()
             rel = paths[0]
             body = '# Sample\n플랫폼: ANDROID, IOS\n## 새 로깅\n- event_name: DA1\n'
-            (root / rel).write_text(body)
+            (root / rel).write_bytes(body.encode('utf8'))
             item = dict(path=rel,notion_id='0'*32,platforms=['ANDROID','IOS'],output_sha256=hashlib.sha256(body.encode()).hexdigest())
             updates = root/'docs/current/notion-page-updates.json';updates.parent.mkdir(parents=True)
             updates.write_text(json.dumps({'pages':[{'source':{'id':'0'*32},'manifest':item}]}))

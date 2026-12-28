@@ -92,12 +92,14 @@ class GitHubSource:
             metadata = re.split(r'(?m)^## ', clean(body), maxsplit=1)[0]
             platform_line = re.search(r'(?m)^\s*(?:-\s*)?플랫폼\s*:\s*(.*)', metadata)
             platforms = re.findall(r'\b(?:WEB|ANDROID|IOS)\b', platform_line.group(1).upper()) if platform_line else []
+            lifecycle = re.search(r'(?m)^\s*원문 상태\s*:\s*(.+)', metadata)
             service = rel.split('/')[1]
             counts[service] = counts.get(service, 0) + 1
             pages.append(dict(id=rel, url='https://github.com/BCSDLab/KOIN-DATA-LOGGING/blob/' + self.revision + '/' + quote(rel, safe='/'),
                               title=title, service=service, platforms=platforms, text=body, is_row=True,
+                              lifecycle_status=lifecycle.group(1).strip() if lifecycle else '',
                               notion_id=document_index[rel].get('notion_id') if document_index is not None else None,
-                              unresolved='forced_update' in body and ('__app_update__exit' in body or 'forced_update_exit' in body)))
+                              unresolved=not platforms and 'forced_update' in body and ('__app_update__exit' in body or 'forced_update_exit' in body)))
         return dict(pages=pages, databases=counts, row_count=len(pages), complete=True,
                     source_kind='github', source_revision=self.revision,
                     canonical_index_used=document_index is not None,

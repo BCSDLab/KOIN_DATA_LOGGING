@@ -26,8 +26,27 @@ def clean(text):
 
 
 def legacy_page(page):
+    # Read the metadata boundary before clean() removes HTML comments.
+    metadata = clean(page['text'].split('<!-- notion-body:start -->', 1)[0])
     return bool(re.search(r'레거시|\blegacy\b', ' '.join(str(page.get(k, '')) for k in
-                ('title', 'service', 'lifecycle_status')), re.I))
+                ('title', 'service', 'lifecycle_status')), re.I) or
+                re.search(r'(?m)^\s*원문 상태\s*:\s*레거시\s*$', metadata))
+
+
+def current_lines(page):
+    lines = clean(page['text']).splitlines()
+    marker_pattern = r'^\s*(?:[-*]\s*)?(?:#+\s*)?(과거|이전|새)\s*로깅'
+    if not any(re.match(marker_pattern, line) for line in lines):
+        # Standalone current definitions can omit the "새 로깅" heading.
+        return lines if re.search(r'event_name\s*[:：]\s*[”"\']?DA[12]\b', '\n'.join(lines)) else []
+    selected, active = [], False
+    for line in lines:
+        marker = re.match(marker_pattern, line)
+        if marker:
+            active = marker.group(1) == '새'
+        if active:
+            selected.append(line)
+    return selected
 
 
 def historical_labels(page):
@@ -55,9 +74,9 @@ def historical_labels(page):
     labels = set()
     for value in values:
         labels.update(re.findall(r'(?<![A-Za-z0-9_])[a-z][a-z0-9_]*(?:__[a-z0-9_]+)+(?![A-Za-z0-9_])', value))
-        labels.update(re.findall(r'["“”‘’\']\s*([A-Za-z][A-Za-z0-9_]*)\s*["“”‘’\']', value))
+        labels.update(re.findall(r'["“”‘’\']\s*([A-Za-z][A-Za-z0-9_&-]*)\s*["“”‘’\']', value))
         literal = value.strip(' -”“‘’\'"')
-        if re.fullmatch(r'[A-Za-z][A-Za-z0-9_]*', literal):
+        if re.fullmatch(r'[A-Za-z][A-Za-z0-9_&-]*', literal):
             labels.add(literal)
     return sorted(labels)
 
@@ -92,19 +111,9 @@ def parse_page(page):
         return [], 'legacy_document'
     text = page['text']
     scopes = platform_scopes(text)
-    lines = clean(text).splitlines()
-    new = next((i for i, line in enumerate(lines)
-                if re.match(r'^\s*(?:[-*]\s*)?(?:#+\s*)?새\s*로깅', line)), None)
-    if new is None:
+    lines = current_lines(page)
+    if not lines:
         return [], 'no_current_contract'
-    selected, in_new = [], False
-    for line in lines[new:]:
-        marker = re.match(r'^\s*(?:[-*]\s*)?(?:#+\s*)?(과거|이전|새)\s*로깅', line)
-        if marker:
-            in_new = marker.group(1) == '새'
-        if in_new:
-            selected.append(line)
-    lines = selected
     # A page may explicitly contain more than one contract.
     chunks, current, current_key, key_indent = [], {}, None, 0
     for line in lines:
@@ -190,6 +199,8 @@ def parse_page(page):
 
 
 def build_catalog(pages):
+    from .coverage import classify_documents
+
     by_label = defaultdict(list)
     legacy_by_label = defaultdict(list)
     coverage = []
@@ -216,6 +227,7 @@ def build_catalog(pages):
         # Platform-specific signatures need explicit resolution; accepting any would hide drift.
         if len(signatures) > 1 or any(c['status'] == 'unresolved' for c in contracts):
             conflicts.append(label)
+    coverage = classify_documents(pages, coverage)
     fingerprint = hashlib.sha256(json.dumps(pages, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
     return dict(by_label=dict(by_label), legacy_by_label=dict(legacy_by_label),
                 conflicts=sorted(conflicts), coverage=coverage, snapshot_sha256=fingerprint)
