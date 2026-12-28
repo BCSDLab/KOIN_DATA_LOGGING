@@ -1,5 +1,5 @@
 {
-  "reason": "2026-11-27 사용자 확정: 현행 swipe 계약은 IOS 전용. 혼합 페이지의 click은 개별 범위를 보존하며 원본 동기화 스냅샷은 변경하지 않는다.; 2026-11-28 프로필 시간표 명세에 PC 홈의 별도 계약 연결; 2026-11-28 구형 WEB 햄버거 레거시 안내의 실제 적용 범위 정정; 2026-12-28 사용자 확정: 콜밴팟 개별 알림 삭제 click은 IOS·ANDROID, swipe는 IOS 유지",
+  "reason": "2026-11-27 사용자 확정: 현행 swipe 계약은 IOS 전용. 혼합 페이지의 click은 개별 범위를 보존하며 원본 동기화 스냅샷은 변경하지 않는다.; 2026-11-28 프로필 시간표 명세에 PC 홈의 별도 계약 연결; 2026-11-28 구형 WEB 햄버거 레거시 안내의 실제 적용 범위 정정; 2026-12-28 사용자 확정: 콜밴팟 개별 알림 삭제 click은 IOS·ANDROID, swipe는 IOS 유지; 2026-12-28 사용자 확정: 강제 업데이트 화면 이탈은 IOS·ANDROID",
   "pages": [
     {
       "source": {
@@ -842,6 +842,47 @@
         "output_sha256": "dfe89c4f32496c3d7143539d3c23df083187aca4e12b1298f67fe7d2ec9c34a7",
         "image_ids": [
           "7140b200-21d5-4b7b-8b69-83cfb1c92d1d"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "3a90221954bc831f887781b869e16ba6",
+        "title": "6. 강제 업데이트 화면 이탈",
+        "service": "강제 업데이트",
+        "url": "https://app.notion.com/p/3a90221954bc831f887781b869e16ba6",
+        "platforms": [
+          "IOS",
+          "ANDROID"
+        ],
+        "properties": {
+          "platform": [
+            "IOS",
+            "ANDROID"
+          ],
+          "url": "https://app.notion.com/p/3a90221954bc831f887781b869e16ba6",
+          "상태": "로깅 필요",
+          "이름": "6. 강제 업데이트 화면 이탈"
+        },
+        "original_body": "<toggle>\n새 로깅\n\n- 설명: 강제 업데이트 화면이 떠 있는 상태에서 앱이 백그라운드로 전환되는 등 앱 이탈이 감지될 때 1회 기록한다. 같은 이탈 콜백에서 중복 전송하지 않는다.\n- screen\\_view: <code>forced_update</code>\n- event\\_name: <code>DA1</code>\n- event\\_label: <code>main__forced_update__app_update__exit</code>\n- value: 앱 이탈\n- event\\_category: <code>exit</code>\n- 적용 플랫폼: IOS, ANDROID\n</toggle>\n\n### 참고사진 (강제 업데이트 화면 이탈)\n\n<b>웹</b>\n\n<b>참고사진 · 웹 (PC·모바일 웹)</b>\n\n해당 기능 지원·실제 이미지 미확인. 앱 사진을 웹 실제 화면으로 대신 표시하지 않는다.\n\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n빨간 외곽선은 이탈 전에 표시되는 강제 업데이트 화면의 범위다. 특정 버튼이나 이탈 제스처를 뜻하지 않는다.\n\n<image source=\"notion-file-block://25602219-54bc-82ed-9064-01e727259c51/0ddbea7e-c8bb-413e-8f2d-7301a725cfbd?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=forced_update_whole_only.png\" />",
+        "last_edited_at": "2026-12-28T00:02:47.656Z"
+      },
+      "manifest": {
+        "notion_id": "3a90221954bc831f887781b869e16ba6",
+        "service": "강제 업데이트",
+        "title": "6. 강제 업데이트 화면 이탈",
+        "path": "event-log/18-강제-업데이트/6.-강제-업데이트-화면-이탈-8d402219.md",
+        "notion_url": "https://app.notion.com/p/3a90221954bc831f887781b869e16ba6",
+        "platforms": [
+          "IOS",
+          "ANDROID"
+        ],
+        "status": "로깅 필요",
+        "source_last_edited_at": "2026-12-28T00:02:47.656Z",
+        "source_body_sha256": "4bfaddb5be321c5a1b6e77d4f976e24384ec7f28188e22b92a1cbfdd63381a97",
+        "output_sha256": "2d1237d2ba50aba43d2b8b291bf5fc8424a59afb0cba160b15daf70f8f27f9ab",
+        "image_ids": [
+          "0ddbea7e-c8bb-413e-8f2d-7301a725cfbd"
         ]
       }
     }

@@ -99,7 +99,7 @@ class GitHubSource:
                               title=title, service=service, platforms=platforms, text=body, is_row=True,
                               lifecycle_status=lifecycle.group(1).strip() if lifecycle else '',
                               notion_id=document_index[rel].get('notion_id') if document_index is not None else None,
-                              unresolved='forced_update' in body and ('__app_update__exit' in body or 'forced_update_exit' in body)))
+                              unresolved=not platforms and 'forced_update' in body and ('__app_update__exit' in body or 'forced_update_exit' in body)))
         return dict(pages=pages, databases=counts, row_count=len(pages), complete=True,
                     source_kind='github', source_revision=self.revision,
                     canonical_index_used=document_index is not None,
