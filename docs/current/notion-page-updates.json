@@ -956,7 +956,7 @@
             "11.분실물"
           ]
         },
-        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : lost\\_item\\_filter\\_apply\n- value : 분실물\n- event\\_category : click\n- 참고사진\n\n<image source=\"notion-file-block://24e02219-54bc-83d6-878b-017ebf9a1959/74f83c86-4d2a-4d07-bfc6-b7ab007d7c92?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n\n<image source=\"notion-file-block://51e02219-54bc-82f9-a15a-81bf82732317/bf34cf12-59e5-4241-a403-c958481ff7ae?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅\n\n- screen\\_view: <code>lost_item_list</code>\n- event\\_name: <code>DA2</code>\n- event\\_label: <code>board__lost_item_list__filter__apply__click</code>\n- value: 분실물\n- event\\_category: <code>click</code>\n### 참고사진 (기능 표시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n웹 — 필터 적용하기\n\n<image source=\"notion-file-block://12702219-54bc-83af-b392-81c3ca7b4c9d/90c255e1-0ce5-4162-abae-ccf4d764f9e7?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=11-23_web.png\" />\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n모바일 — 필터 적용하기\n\n<image source=\"notion-file-block://2a202219-54bc-823a-a1b1-81c9f2203568/f58947d7-1d8a-4fea-ab9b-047184c8dc5c?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=11-23_mobile.png\" />\n</column>\n</columns>\n</toggle>",
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : lost\\_item\\_filter\\_apply\n- value : 분실물\n- event\\_category : click\n- 참고사진\n\n<image source=\"notion-file-block://24e02219-54bc-83d6-878b-017ebf9a1959/74f83c86-4d2a-4d07-bfc6-b7ab007d7c92?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n\n<image source=\"notion-file-block://51e02219-54bc-82f9-a15a-81bf82732317/bf34cf12-59e5-4241-a403-c958481ff7ae?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅\n\n- screen\\_view: <code>lost_item_list</code>\n- event\\_name: <code>DA2</code>\n- event\\_label: <code>board__lost_item_list__filter__apply__click</code>\n- value: 분실물\n- event\\_category: <code>click</code>\n\n### 참고사진 (기능 표시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n웹 — 필터 적용하기\n\n<image source=\"notion-file-block://12702219-54bc-83af-b392-81c3ca7b4c9d/90c255e1-0ce5-4162-abae-ccf4d764f9e7?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=11-23_web.png\" />\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n모바일 — 필터 적용하기\n\n<image source=\"notion-file-block://2a202219-54bc-823a-a1b1-81c9f2203568/f58947d7-1d8a-4fea-ab9b-047184c8dc5c?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=11-23_mobile.png\" />\n</column>\n</columns>\n</toggle>",
         "last_edited_at": "2026-11-23T13:38:35.915Z"
       },
       "manifest": {
@@ -972,8 +972,8 @@
         ],
         "status": "완료",
         "source_last_edited_at": "2026-11-23T13:38:35.915Z",
-        "source_body_sha256": "83a9e79b48c6d23cdb573f2807ee05f6df3e52dfed65d19c617ad7375dd491f8",
-        "output_sha256": "c1fb8bd7799ea0c9447e048e3eadb1c3f0e1d30a7765014897d49aee11246c22",
+        "source_body_sha256": "b9216b2cbd95380388caed263d8e95f1d1945b3eaa58c6852ae87c7dedb11bc7",
+        "output_sha256": "cb5c82a80607ffeb41b54d7477f5bb27876e8d826e620a98472266acf61f7caa",
         "image_ids": [
           "74f83c86-4d2a-4d07-bfc6-b7ab007d7c92",
           "bf34cf12-59e5-4241-a403-c958481ff7ae",
