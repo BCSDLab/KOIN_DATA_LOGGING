@@ -114,6 +114,25 @@ export function verifyCurrent(root,{imageCache}={}){
   }
  }
 
+ const presentationPath='docs/current/legacy-presentation.json';
+ if(fs.existsSync(safe(presentationPath))){
+  const seen=new Set();
+  for(const item of json(presentationPath).pages){
+   const at=pages.findIndex(p=>p.path===item.path),m=pages[at];
+   const title=m?.title,marker='[레거시·중복 원문] ';
+   const expected=title?.startsWith('[레거시] ')?title.trimEnd():title?.startsWith(marker)?'[레거시] '+title.slice(marker.length).trimEnd()+' · 중복 원문':'[레거시] '+title?.trimEnd();
+   const service=item.path.split('/')[1];
+   const valid=m&&!seen.has(item.path)&&m.notion_id===item.notion_id&&title===item.original_title&&
+    m.output_sha256===item.original_output_sha256&&!/^(02|22)-/.test(service)&&
+    /레거시|래거시/.test(service+title)&&item.display_title===expected;
+   check(valid,'Invalid legacy presentation '+item.path);
+   if(!valid)continue;
+   const raw=read(item.path),heading=Buffer.from('# '+item.display_title+'\n');
+   check(raw.subarray(0,heading.length).equals(heading),'Legacy display heading '+item.path);
+   check(sha256(Buffer.concat([Buffer.from('# '+title+'\n'),raw.subarray(heading.length)]))===item.original_output_sha256,'Legacy presentation must preserve all source content '+item.path);
+   pages[at]={...m,display_title:item.display_title,output_sha256:item.output_sha256};seen.add(item.path);
+  }
+ }
  check(new Set(manifests.map(s=>s.service)).size===summary.services.length,'Service uniqueness');
  const ids=new Set(),files=new Set(),images=new Map();
  for(const name of fs.readdirSync(safe(META+'/images')).filter(n=>n.endsWith('.json'))){
@@ -144,7 +163,7 @@ export function verifyCurrent(root,{imageCache}={}){
   const outside=text.slice(0,sourceBody.index)+text.slice(sourceBody.index+sourceBody[0].length);
   check(!/^(?:#{1,6}\s*(?:새|과거|이전)\s*로깅|\s*[-*]?\s*(?:event_label|event_name|event_category|screen_view|value|설명)\s*:)/m.test(outside),'Logging fields outside source body '+m.path);
   const body=sourceBody[1];
-  check(text.startsWith('# '+m.title+'\n'),'Title '+m.path);
+  check(text.startsWith('# '+(m.display_title||m.title)+'\n'),'Title '+m.path);
   check(text.includes('[Notion 기준 명세]('+m.notion_url+')'),'Canonical source link '+m.path);
   check(text.includes('원본 ID: '+String.fromCharCode(96)+m.notion_id+String.fromCharCode(96)),'Canonical source ID '+m.path);
   check(/^https:\/\/app\.notion\.com\/p\/[a-f0-9]{32}$/.test(m.notion_url),'Invalid Notion URL '+m.path);

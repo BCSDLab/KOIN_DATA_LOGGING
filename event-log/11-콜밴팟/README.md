@@ -4,6 +4,8 @@
 
 Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 목록입니다.
 
+## 현행 명세
+
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
 | [1-4 콜밴팟 알림 아이콘 클릭](1-4-%EC%BD%9C%EB%B0%B4%ED%8C%9F-%EC%95%8C%EB%A6%BC-%EC%95%84%EC%9D%B4%EC%BD%98-%ED%81%B4%EB%A6%AD.md) | ANDROID | [원문](https://app.notion.com/p/61f0221954bc82eeaae10151ec86ca7e) |
@@ -68,5 +70,12 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 | [6.7동아리_행사수정확정 클릭](6.7%EB%8F%99%EC%95%84%EB%A6%AC_%ED%96%89%EC%82%AC%EC%88%98%EC%A0%95%ED%99%95%EC%A0%95-%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/b120221954bc83438484818c41305a51) |
 | [6.8동아리_행사수정취소 클릭](6.8%EB%8F%99%EC%95%84%EB%A6%AC_%ED%96%89%EC%82%AC%EC%88%98%EC%A0%95%EC%B7%A8%EC%86%8C-%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/da20221954bc8213bf4d814e0b03f51a) |
 | [6.9동아리_행사삭제 클릭](6.9%EB%8F%99%EC%95%84%EB%A6%AC_%ED%96%89%EC%82%AC%EC%82%AD%EC%A0%9C-%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/2830221954bc82248a99814370e9b303) |
+
+## 레거시
+
+이 서비스의 과거 명세와 이미지를 보존합니다. 현행 구현에는 위의 현행 명세를 사용하세요.
+
+| 명세 | 플랫폼 | Notion |
+| --- | --- | --- |
 | [[레거시] 1-1 메인 → 콜밴팟 모집 보기](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-1-1-%EB%A9%94%EC%9D%B8-%E2%86%92-%EC%BD%9C%EB%B0%B4%ED%8C%9F-%EB%AA%A8%EC%A7%91-%EB%B3%B4%EA%B8%B0.md) | ANDROID, IOS | [원문](https://app.notion.com/p/aa70221954bc83f0b9c301f5cbbadf5a) |
 | [[레거시] 1-3 카테고리 → 콜밴팟 모집](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-1-3-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%EC%BD%9C%EB%B0%B4%ED%8C%9F-%EB%AA%A8%EC%A7%91.md) | ANDROID, IOS | [원문](https://app.notion.com/p/9270221954bc8315a1b901f156c7d7d7) |

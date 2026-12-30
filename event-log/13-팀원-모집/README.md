@@ -6,6 +6,8 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 
 [팀원모집 로깅 검수 (09.12) 참고문서](../../docs/current/team-recruitment-review-20260912.md) — 과거 검수 기간의 기록입니다. 오늘의 수집 결과와 구분합니다.
 
+## 현행 명세
+
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
 | [0-1. 알림 내부_알림 항목 클릭](0-1.-%EC%95%8C%EB%A6%BC-%EB%82%B4%EB%B6%80_%EC%95%8C%EB%A6%BC-%ED%95%AD%EB%AA%A9-%ED%81%B4%EB%A6%AD.md) | IOS, ANDROID, WEB | [원문](https://app.notion.com/p/3af0221954bc83eba43c013ffceb3687) |
@@ -39,4 +41,11 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 | [8. 필터 클릭](8.-%ED%95%84%ED%84%B0-%ED%81%B4%EB%A6%AD.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/4530221954bc82ffb2ca01cdb1bcf623) |
 | [9-1. 필터 클릭 및 내부](9-1.-%ED%95%84%ED%84%B0-%ED%81%B4%EB%A6%AD-%EB%B0%8F-%EB%82%B4%EB%B6%80.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/40c0221954bc83a08071019be3760678) |
 | [9. 내가 작성한 모집글](9.-%EB%82%B4%EA%B0%80-%EC%9E%91%EC%84%B1%ED%95%9C-%EB%AA%A8%EC%A7%91%EA%B8%80.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/e940221954bc8341a1eb818608f79a6d) |
-| [[레거시·중복 원문] 14. 카테고리_팀원 모집 진입 (클릭) - 추가된 로깅](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%C2%B7%EC%A4%91%EB%B3%B5-%EC%9B%90%EB%AC%B8%5D-14.-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC_%ED%8C%80%EC%9B%90-%EB%AA%A8%EC%A7%91-%EC%A7%84%EC%9E%85-%28%ED%81%B4%EB%A6%AD%29-%EC%B6%94%EA%B0%80%EB%90%9C-%EB%A1%9C%EA%B9%85.md) | ANDROID, IOS | [원문](https://app.notion.com/p/da80221954bc8248b007014bc11d91be) |
+
+## 레거시
+
+이 서비스의 과거 명세와 이미지를 보존합니다. 현행 구현에는 위의 현행 명세를 사용하세요.
+
+| 명세 | 플랫폼 | Notion |
+| --- | --- | --- |
+| [[레거시] 14. 카테고리_팀원 모집 진입 (클릭) - 추가된 로깅 · 중복 원문](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%C2%B7%EC%A4%91%EB%B3%B5-%EC%9B%90%EB%AC%B8%5D-14.-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC_%ED%8C%80%EC%9B%90-%EB%AA%A8%EC%A7%91-%EC%A7%84%EC%9E%85-%28%ED%81%B4%EB%A6%AD%29-%EC%B6%94%EA%B0%80%EB%90%9C-%EB%A1%9C%EA%B9%85.md) | ANDROID, IOS | [원문](https://app.notion.com/p/da80221954bc8248b007014bc11d91be) |

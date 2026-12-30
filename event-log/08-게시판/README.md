@@ -22,3 +22,14 @@
 - [교내 시설물 정보](%EA%B5%90%EB%82%B4%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%A0%95%EB%B3%B4/README.md) — 진입 동작 2개·레거시 원문 1개
 
 문서 수는 고유 이벤트 수와 다를 수 있습니다. 기존 개별 명세 파일과 이미지 경로는 유지합니다.
+
+## 레거시
+
+게시판의 과거 명세입니다. 현행 목록과 구분해 보존합니다.
+
+| 명세 | 플랫폼 | Notion |
+| --- | --- | --- |
+| [[레거시] 2-3. 공지사항_클릭 (레거시)](2-3.-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_%ED%81%B4%EB%A6%AD-%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | ANDROID, IOS | [원문](https://app.notion.com/p/adc0221954bc82c99b1a0195e579b8a6) |
+| [[레거시] 10-3. 카테고리_교내 시설물 정보_클릭](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-10-3.-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC_%EA%B5%90%EB%82%B4-%EC%8B%9C%EC%84%A4%EB%AC%BC-%EC%A0%95%EB%B3%B4_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/fc20221954bc83e4b00b81ddea5deb74) |
+| [[레거시] 11-15.카테고리_채팅(쪽지)_클릭](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-11-15.%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC_%EC%B1%84%ED%8C%85%28%EC%AA%BD%EC%A7%80%29_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/25b0221954bc82128e37012207cdd581) |
+| [[레거시] 11-21. 카테고리_분실물_클릭 · 중복 원문](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%C2%B7%EC%A4%91%EB%B3%B5-%EC%9B%90%EB%AC%B8%5D-11-21.-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC_%EB%B6%84%EC%8B%A4%EB%AC%BC_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/8520221954bc824885bc81f310b96d29) |

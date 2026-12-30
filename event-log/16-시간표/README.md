@@ -4,6 +4,8 @@
 
 Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 목록입니다.
 
+## 현행 명세
+
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
 | [2-10. 시간표 탈출_뒤로가기버튼](2-10.-%EC%8B%9C%EA%B0%84%ED%91%9C-%ED%83%88%EC%B6%9C_%EB%92%A4%EB%A1%9C%EA%B0%80%EA%B8%B0%EB%B2%84%ED%8A%BC.md) | ANDROID, IOS | [원문](https://app.notion.com/p/cd10221954bc83c582eb01b7addb1ff0) |
@@ -32,6 +34,13 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 | [2-7. 시간표_학기 드롭다운 (클릭)](2-7.-%EC%8B%9C%EA%B0%84%ED%91%9C_%ED%95%99%EA%B8%B0-%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%28%ED%81%B4%EB%A6%AD%29.md) | WEB | [원문](https://app.notion.com/p/5240221954bc833283d98127b097a84a) |
 | [2-8. 시간표_커리큘럼 (클릭)](2-8.-%EC%8B%9C%EA%B0%84%ED%91%9C_%EC%BB%A4%EB%A6%AC%ED%81%98%EB%9F%BC-%28%ED%81%B4%EB%A6%AD%29.md) | WEB | [원문](https://app.notion.com/p/50c0221954bc828ab2e501134fa6bb43) |
 | [2-9. 시간표 검색_돋보기 (클릭)](2-9.-%EC%8B%9C%EA%B0%84%ED%91%9C-%EA%B2%80%EC%83%89_%EB%8F%8B%EB%B3%B4%EA%B8%B0-%28%ED%81%B4%EB%A6%AD%29.md) | WEB | [원문](https://app.notion.com/p/f590221954bc8245839d815022d80f1d) |
-| [[레거시·이관 원문] 2-5. (앱, 반응형 웹) 햄버거_시간표](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%C2%B7%EC%9D%B4%EA%B4%80-%EC%9B%90%EB%AC%B8%5D-2-5.-%28%EC%95%B1%2C-%EB%B0%98%EC%9D%91%ED%98%95-%EC%9B%B9%29-%ED%96%84%EB%B2%84%EA%B1%B0_%EC%8B%9C%EA%B0%84%ED%91%9C.md) | ANDROID, IOS | [원문](https://app.notion.com/p/9d40221954bc837fa57201c1f0cf166c) |
-| [[레거시·중복 명세] 2-22. (웹) 시간표_모의 수강신청 (클릭)](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%C2%B7%EC%A4%91%EB%B3%B5-%EB%AA%85%EC%84%B8%5D-2-22.-%28%EC%9B%B9%29-%EC%8B%9C%EA%B0%84%ED%91%9C_%EB%AA%A8%EC%9D%98-%EC%88%98%EA%B0%95%EC%8B%A0%EC%B2%AD-%28%ED%81%B4%EB%A6%AD%29.md) | WEB | [원문](https://app.notion.com/p/5cc0221954bc820cbc628127334ac8a1) |
-| [[레거시·중복 원문] 2-21. (앱, 반응형 웹) 카테고리_시간표 진입 (클릭) - 추가된 로깅](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%C2%B7%EC%A4%91%EB%B3%B5-%EC%9B%90%EB%AC%B8%5D-2-21.-%28%EC%95%B1%2C-%EB%B0%98%EC%9D%91%ED%98%95-%EC%9B%B9%29-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC_%EC%8B%9C%EA%B0%84%ED%91%9C-%EC%A7%84%EC%9E%85-%28%ED%81%B4%EB%A6%AD%29-%EC%B6%94%EA%B0%80%EB%90%9C-%EB%A1%9C%EA%B9%85.md) | ANDROID, IOS | [원문](https://app.notion.com/p/98b0221954bc83efaf6501e4310311c5) |
+
+## 레거시
+
+이 서비스의 과거 명세와 이미지를 보존합니다. 현행 구현에는 위의 현행 명세를 사용하세요.
+
+| 명세 | 플랫폼 | Notion |
+| --- | --- | --- |
+| [[레거시] [레거시·이관 원문] 2-5. (앱, 반응형 웹) 햄버거_시간표](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%C2%B7%EC%9D%B4%EA%B4%80-%EC%9B%90%EB%AC%B8%5D-2-5.-%28%EC%95%B1%2C-%EB%B0%98%EC%9D%91%ED%98%95-%EC%9B%B9%29-%ED%96%84%EB%B2%84%EA%B1%B0_%EC%8B%9C%EA%B0%84%ED%91%9C.md) | ANDROID, IOS | [원문](https://app.notion.com/p/9d40221954bc837fa57201c1f0cf166c) |
+| [[레거시] [레거시·중복 명세] 2-22. (웹) 시간표_모의 수강신청 (클릭)](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%C2%B7%EC%A4%91%EB%B3%B5-%EB%AA%85%EC%84%B8%5D-2-22.-%28%EC%9B%B9%29-%EC%8B%9C%EA%B0%84%ED%91%9C_%EB%AA%A8%EC%9D%98-%EC%88%98%EA%B0%95%EC%8B%A0%EC%B2%AD-%28%ED%81%B4%EB%A6%AD%29.md) | WEB | [원문](https://app.notion.com/p/5cc0221954bc820cbc628127334ac8a1) |
+| [[레거시] 2-21. (앱, 반응형 웹) 카테고리_시간표 진입 (클릭) - 추가된 로깅 · 중복 원문](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%C2%B7%EC%A4%91%EB%B3%B5-%EC%9B%90%EB%AC%B8%5D-2-21.-%28%EC%95%B1%2C-%EB%B0%98%EC%9D%91%ED%98%95-%EC%9B%B9%29-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC_%EC%8B%9C%EA%B0%84%ED%91%9C-%EC%A7%84%EC%9E%85-%28%ED%81%B4%EB%A6%AD%29-%EC%B6%94%EA%B0%80%EB%90%9C-%EB%A1%9C%EA%B9%85.md) | ANDROID, IOS | [원문](https://app.notion.com/p/98b0221954bc83efaf6501e4310311c5) |

@@ -37,6 +37,28 @@ function fixture(t){
 }
 test('current source snapshot, metadata, references and image bytes all pass',t=>{const f=fixture(t);assert.deepEqual(verifyCurrent(f.root).errors,[]);});
 
+function legacyPresentationFixture(t){
+ const f=fixture(t),title='Sample 레거시';
+ f.mutate(s=>s.replace('# Sample\n','# '+title+'\n'));
+ f.manifest.pages[0].title=title;f.write(META+'/services/01.json',JSON.stringify(f.manifest));
+ const sources=JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(f.root,META+'/source-pages.json.gz'))));
+ sources[0].title=title;const gz=zlib.gzipSync(JSON.stringify(sources));fs.writeFileSync(path.join(f.root,META+'/source-pages.json.gz'),gz);
+ const summary=JSON.parse(f.read(META+'/summary.json'));summary.source_snapshot.sha256=sha256(gz);f.write(META+'/summary.json',JSON.stringify(summary));
+ const original=f.read(f.doc),display=original.replace('# '+title+'\n','# [레거시] '+title+'\n');
+ f.write(f.doc,display);
+ const entry={path:f.doc,notion_id:f.manifest.pages[0].notion_id,original_title:title,display_title:'[레거시] '+title,original_output_sha256:sha256(original),output_sha256:sha256(display)};
+ f.write('docs/current/legacy-presentation.json',JSON.stringify({pages:[entry]}));
+ return {...f,entry};
+}
+test('legacy display heading preserves source identity and every field',t=>{
+ const f=legacyPresentationFixture(t);assert.deepEqual(verifyCurrent(f.root).errors,[]);
+});
+test('legacy display metadata cannot excuse a logging value change',t=>{
+ const f=legacyPresentationFixture(t),tampered=f.read(f.doc).replace('- value: 새 값','- value: 바뀐 값');
+ f.write(f.doc,tampered);f.entry.output_sha256=sha256(tampered);f.write('docs/current/legacy-presentation.json',JSON.stringify({pages:[f.entry]}));
+ assert.ok(verifyCurrent(f.root).errors.some(e=>e.includes('preserve all source content')));
+});
+
 test('a linked subsection index retains canonical document coverage',t=>{
  const f=fixture(t),index='event-log/01-service/README.md';
  f.write(index,f.read(index).replace('[Sample](sample.md)','[Lost items](lost/README.md)'));

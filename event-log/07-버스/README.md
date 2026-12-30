@@ -4,11 +4,10 @@
 
 Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 목록입니다.
 
+## 현행 명세
+
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
-| [1-11. 셔틀 탑승권_클릭 (레거시)](1-11.-%EC%85%94%ED%8B%80-%ED%83%91%EC%8A%B9%EA%B6%8C_%ED%81%B4%EB%A6%AD-%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/e550221954bc83fca3508135c012c504) |
-| [1-12. 버스 시간표_클릭 (레거시)](1-12.-%EB%B2%84%EC%8A%A4-%EC%8B%9C%EA%B0%84%ED%91%9C_%ED%81%B4%EB%A6%AD-%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/9310221954bc8278a36f01f028ea8014) |
-| [1-13. 교통편 조회하기_클릭 (레거시)](1-13.-%EA%B5%90%ED%86%B5%ED%8E%B8-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0_%ED%81%B4%EB%A6%AD-%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/2b30221954bc827b952a81d9c6dc5b1e) |
 | [2-1. 헤더_버스 시간표_클릭](2-1.-%ED%97%A4%EB%8D%94_%EB%B2%84%EC%8A%A4-%EC%8B%9C%EA%B0%84%ED%91%9C_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/28a0221954bc839eb21e81298d0de8fa) |
 | [2-2. 푸터_버스 시간표_클릭](2-2.-%ED%91%B8%ED%84%B0_%EB%B2%84%EC%8A%A4-%EC%8B%9C%EA%B0%84%ED%91%9C_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/4690221954bc8279b61001155cdbc34e) |
 | [2-3. 헤더_버스 교통편_클릭](2-3.-%ED%97%A4%EB%8D%94_%EB%B2%84%EC%8A%A4-%EA%B5%90%ED%86%B5%ED%8E%B8_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/4c30221954bc823eb7e7011f96a4964b) |
@@ -48,4 +47,14 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 | [5-7. 뒤로가기_클릭](5-7.-%EB%92%A4%EB%A1%9C%EA%B0%80%EA%B8%B0_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/0860221954bc83deaa2081008af6e0ea) |
 | [5-8. 닫기_클릭](5-8.-%EB%8B%AB%EA%B8%B0_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/c3b0221954bc8335a4a001de5c0e03f4) |
 | [5-9. 출발 시각 설정_클릭](5-9.-%EC%B6%9C%EB%B0%9C-%EC%8B%9C%EA%B0%81-%EC%84%A4%EC%A0%95_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/a470221954bc82199dfa81002cf96ee2) |
+
+## 레거시
+
+이 서비스의 과거 명세와 이미지를 보존합니다. 현행 구현에는 위의 현행 명세를 사용하세요.
+
+| 명세 | 플랫폼 | Notion |
+| --- | --- | --- |
+| [[레거시] 1-11. 셔틀 탑승권_클릭 (레거시)](1-11.-%EC%85%94%ED%8B%80-%ED%83%91%EC%8A%B9%EA%B6%8C_%ED%81%B4%EB%A6%AD-%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/e550221954bc83fca3508135c012c504) |
+| [[레거시] 1-12. 버스 시간표_클릭 (레거시)](1-12.-%EB%B2%84%EC%8A%A4-%EC%8B%9C%EA%B0%84%ED%91%9C_%ED%81%B4%EB%A6%AD-%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/9310221954bc8278a36f01f028ea8014) |
+| [[레거시] 1-13. 교통편 조회하기_클릭 (레거시)](1-13.-%EA%B5%90%ED%86%B5%ED%8E%B8-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0_%ED%81%B4%EB%A6%AD-%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/2b30221954bc827b952a81d9c6dc5b1e) |
 | [[레거시] 1-14. 메인_버스_클릭](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-1-14.-%EB%A9%94%EC%9D%B8_%EB%B2%84%EC%8A%A4_%ED%81%B4%EB%A6%AD.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/5960221954bc83a58f77813a873d7e1d) |

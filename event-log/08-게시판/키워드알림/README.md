@@ -23,7 +23,7 @@
 | [7-9. 알림설정_공지사항 키워드 알림_클릭](../7-9.-%EC%95%8C%EB%A6%BC%EC%84%A4%EC%A0%95_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%95%8C%EB%A6%BC_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/6090221954bc8350ae8101d27555cf97) |
 | [9-1. 키워드 게시물_알림](../9-1.-%ED%82%A4%EC%9B%8C%EB%93%9C-%EA%B2%8C%EC%8B%9C%EB%AC%BC_%EC%95%8C%EB%A6%BC.md) | ANDROID, IOS | [원문](https://app.notion.com/p/ac40221954bc83939c6081bb6a96285c) |
 
-## 레거시 원문
+## 레거시
 
 과거 정의·이미지를 보존한 이력입니다. 현행 전송 계약으로 새로 등록하지 않습니다.
 
