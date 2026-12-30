@@ -29,6 +29,6 @@
 
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
-| [7-3. 새 키워드 추가_클릭](../7-3.-%EC%83%88-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%B6%94%EA%B0%80_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/dcf0221954bc823f9f7e81801cc043ec) |
-| [7-4. [알림받을 키워드] 입력값 >> DB저장 (1)](../7-4.-%5B%EC%95%8C%EB%A6%BC%EB%B0%9B%EC%9D%84-%ED%82%A4%EC%9B%8C%EB%93%9C%5D-%EC%9E%85%EB%A0%A5%EA%B0%92-DB%EC%A0%80%EC%9E%A5-%281%29.md) | ANDROID, IOS | [원문](https://app.notion.com/p/d410221954bc8342ba9c81d99f7d0e49) |
-| [8-3. 키워드 관리 진입 배너_클릭](../8-3.-%ED%82%A4%EC%9B%8C%EB%93%9C-%EA%B4%80%EB%A6%AC-%EC%A7%84%EC%9E%85-%EB%B0%B0%EB%84%88_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/cfd0221954bc82d7913c01d7e9442395) |
+| [[레거시] 7-3. 새 키워드 추가_클릭](../7-3.-%EC%83%88-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%B6%94%EA%B0%80_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/dcf0221954bc823f9f7e81801cc043ec) |
+| [[레거시] 7-4. [알림받을 키워드] 입력값 >> DB저장 (1)](../7-4.-%5B%EC%95%8C%EB%A6%BC%EB%B0%9B%EC%9D%84-%ED%82%A4%EC%9B%8C%EB%93%9C%5D-%EC%9E%85%EB%A0%A5%EA%B0%92-DB%EC%A0%80%EC%9E%A5-%281%29.md) | ANDROID, IOS | [원문](https://app.notion.com/p/d410221954bc8342ba9c81d99f7d0e49) |
+| [[레거시] 8-3. 키워드 관리 진입 배너_클릭](../8-3.-%ED%82%A4%EC%9B%8C%EB%93%9C-%EA%B4%80%EB%A6%AC-%EC%A7%84%EC%9E%85-%EB%B0%B0%EB%84%88_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/cfd0221954bc82d7913c01d7e9442395) |

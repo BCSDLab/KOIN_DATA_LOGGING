@@ -12,7 +12,7 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 | --- | --- | --- |
 | [[레거시] 1-1 회원가입 진입(클릭)](1-1-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EC%A7%84%EC%9E%85%28%ED%81%B4%EB%A6%AD%29.md) | WEB | [원문](https://app.notion.com/p/73a0221954bc82cda2a7812ab5d6a959) |
 | [[레거시] 1-1. (웹) 회원가입 (클릭)](1-1.-%28%EC%9B%B9%29-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%28%ED%81%B4%EB%A6%AD%29.md) | WEB | [원문](https://app.notion.com/p/6840221954bc83e8870201a4124f7382) |
-| [[레거시] 1-12. (앱, 웹) 회원가입 완료 성공 ](1-12.-%28%EC%95%B1%2C-%EC%9B%B9%29-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EC%99%84%EB%A3%8C-%EC%84%B1%EA%B3%B5.md) | WEB | [원문](https://app.notion.com/p/4030221954bc83f4843e011fe427736d) |
+| [[레거시] 1-12. (앱, 웹) 회원가입 완료 성공](1-12.-%28%EC%95%B1%2C-%EC%9B%B9%29-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EC%99%84%EB%A3%8C-%EC%84%B1%EA%B3%B5.md) | WEB | [원문](https://app.notion.com/p/4030221954bc83f4843e011fe427736d) |
 | [[레거시] 1-2. (웹) 로그인 (클릭)](1-2.-%28%EC%9B%B9%29-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%28%ED%81%B4%EB%A6%AD%29.md) | WEB | [원문](https://app.notion.com/p/ae50221954bc83269a9a81bd9e8b9fca) |
 | [[레거시] 1-3. (웹) 정보수정 (클릭)](1-3.-%28%EC%9B%B9%29-%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95-%28%ED%81%B4%EB%A6%AD%29.md) | WEB | [원문](https://app.notion.com/p/8fc0221954bc8378b8e501735c3d4ef2) |
 | [[레거시] 1-5. (앱, 반응형 웹) 햄버거_로그인 (클릭)](1-5.-%28%EC%95%B1%2C-%EB%B0%98%EC%9D%91%ED%98%95-%EC%9B%B9%29-%ED%96%84%EB%B2%84%EA%B1%B0_%EB%A1%9C%EA%B7%B8%EC%9D%B8-%28%ED%81%B4%EB%A6%AD%29.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/8280221954bc8372813881b37edd2902) |

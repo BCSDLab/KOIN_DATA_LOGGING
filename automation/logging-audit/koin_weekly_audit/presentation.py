@@ -6,9 +6,12 @@ import re
 def legacy_display_title(title):
     if title.startswith('[레거시] '):
         return title.rstrip()
-    marker = '[레거시·중복 원문] '
-    if title.startswith(marker):
-        return ('[레거시] ' + title[len(marker):].rstrip() + ' · 중복 원문')
+    for marker, note in [('[레거시·중복 원문] ', '중복 원문'),
+                         ('[레거시·중복 명세] ', '중복 명세'),
+                         ('[레거시·이관 원문] ', '이관 원문'),
+                         ('[레거시 원문] ', '원문')]:
+        if title.startswith(marker):
+            return '[레거시] ' + title[len(marker):].rstrip() + ' · ' + note
     return '[레거시] ' + title.rstrip()
 
 
@@ -25,7 +28,9 @@ def apply_legacy_presentation(root, index):
                 previous['title'] != item['original_title'] or
                 previous['output_sha256'] != item['original_output_sha256'] or
                 rel.split('/')[1].startswith(('02-', '22-')) or
-                not re.search('레거시|래거시', rel.split('/')[1] + previous['title']) or
+                not (re.search('레거시|래거시', rel.split('/')[1] + previous['title']) or
+                     re.search(r'(?m)^원문 상태:\s*레거시\s*$',
+                               (root/rel).read_text(encoding='utf8').split('<!-- notion-body:start -->')[0])) or
                 item['display_title'] != legacy_display_title(previous['title'])):
             raise ValueError('Invalid legacy display title identity')
         raw = (root / rel).read_bytes()

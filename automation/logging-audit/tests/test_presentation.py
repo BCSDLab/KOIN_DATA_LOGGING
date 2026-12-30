@@ -4,10 +4,18 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from koin_weekly_audit.presentation import apply_legacy_presentation
+from koin_weekly_audit.presentation import apply_legacy_presentation, legacy_display_title
 
 
 class LegacyPresentationTest(unittest.TestCase):
+    def test_legacy_markers_are_shown_once_and_keep_their_note(self):
+        for prefix, note in [('[레거시 원문]', '원문'), ('[레거시·중복 명세]', '중복 명세'),
+                             ('[레거시·중복 원문]', '중복 원문'), ('[레거시·이관 원문]', '이관 원문')]:
+            with self.subTest(prefix=prefix):
+                result = legacy_display_title(prefix+' 시간표')
+                self.assertEqual(result, '[레거시] 시간표 · '+note)
+                self.assertEqual(legacy_display_title(result), result)
+
     def make(self, folder):
         root = Path(folder)
         rel = 'event-log/04-서비스-레거시/sample.md'

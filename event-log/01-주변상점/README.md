@@ -63,7 +63,7 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
-| [[레거시] 1-1 메인 → 상점 카테고리 (클릭) - 레거시](1-1-%EB%A9%94%EC%9D%B8-%E2%86%92-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%28%ED%81%B4%EB%A6%AD%29-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | WEB | [원문](https://app.notion.com/p/75b0221954bc82b5be7c01a52d64be29) |
+| [[레거시] 1-1 메인 → 상점 카테고리 (클릭)- 레거시](1-1-%EB%A9%94%EC%9D%B8-%E2%86%92-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%28%ED%81%B4%EB%A6%AD%29-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | WEB | [원문](https://app.notion.com/p/75b0221954bc82b5be7c01a52d64be29) |
 | [[레거시] 1-1-1 메인 → 주변상점 (클릭) - (레거시)](1-1-1-%EB%A9%94%EC%9D%B8-%E2%86%92-%EC%A3%BC%EB%B3%80%EC%83%81%EC%A0%90-%28%ED%81%B4%EB%A6%AD%29---%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | WEB, WEB (모바일), IOS, ANDROID | [원문](https://app.notion.com/p/c530221954bc8357bd5301267f04988c) |
 | [[레거시] 1-2 햄버거 → 상점 카테고리 (클릭) - 레거시](1-2-%ED%96%84%EB%B2%84%EA%B1%B0-%E2%86%92-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%28%ED%81%B4%EB%A6%AD%29-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/b150221954bc8281b86e81d96cf14724) |
 | [[레거시] 1-5 카테고리 → 주변상점 (클릭) - 레거시](1-5-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%EC%A3%BC%EB%B3%80%EC%83%81%EC%A0%90-%28%ED%81%B4%EB%A6%AD%29---%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | IOS, ANDROID, WEB (모바일) | [원문](https://app.notion.com/p/0240221954bc8334b19b81f35b1409da) |

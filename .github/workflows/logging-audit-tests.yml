@@ -7,6 +7,7 @@ on:
       - docs/current/additional-notion-pages.json
       - docs/current/notion-page-updates.json
       - docs/current/legacy-presentation.json
+      - docs/current/retired-spec-pages.json
       - automation/logging-audit/**
       - .github/workflows/*logging-audit*.yml
   push:
@@ -17,6 +18,7 @@ on:
       - docs/current/additional-notion-pages.json
       - docs/current/notion-page-updates.json
       - docs/current/legacy-presentation.json
+      - docs/current/retired-spec-pages.json
       - automation/logging-audit/**
       - .github/workflows/*logging-audit*.yml
 permissions:

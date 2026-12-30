@@ -1,5 +1,5 @@
 {
-  "reason": "2026-11-27 사용자 확정: 현행 swipe 계약은 IOS 전용. 혼합 페이지의 click은 개별 범위를 보존하며 원본 동기화 스냅샷은 변경하지 않는다.; 2026-11-28 프로필 시간표 명세에 PC 홈의 별도 계약 연결; 2026-11-28 구형 WEB 햄버거 레거시 안내의 실제 적용 범위 정정; 2026-12-28 사용자 확정: 콜밴팟 개별 알림 삭제 click은 IOS·ANDROID, swipe는 IOS 유지; 2026-12-28 사용자 확정: 강제 업데이트 화면 이탈은 IOS·ANDROID; 사용자 확인: 복덕방 3-2 사진 확대 클릭은 WEB 버튼과 ANDROID·IOS 사진 탭을 동일 계약으로 지원",
+  "reason": "2026-11-27 사용자 확정: 현행 swipe 계약은 IOS 전용. 혼합 페이지의 click은 개별 범위를 보존하며 원본 동기화 스냅샷은 변경하지 않는다.; 2026-11-28 프로필 시간표 명세에 PC 홈의 별도 계약 연결; 2026-11-28 구형 WEB 햄버거 레거시 안내의 실제 적용 범위 정정; 2026-12-28 사용자 확정: 콜밴팟 개별 알림 삭제 click은 IOS·ANDROID, swipe는 IOS 유지; 2026-12-28 사용자 확정: 강제 업데이트 화면 이탈은 IOS·ANDROID; 사용자 확인: 복덕방 3-2 사진 확대 클릭은 WEB 버튼과 ANDROID·IOS 사진 탭을 동일 계약으로 지원; 11-23: remove extra filter parameters and descriptions; preserve five fields, historical values and four images; legacy new definitions are display-only legacy notices; previous draft definitions and images remain in historical review sections",
   "pages": [
     {
       "source": {
@@ -930,6 +930,1262 @@
           "aa311b11-50bf-4f6f-a225-7c3e3777f2db",
           "f539475e-bfb4-43e0-8267-fb8a78e01797"
         ]
+      }
+    },
+    {
+      "source": {
+        "id": "1010221954bc838dac6f01b0100de935",
+        "title": "11-23. 분실물_필터_적용_클릭",
+        "service": "게시판",
+        "url": "https://app.notion.com/p/1010221954bc838dac6f01b0100de935",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/1010221954bc838dac6f01b0100de935",
+          "상태": "완료",
+          "이름": "11-23. 분실물\\_필터\\_적용\\_클릭",
+          "태그": [
+            "11.분실물"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : lost\\_item\\_filter\\_apply\n- value : 분실물\n- event\\_category : click\n- 참고사진\n\n<image source=\"notion-file-block://24e02219-54bc-83d6-878b-017ebf9a1959/74f83c86-4d2a-4d07-bfc6-b7ab007d7c92?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n\n<image source=\"notion-file-block://51e02219-54bc-82f9-a15a-81bf82732317/bf34cf12-59e5-4241-a403-c958481ff7ae?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅\n\n- screen\\_view: <code>lost_item_list</code>\n- event\\_name: <code>DA2</code>\n- event\\_label: <code>board__lost_item_list__filter__apply__click</code>\n- value: 분실물\n- event\\_category: <code>click</code>\n### 참고사진 (기능 표시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n웹 — 필터 적용하기\n\n<image source=\"notion-file-block://12702219-54bc-83af-b392-81c3ca7b4c9d/90c255e1-0ce5-4162-abae-ccf4d764f9e7?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=11-23_web.png\" />\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n모바일 — 필터 적용하기\n\n<image source=\"notion-file-block://2a202219-54bc-823a-a1b1-81c9f2203568/f58947d7-1d8a-4fea-ab9b-047184c8dc5c?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=11-23_mobile.png\" />\n</column>\n</columns>\n</toggle>",
+        "last_edited_at": "2026-11-23T13:38:35.915Z"
+      },
+      "manifest": {
+        "notion_id": "1010221954bc838dac6f01b0100de935",
+        "service": "게시판",
+        "title": "11-23. 분실물_필터_적용_클릭",
+        "path": "event-log/08-게시판/11-23.-분실물_필터_적용_클릭.md",
+        "notion_url": "https://app.notion.com/p/1010221954bc838dac6f01b0100de935",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:38:35.915Z",
+        "source_body_sha256": "83a9e79b48c6d23cdb573f2807ee05f6df3e52dfed65d19c617ad7375dd491f8",
+        "output_sha256": "c1fb8bd7799ea0c9447e048e3eadb1c3f0e1d30a7765014897d49aee11246c22",
+        "image_ids": [
+          "74f83c86-4d2a-4d07-bfc6-b7ab007d7c92",
+          "bf34cf12-59e5-4241-a403-c958481ff7ae",
+          "90c255e1-0ce5-4162-abae-ccf4d764f9e7",
+          "f58947d7-1d8a-4fea-ab9b-047184c8dc5c"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "9d30221954bc83d1b16f0105e92d5c52",
+        "title": "3-5-4 상점상세 뒤로 가기 (Logo) - 레거시",
+        "service": "주변상점",
+        "url": "https://app.notion.com/p/9d30221954bc83d1b16f0105e92d5c52",
+        "platforms": [
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/9d30221954bc83d1b16f0105e92d5c52",
+          "상태": "완료",
+          "생성일": "2026-11-23T13:38:16.345Z",
+          "이벤트 이름": "3-5-4 상점상세 뒤로 가기 (Logo) - 레거시",
+          "태그": [
+            "3. 상점 상세 페이지"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n<span color=\"orange\">event\\_params.key</span>\n\n<ul>\n<li>\nevent\\_label : shop\\_detail\\_view\\_back\n</li>\n<li>\nvalue : \\{상점이름\\} \n</li>\n<li>\nevent\\_category : \n\n- <span color=\"orange_bg\">logo</span>\n</li>\n</ul>\n\n<p />\n\n- current\\_page : \\{돌아간 카테고리\\}\n- duration\\_time : 상점 상세보기에서 카테고리로 돌아간 시간.\n\n<p />\n\n---\n\n<p />\n\n카테고리 의미\n\n- 로고 클릭\n\n<p />\n\n<p>\n시간 관련 주의 사항: \n</p>\n\n<ol>\n<li>\n상점 상세보기 페이지에서 어떠한 행위를 해도 상관이 없음. <br />즉 상점 상세보기를 들어온 시간부터 상점 상세보기를 떠난 시간까지 측정 \n</li>\n</ol>\n\n<p />\n\n---\n\n<h3>\n오류사항 \n</h3>\n\n<span color=\"yellow_bg\">햄버거로 나가는걸 측정하지 못하고 있음. </span>\n\n<p>\n웹: \n</p>\n\n<p>\n상점 목록으로 나가면 swipe 이벤트가 찍히고 있음. \n</p>\n\n<p />\n\n<p>\n안드: \n</p>\n\n<p>\nswipe → click \n</p>\n\n<p />\n\n---\n\n<p />\n\n<page url=\"https://app.notion.com/p/cda0221954bc821e98e10152ba778f43\">\n해결 (3)\n</page>\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: 상점 상세 뒤로가기를 나가는 방법(click / swipe / logo)별로 나눠 두었던 로깅이다. 3-5-1 논의대로 하나의 라벨로 합치고 나가는 방법은 value로 구분하므로 새 로깅을 만들지 않는다.\n- 대체 로깅: 3-5-1 상점상세 뒤로 가기 (ShopList) (shop\\_\\_shop\\_detail\\_\\_back\\_\\_click)\n\n### 참고사진 (레거시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n해당 없음 (레거시)\n</column>\n</columns>\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:16.345Z"
+      },
+      "manifest": {
+        "notion_id": "9d30221954bc83d1b16f0105e92d5c52",
+        "service": "주변상점",
+        "title": "3-5-4 상점상세 뒤로 가기 (Logo) - 레거시",
+        "path": "event-log/01-주변상점/3-5-4-상점상세-뒤로-가기-(Logo)-레거시.md",
+        "notion_url": "https://app.notion.com/p/9d30221954bc83d1b16f0105e92d5c52",
+        "platforms": [
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:38:16.345Z",
+        "source_body_sha256": "afa8dd1506c1c5811df6a42909a61e743cdb770a1e1d8f3757e8a537ce2fb8ea",
+        "output_sha256": "19922858f8287a0bfdeb79cb8c8624aee4f0d381e16793c0b481bcb04039cce3",
+        "image_ids": []
+      }
+    },
+    {
+      "source": {
+        "id": "dd80221954bc827b9923818d6909bcc0",
+        "title": "4-1 전화 주문 혜택 클릭 (메인 페이지) - 레거시",
+        "service": "주변상점",
+        "url": "https://app.notion.com/p/dd80221954bc827b9923818d6909bcc0",
+        "platforms": [
+          "WEB",
+          "ANDROID",
+          "IOS"
+        ],
+        "properties": {
+          "platform": [
+            "WEB",
+            "ANDROID",
+            "IOS"
+          ],
+          "url": "https://app.notion.com/p/dd80221954bc827b9923818d6909bcc0",
+          "상태": "완료",
+          "생성일": "2026-11-23T13:38:16.493Z",
+          "이벤트 이름": "4-1 전화 주문 혜택 클릭 (메인 페이지) - 레거시",
+          "태그": [
+            "4. 혜택 페이지"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n<span color=\"orange\">event\\_params.key</span>\n\n<ul>\n<li>\nevent\\_label : main\\_shop\\_benefit\n</li>\n<li>\nvalue : 전화주문혜택\n</li>\n<li>\nevent\\_category : click \n</li>\n<li>\nprevious\\_page : 메인\n</li>\n<li>\ncurrent\\_page : benefit\n</li>\n<li>\nduration\\_time : 메인페이지에서 전화 주문 혜택 페이지로 들어온 시간 (ms)\n\n<image source=\"notion-file-block://8b202219-54bc-8390-bc82-01eb4b5eeb1b/e8a27d5e-a721-4f19-ba9f-82255a52e054?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</li>\n</ul>\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: 메인의 전화 주문 혜택 클릭은 1-1 메인 카테고리 클릭(value 혜택)으로 찍히므로 삭제한다. 새 로깅을 만들지 않는다.\n- 대체 로깅: 1-1 메인 → 상점 카테고리 (클릭) (shop\\_\\_main\\_\\_category\\_\\_click)\n\n### 참고사진 (레거시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n해당 없음 (레거시)\n</column>\n</columns>\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:16.493Z"
+      },
+      "manifest": {
+        "notion_id": "dd80221954bc827b9923818d6909bcc0",
+        "service": "주변상점",
+        "title": "4-1 전화 주문 혜택 클릭 (메인 페이지) - 레거시",
+        "path": "event-log/01-주변상점/4-1-전화-주문-혜택-클릭-(메인-페이지)-레거시.md",
+        "notion_url": "https://app.notion.com/p/dd80221954bc827b9923818d6909bcc0",
+        "platforms": [
+          "WEB",
+          "ANDROID",
+          "IOS"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:38:16.493Z",
+        "source_body_sha256": "aa2915fec5f2d6a37a18da8bd9d0acabf29c3e2c0e41eafa73c5e56dbe8e032e",
+        "output_sha256": "ec32ddad0cefc915e3bd6376a3323ce5453b15dcf7a80b95082875c9ba17b6e6",
+        "image_ids": [
+          "e8a27d5e-a721-4f19-ba9f-82255a52e054"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "16a0221954bc82999ea90189fa66e1be",
+        "title": "3-10. 버스_시간표_대성고속_목적지_클릭",
+        "service": "버스",
+        "url": "https://app.notion.com/p/16a0221954bc82999ea90189fa66e1be",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/16a0221954bc82999ea90189fa66e1be",
+          "구분": "시간표 (WEB / Android / iOS)",
+          "상태": "레거시",
+          "생성일": "2026-11-23T13:38:33.381Z",
+          "이벤트 이름": "3-10. 버스\\_시간표\\_대성고속\\_목적지\\_클릭",
+          "태그": [
+            "3. 버스/교통 상세 페이지"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “bus\\_timetable\\_express”\n- value : “OOO → OOO<b>”</b>\n  - 한기대 → 야우리, 야우리 → 한기대\n- event\\_category : “click”\n- 참고사진\n\n<image source=\"notion-file-block://a9602219-54bc-83e8-a34c-01fd538904e2/a1c54ccd-0863-4210-8273-f0bee77ebc39?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n\n---\n\n<span color=\"orange\">(Android, iOS 재로깅 부탁드립니다)</span>\n\n<code>bus_timetable_express</code>\n\n현재 로깅되어있는 value값이 각각 달라,\n\n<u>value : ‘OOO → OOO’ 으로 Web과 통일 필요</u>\n\n<image source=\"notion-file-block://a3e02219-54bc-83ff-a137-01e73a87e707/b1138ac8-2d03-438f-b68c-05c9ea7dbd9e?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: 지금 앱에 없는 화면(구 시간표의 대성고속 목적지 선택)이라 새 로깅을 만들지 않는다.\n- 대체 로깅: 4-9. 대성버스 운행방면\\_클릭 (<code>bus__bus_timetable__filter__daeseong_direction__select</code>)\n\n### 참고사진 (기능 표시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n웹 — 해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n모바일 — 해당 없음 (레거시)\n</column>\n</columns>\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:33.381Z"
+      },
+      "manifest": {
+        "notion_id": "16a0221954bc82999ea90189fa66e1be",
+        "service": "버스",
+        "title": "3-10. 버스_시간표_대성고속_목적지_클릭",
+        "path": "event-log/07-버스/3-10.-버스_시간표_대성고속_목적지_클릭.md",
+        "notion_url": "https://app.notion.com/p/16a0221954bc82999ea90189fa66e1be",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:33.381Z",
+        "source_body_sha256": "5223fa69c2303fd070d434991c480eed6b1584a7af1e9fd4d9150e75297b1221",
+        "output_sha256": "c3e0f55025b817e5176af94893b5b4e358e33bff619de664551fc03f02a1d15a",
+        "image_ids": [
+          "a1c54ccd-0863-4210-8273-f0bee77ebc39",
+          "b1138ac8-2d03-438f-b68c-05c9ea7dbd9e"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "9ad0221954bc823cbf5781cc98e20226",
+        "title": "3-11. 버스_시간표_시내버스_목적지_클릭",
+        "service": "버스",
+        "url": "https://app.notion.com/p/9ad0221954bc823cbf5781cc98e20226",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/9ad0221954bc823cbf5781cc98e20226",
+          "구분": "시간표 (WEB / Android / iOS)",
+          "상태": "레거시",
+          "생성일": "2026-11-23T13:38:33.053Z",
+          "이벤트 이름": "3-11. 버스\\_시간표\\_시내버스\\_목적지\\_클릭",
+          "태그": [
+            "3. 버스/교통 상세 페이지"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “bus\\_timetable\\_citybus”\n- value : “OOO → OOO<b>”</b>\n  - 병천 → 터미널, 터미널 → 병천\n- event\\_category : “click”\n- 참고사진\n\n<image source=\"notion-file-block://f6802219-54bc-821b-8fde-0163f7bd1240/af3e5dfd-4c44-44ff-b7c2-575845cab611?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: 지금 앱에 없는 화면(구 시간표의 시내버스 목적지 선택)이라 새 로깅을 만들지 않는다.\n- 대체 로깅: 4-11. 시내버스 운행방면\\_클릭 (<code>bus__bus_timetable__filter__city_direction__select</code>)\n\n### 참고사진 (기능 표시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n웹 — 해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n모바일 — 해당 없음 (레거시)\n</column>\n</columns>\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:33.053Z"
+      },
+      "manifest": {
+        "notion_id": "9ad0221954bc823cbf5781cc98e20226",
+        "service": "버스",
+        "title": "3-11. 버스_시간표_시내버스_목적지_클릭",
+        "path": "event-log/07-버스/3-11.-버스_시간표_시내버스_목적지_클릭.md",
+        "notion_url": "https://app.notion.com/p/9ad0221954bc823cbf5781cc98e20226",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:33.053Z",
+        "source_body_sha256": "05a3053730882b407b8ad66036bc4994b122235073eda3c8e9052a8fdc9fcf4c",
+        "output_sha256": "0c127e760ea317b7c79ea030b23a8eef80ca7df00b576c842598e0546e1368bc",
+        "image_ids": [
+          "af3e5dfd-4c44-44ff-b7c2-575845cab611"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "cbf0221954bc82668ac38186162a54c3",
+        "title": "3-12. 버스_시간표_시내버스_버스 번호_클릭",
+        "service": "버스",
+        "url": "https://app.notion.com/p/cbf0221954bc82668ac38186162a54c3",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/cbf0221954bc82668ac38186162a54c3",
+          "구분": "시간표 (WEB / Android / iOS)",
+          "상태": "레거시",
+          "생성일": "2026-11-23T13:38:29.457Z",
+          "이벤트 이름": "3-12. 버스\\_시간표\\_시내버스\\_버스 번호\\_클릭",
+          "태그": [
+            "3. 버스/교통 상세 페이지"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “bus\\_timetable\\_citybus\\_route”\n- value : “OOO번<b>”</b>\n  - 400번, 402번, 405번\n- event\\_category : “click”\n- 참고사진\n\n<image source=\"notion-file-block://e6102219-54bc-8364-9939-016a2a3ead28/056b6698-096b-407a-b777-b9747cac36ec?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: 지금 앱에 없는 화면(구 시간표의 시내버스 번호 선택)이라 새 로깅을 만들지 않는다.\n- 대체 로깅: 4-10. 시내버스 노선\\_클릭 (<code>bus__bus_timetable__filter__city_route__select</code>)\n\n### 참고사진 (기능 표시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n웹 — 해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n모바일 — 해당 없음 (레거시)\n</column>\n</columns>\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:29.457Z"
+      },
+      "manifest": {
+        "notion_id": "cbf0221954bc82668ac38186162a54c3",
+        "service": "버스",
+        "title": "3-12. 버스_시간표_시내버스_버스 번호_클릭",
+        "path": "event-log/07-버스/3-12.-버스_시간표_시내버스_버스-번호_클릭.md",
+        "notion_url": "https://app.notion.com/p/cbf0221954bc82668ac38186162a54c3",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:29.457Z",
+        "source_body_sha256": "45fa4770ad55ebae3d752ff9d0465e6445fb986ae4fb4f07f6cbafe21dfc194e",
+        "output_sha256": "abb7f133367f7c4397b8ff3a336f6ba4dd039df28f1668a2142404bf44fff84a",
+        "image_ids": [
+          "056b6698-096b-407a-b777-b9747cac36ec"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "27d0221954bc8392a64c81fed0bf3722",
+        "title": "3-2. 버스_운행정보_출발지_클릭",
+        "service": "버스",
+        "url": "https://app.notion.com/p/27d0221954bc8392a64c81fed0bf3722",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/27d0221954bc8392a64c81fed0bf3722",
+          "상태": "레거시",
+          "생성일": "2026-11-23T13:38:28.888Z",
+          "이벤트 이름": "3-2. 버스\\_운행정보\\_출발지\\_클릭",
+          "태그": [
+            "3. 버스/교통 상세 페이지"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n# <b>운행정보 (WEB / Android / iOS)</b>\n\n- event\\_label : “bus\\_search\\_departure”\n- value : “\\{드롭다운 목록\\}<b>”</b>\n  - WEB : koreatech / terminal / station\n  - APP : 한기대 / 터미널 / 천안역\n- event\\_category : “click”\n- 참고사진\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: 지금 앱에 없는 화면(운행정보 탭)이라 새 로깅을 만들지 않는다.\n- 대체 로깅: 5-2. 출발지\\_확인\\_클릭 (<code>bus__bus_search__search__departure_confirm__select</code>)\n\n### 참고사진 (기능 표시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n웹 — 해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n모바일 — 해당 없음 (레거시)\n</column>\n</columns>\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:28.888Z"
+      },
+      "manifest": {
+        "notion_id": "27d0221954bc8392a64c81fed0bf3722",
+        "service": "버스",
+        "title": "3-2. 버스_운행정보_출발지_클릭",
+        "path": "event-log/07-버스/3-2.-버스_운행정보_출발지_클릭.md",
+        "notion_url": "https://app.notion.com/p/27d0221954bc8392a64c81fed0bf3722",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:28.888Z",
+        "source_body_sha256": "83815a88067a7d2b21995ffe3441b2558b9636d17c9885f144ad38fa23d00653",
+        "output_sha256": "0c1a911808bfaeef9f6778d067686a34e0a700f7ab5800775ee076033ffd2e9c",
+        "image_ids": []
+      }
+    },
+    {
+      "source": {
+        "id": "a3a0221954bc83d3a90e01a0cf64c5f1",
+        "title": "3-3. 버스_운행정보_도착지_클릭",
+        "service": "버스",
+        "url": "https://app.notion.com/p/a3a0221954bc83d3a90e01a0cf64c5f1",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/a3a0221954bc83d3a90e01a0cf64c5f1",
+          "상태": "레거시",
+          "생성일": "2026-11-23T13:38:32.579Z",
+          "이벤트 이름": "3-3. 버스\\_운행정보\\_도착지\\_클릭",
+          "태그": [
+            "3. 버스/교통 상세 페이지"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n# <b>운행정보 (WEB / Android / iOS)</b>\n\n- event\\_label : “bus\\_search\\_arrival”\n- value : “\\{드롭다운 목록\\}<b>”</b>\n  - WEB : koreatech / terminal / station\n  - APP : 한기대 / 터미널 / 천안역\n- event\\_category : “click”\n- 참고사진\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: 지금 앱에 없는 화면(운행정보 탭)이라 새 로깅을 만들지 않는다.\n- 대체 로깅: 5-4. 도착지\\_확인\\_클릭 (<code>bus__bus_search__search__arrival_confirm__select</code>)\n\n### 참고사진 (기능 표시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n웹 — 해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n모바일 — 해당 없음 (레거시)\n</column>\n</columns>\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:32.579Z"
+      },
+      "manifest": {
+        "notion_id": "a3a0221954bc83d3a90e01a0cf64c5f1",
+        "service": "버스",
+        "title": "3-3. 버스_운행정보_도착지_클릭",
+        "path": "event-log/07-버스/3-3.-버스_운행정보_도착지_클릭.md",
+        "notion_url": "https://app.notion.com/p/a3a0221954bc83d3a90e01a0cf64c5f1",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:32.579Z",
+        "source_body_sha256": "37083071dcd0451eca7e2c8aaa26f2eccb666434b373c073010d07053716aa9e",
+        "output_sha256": "50fc87209dfc71d773a5aff32eb2a7329d386375e5513bfe30ab2a5a46177457",
+        "image_ids": []
+      }
+    },
+    {
+      "source": {
+        "id": "47e0221954bc83e9a4090117ede06706",
+        "title": "3-4. (Android / iOS) 버스_운행정보검색_출발지_클릭",
+        "service": "버스",
+        "url": "https://app.notion.com/p/47e0221954bc83e9a4090117ede06706",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS"
+          ],
+          "url": "https://app.notion.com/p/47e0221954bc83e9a4090117ede06706",
+          "구분": "운행정보검색 (Android / iOS)",
+          "상태": "레거시",
+          "생성일": "2026-11-23T13:38:33.187Z",
+          "이벤트 이름": "3-4. <b>(Android / iOS) </b>버스\\_운행정보검색\\_출발지\\_클릭",
+          "태그": [
+            "3. 버스/교통 상세 페이지"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n# <b>운행정보검색 (Android / iOS)</b>\n\n- event\\_label : “bus\\_search\\_departure”\n- value : “한기대 / 천안역 / 야우리<b>”</b>\n- event\\_category : “click”\n- 참고사진\n\n<image source=\"notion-file-block://e0b02219-54bc-82f2-b171-810d902a8b1e/18cde484-1320-4648-8d85-a0e5bfb902df?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: 지금 앱에 없는 화면(운행정보검색 탭)이라 새 로깅을 만들지 않는다.\n- 대체 로깅: 5-2. 출발지\\_확인\\_클릭 (<code>bus__bus_search__search__departure_confirm__select</code>)\n\n### 참고사진 (기능 표시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n웹 — 해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n모바일 — 해당 없음 (레거시)\n</column>\n</columns>\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:33.187Z"
+      },
+      "manifest": {
+        "notion_id": "47e0221954bc83e9a4090117ede06706",
+        "service": "버스",
+        "title": "3-4. (Android / iOS) 버스_운행정보검색_출발지_클릭",
+        "path": "event-log/07-버스/3-4.-(Android-iOS)-버스_운행정보검색_출발지_클릭.md",
+        "notion_url": "https://app.notion.com/p/47e0221954bc83e9a4090117ede06706",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:33.187Z",
+        "source_body_sha256": "51b28fd5bd4e015bdd377d9008433a4f5233e1290f72a5a49ab98b2752e58e3e",
+        "output_sha256": "6ffb675cdd46af79066bee940ad12d2a31f15fc9df75f1a455521dba31187f94",
+        "image_ids": [
+          "18cde484-1320-4648-8d85-a0e5bfb902df"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "98d0221954bc835dbe50816d4e9e65a8",
+        "title": "3-5. (Android / iOS) 버스_운행정보검색_목적지_클릭",
+        "service": "버스",
+        "url": "https://app.notion.com/p/98d0221954bc835dbe50816d4e9e65a8",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS"
+          ],
+          "url": "https://app.notion.com/p/98d0221954bc835dbe50816d4e9e65a8",
+          "구분": "운행정보검색 (Android / iOS)",
+          "상태": "레거시",
+          "생성일": "2026-11-23T13:38:30.246Z",
+          "이벤트 이름": "3-5. <b>(Android / iOS) </b>버스\\_운행정보검색\\_목적지\\_클릭",
+          "태그": [
+            "3. 버스/교통 상세 페이지"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “bus\\_search\\_arrival”\n- value : “한기대 / 천안역 / 야우리<b>”</b>\n- event\\_category : “click”\n- 참고사진\n\n<image source=\"notion-file-block://12902219-54bc-82cb-82a5-81c996ecec68/d46ab313-37e9-4811-94a8-a181516b8313?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: 지금 앱에 없는 화면(운행정보검색 탭)이라 새 로깅을 만들지 않는다.\n- 대체 로깅: 5-4. 도착지\\_확인\\_클릭 (<code>bus__bus_search__search__arrival_confirm__select</code>)\n\n### 참고사진 (기능 표시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n웹 — 해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n모바일 — 해당 없음 (레거시)\n</column>\n</columns>\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:30.246Z"
+      },
+      "manifest": {
+        "notion_id": "98d0221954bc835dbe50816d4e9e65a8",
+        "service": "버스",
+        "title": "3-5. (Android / iOS) 버스_운행정보검색_목적지_클릭",
+        "path": "event-log/07-버스/3-5.-(Android-iOS)-버스_운행정보검색_목적지_클릭.md",
+        "notion_url": "https://app.notion.com/p/98d0221954bc835dbe50816d4e9e65a8",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:30.246Z",
+        "source_body_sha256": "18059dd453739e0be4484ec80e5629d7b37ecb003f93472ca1bcf6e03014bd91",
+        "output_sha256": "503c5b06289ba96cc8dc36d05250a2941433dde446e81c18d3c9ff05a32c4421",
+        "image_ids": [
+          "d46ab313-37e9-4811-94a8-a181516b8313"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "6f20221954bc83b7af1181d906c691cb",
+        "title": "3-6. (Android / iOS) 버스_운행정보검색_조회_클릭",
+        "service": "버스",
+        "url": "https://app.notion.com/p/6f20221954bc83b7af1181d906c691cb",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS"
+          ],
+          "url": "https://app.notion.com/p/6f20221954bc83b7af1181d906c691cb",
+          "구분": "운행정보검색 (Android / iOS)",
+          "상태": "레거시",
+          "생성일": "2026-11-23T13:38:29.527Z",
+          "이벤트 이름": "3-6. <b>(Android / iOS) </b>버스\\_운행정보검색\\_조회\\_클릭",
+          "태그": [
+            "3. 버스/교통 상세 페이지"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “bus\\_search”\n- value : “조회<b>”</b>\n- event\\_category : “click”\n- 참고사진\n\n<image source=\"notion-file-block://ab702219-54bc-8320-bf56-0145ebaf1b74/b289765f-cc9d-4325-8e76-4e53e7df5701?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: 지금 앱에 없는 화면(운행정보검색 탭)이라 새 로깅을 만들지 않는다.\n- 대체 로깅: 5-6. 조회하기\\_클릭 (<code>bus__bus_search__search__click</code>)\n\n### 참고사진 (기능 표시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n웹 — 해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n모바일 — 해당 없음 (레거시)\n</column>\n</columns>\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:29.527Z"
+      },
+      "manifest": {
+        "notion_id": "6f20221954bc83b7af1181d906c691cb",
+        "service": "버스",
+        "title": "3-6. (Android / iOS) 버스_운행정보검색_조회_클릭",
+        "path": "event-log/07-버스/3-6.-(Android-iOS)-버스_운행정보검색_조회_클릭.md",
+        "notion_url": "https://app.notion.com/p/6f20221954bc83b7af1181d906c691cb",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:29.527Z",
+        "source_body_sha256": "d626ef7d8f833a99f2f9bdbd4c5fc4252b92eb5b1bbf31745dd4f12bf52ce449",
+        "output_sha256": "82f44f113a933732f729634e323cc6fd67f516084110c0d56dd0994777929339",
+        "image_ids": [
+          "b289765f-cc9d-4325-8e76-4e53e7df5701"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "6ce0221954bc8304bf2c0188ce32c3ef",
+        "title": "3-9. 버스_시간표_학교셔틀_시간&장소_클릭",
+        "service": "버스",
+        "url": "https://app.notion.com/p/6ce0221954bc8304bf2c0188ce32c3ef",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/6ce0221954bc8304bf2c0188ce32c3ef",
+          "구분": "시간표 (WEB / Android / iOS)",
+          "상태": "레거시",
+          "생성일": "2026-11-23T13:38:32.399Z",
+          "이벤트 이름": "3-9. 버스\\_시간표\\_학교셔틀\\_시간&장소\\_클릭",
+          "태그": [
+            "3. 버스/교통 상세 페이지"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “bus\\_timetable\\_time”\n- value : “\\{드롭다운 목록\\}<b>”</b>\n- event\\_category : “click”\n- 참고사진\n\n<image source=\"notion-file-block://c6102219-54bc-8288-b705-81f209fabe1c/a1c54ccd-0863-4210-8273-f0bee77ebc39?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n\n---\n\n<span color=\"orange\">(web만 재로깅 부탁드립니다)</span>\n\n웹의 경우 event\\_label이 “bus\\_timetable\\_shuttle\\_route”으로 로깅되어 있어 안드, iOS와 상이합니다.<br />event\\_label : “bus\\_timetable\\_shuttle\\_route” → “<u>bus\\_timetable\\_time”</u>로 변경 부탁드립니다.\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: 지금 앱에 없는 화면(구 시간표의 학교셔틀 드롭다운)이라 새 로깅을 만들지 않는다.\n- 대체 로깅: 4-6. 지역별 세부 노선\\_클릭 (<code>bus__bus_timetable__shuttle_route__entry__click</code>)\n\n### 참고사진 (기능 표시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n웹 — 해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n모바일 — 해당 없음 (레거시)\n</column>\n</columns>\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:32.399Z"
+      },
+      "manifest": {
+        "notion_id": "6ce0221954bc8304bf2c0188ce32c3ef",
+        "service": "버스",
+        "title": "3-9. 버스_시간표_학교셔틀_시간&장소_클릭",
+        "path": "event-log/07-버스/3-9.-버스_시간표_학교셔틀_시간&장소_클릭.md",
+        "notion_url": "https://app.notion.com/p/6ce0221954bc8304bf2c0188ce32c3ef",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:32.399Z",
+        "source_body_sha256": "7de8de4691be2ad69b6caa5e1f8897c321bb72118f4fcad8501ee8dc08a70eb5",
+        "output_sha256": "3100292f83a17fc559b696512e3e36713d0094056ea583b84e65def334d25f02",
+        "image_ids": [
+          "a1c54ccd-0863-4210-8273-f0bee77ebc39"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "eb30221954bc83d4b020013668e5172e",
+        "title": "6-3. [검색 키워드] 입력값 >> DB저장",
+        "service": "게시판",
+        "url": "https://app.notion.com/p/eb30221954bc83d4b020013668e5172e",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS"
+          ],
+          "url": "https://app.notion.com/p/eb30221954bc83d4b020013668e5172e",
+          "상태": "레거시",
+          "이름": "6-3. \\[검색 키워드\\] 입력값 >> DB저장",
+          "태그": [
+            "6. 공지글 검색(APP)"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n<p />\n\n<p />\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 설명: 실행한 검색어의 내부 DB 저장 완료를 구분하기 위한 초안.\n- screen\\_view:\n- event\\_name: <code>DA2</code>\n- event\\_label: <code>board__notice_search__search_query__save</code>\n- value: “검색어 저장 완료”\n- event\\_category: <code>success</code>\n- 적용 플랫폼: ANDROID, IOS\n- 참고사항\n  - 본 항목의 기존 요구사항은 검색 키워드 입력값의 DB 저장입니다. 저장 시점과 대상 DB는 구현 확인이 필요합니다.\n  - 위 event\\_name/event\\_label은 저장 완료 분석 이벤트의 후보입니다. 분석 이벤트 전송 여부는 별도로 확정합니다.\n  - 분석 이벤트의 value는 검색어 저장 완료로 두고, 원문 검색어의 내부 DB 저장 명세는 별도로 유지합니다.\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:43.334Z"
+      },
+      "manifest": {
+        "notion_id": "eb30221954bc83d4b020013668e5172e",
+        "service": "게시판",
+        "title": "6-3. [검색 키워드] 입력값 >> DB저장",
+        "path": "event-log/08-게시판/6-3.-[검색-키워드]-입력값-DB저장.md",
+        "notion_url": "https://app.notion.com/p/eb30221954bc83d4b020013668e5172e",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:43.334Z",
+        "source_body_sha256": "a89e6f0200738804fe6f20caa39abc124d9017cea7b4d9f64c815abfcbb55725",
+        "output_sha256": "1da7bb9c5237b81940e7a92a312a10e12ba650153bb58c5e2b4741ebfaad5e8e",
+        "image_ids": []
+      }
+    },
+    {
+      "source": {
+        "id": "dcf0221954bc823f9f7e81801cc043ec",
+        "title": "7-3. 새 키워드 추가_클릭",
+        "service": "게시판",
+        "url": "https://app.notion.com/p/dcf0221954bc823f9f7e81801cc043ec",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS"
+          ],
+          "url": "https://app.notion.com/p/dcf0221954bc823f9f7e81801cc043ec",
+          "상태": "레거시",
+          "이름": "7-3. 새 키워드 추가\\_클릭",
+          "태그": [
+            "7. 키워드 관리(APP)"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n<image source=\"notion-file-block://6fc02219-54bc-8210-866c-81f16c78b6d8/1472d4c9-3e6b-4ad4-b20a-6c7192073aa1?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n\n<p />\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 설명: 공지사항 목록의 새 키워드 추가 버튼 클릭.\n- screen\\_view:\n- event\\_name: <code>DA2</code>\n- event\\_label: <code>board__notice_list__keyword_manage__add_entry</code>\n- value: “새 키워드 추가”\n- event\\_category: <code>click</code>\n- 적용 플랫폼: ANDROID, IOS\n- 참고사항\n  - 관리 화면 진입을 기록하는 항목이며, 키워드 입력값의 실제 저장은 7-4와 구분합니다.\n- 참고사진: 이전 로깅의 참고사진 참조\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:37.155Z"
+      },
+      "manifest": {
+        "notion_id": "dcf0221954bc823f9f7e81801cc043ec",
+        "service": "게시판",
+        "title": "7-3. 새 키워드 추가_클릭",
+        "path": "event-log/08-게시판/7-3.-새-키워드-추가_클릭.md",
+        "notion_url": "https://app.notion.com/p/dcf0221954bc823f9f7e81801cc043ec",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:37.155Z",
+        "source_body_sha256": "7c8f6708f9eaf62483090b74b7898da916a92df2e3ea6331080cff7fde3d86a3",
+        "output_sha256": "b6c52e671a46971c20be31644b9d7419f06f1869e8e1ae356141bc9767d5ea06",
+        "image_ids": [
+          "1472d4c9-3e6b-4ad4-b20a-6c7192073aa1"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "d410221954bc8342ba9c81d99f7d0e49",
+        "title": "7-4. [알림받을 키워드] 입력값 >> DB저장 (1)",
+        "service": "게시판",
+        "url": "https://app.notion.com/p/d410221954bc8342ba9c81d99f7d0e49",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS"
+          ],
+          "url": "https://app.notion.com/p/d410221954bc8342ba9c81d99f7d0e49",
+          "상태": "레거시",
+          "이름": "7-4. \\[알림받을 키워드\\] 입력값 >> DB저장 (1)",
+          "태그": [
+            "7. 키워드 관리(APP)"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n로그인되었을 경우 백엔드 db에 저장하고 로그인이 안되어있다면 클라이언트 서버에 저장\n\n<p />\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 설명: 입력한 알림 키워드의 저장 완료를 구분하기 위한 초안.\n- screen\\_view:\n- event\\_name: <code>DA2</code>\n- event\\_label: <code>board__notice_keyword_manage__keyword__save</code>\n- value: “키워드 저장 완료”\n- event\\_category: <code>success</code>\n- 적용 플랫폼: ANDROID, IOS\n- 참고사항\n  - 로그인 시 백엔드 DB에 저장하고 비로그인 시 클라이언트 서버에 저장한다는 기존 지시를 보존합니다. 비로그인 저장 위치와 성공 판정 기준은 구현 확인이 필요합니다.\n  - 위 event\\_name/event\\_label은 저장 완료 분석 이벤트의 후보입니다. 분석 이벤트 전송 여부는 별도로 확정합니다.\n  - 분석 이벤트의 value는 키워드 저장 완료로 두고, 원문 키워드의 내부 저장 요구사항은 별도로 유지합니다.\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:39.800Z"
+      },
+      "manifest": {
+        "notion_id": "d410221954bc8342ba9c81d99f7d0e49",
+        "service": "게시판",
+        "title": "7-4. [알림받을 키워드] 입력값 >> DB저장 (1)",
+        "path": "event-log/08-게시판/7-4.-[알림받을-키워드]-입력값-DB저장-(1).md",
+        "notion_url": "https://app.notion.com/p/d410221954bc8342ba9c81d99f7d0e49",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:39.800Z",
+        "source_body_sha256": "fa6f8cd362d4ca6306cd1894fda01f055e71a59eb786e8535b9ac300ea92f346",
+        "output_sha256": "2b0b4ba389dd3c306095af329a271dc295ea6e3de4689a755618df19573d126c",
+        "image_ids": []
+      }
+    },
+    {
+      "source": {
+        "id": "39e0221954bc825a870101b32fcf2fe7",
+        "title": "8-1. 더보기_클릭",
+        "service": "게시판",
+        "url": "https://app.notion.com/p/39e0221954bc825a870101b32fcf2fe7",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS"
+          ],
+          "url": "https://app.notion.com/p/39e0221954bc825a870101b32fcf2fe7",
+          "상태": "레거시",
+          "이름": "8-1. 더보기\\_클릭",
+          "태그": [
+            "8. 앱 메인(APP)"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n<ul>\n<li>\nevent\\_label : “app\\_main\\_notice\\_detail”\n</li>\n<li>\nvalue : “더보기<b>”</b>\n</li>\n<li>\nevent\\_category : “click” \n</li>\n<li>\n참고사진\n\n<image source=\"notion-file-block://eaa02219-54bc-82c5-906a-015edda5a834/a86a663e-2e48-4667-b492-cfe805f44c1b?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</li>\n</ul>\n\n<p />\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 설명: 앱 메인 화면의 공지사항 더보기 클릭.\n- screen\\_view:\n- event\\_name: <code>DA2</code>\n- event\\_label: <code>board__main__notice__more_click</code>\n- value: “공지사항 더보기”\n- event\\_category: <code>click</code>\n- 적용 플랫폼: ANDROID, IOS\n- 참고사항\n  - WEB의 1-1과 같은 행동이므로 event\\_label과 value를 공유하고 platform으로 구분합니다.\n- 참고사진: 이전 로깅의 참고사진 참조\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:42.424Z"
+      },
+      "manifest": {
+        "notion_id": "39e0221954bc825a870101b32fcf2fe7",
+        "service": "게시판",
+        "title": "8-1. 더보기_클릭",
+        "path": "event-log/08-게시판/8-1.-더보기_클릭.md",
+        "notion_url": "https://app.notion.com/p/39e0221954bc825a870101b32fcf2fe7",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:42.424Z",
+        "source_body_sha256": "bc5200d89d1487fa94b53980266383207d44878a0d589af027d464c9ab25750e",
+        "output_sha256": "3128d0c3a781df3ff09ad3c523cb0635ead8a74ea2791a921915fb467c60ea04",
+        "image_ids": [
+          "a86a663e-2e48-4667-b492-cfe805f44c1b"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "cd30221954bc83b8b22b81648fd98eaf",
+        "title": "8-2. 지금 인기있는 공지 배너_클릭",
+        "service": "게시판",
+        "url": "https://app.notion.com/p/cd30221954bc83b8b22b81648fd98eaf",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS"
+          ],
+          "url": "https://app.notion.com/p/cd30221954bc83b8b22b81648fd98eaf",
+          "상태": "레거시",
+          "이름": "8-2. 지금 인기있는 공지 배너\\_클릭",
+          "태그": [
+            "8. 앱 메인(APP)"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n<ul>\n<li>\nevent\\_label : “popular\\_notice\\_banne”\n</li>\n<li>\nvalue : “\\{공지명\\}<b>”</b>\n</li>\n<li>\nevent\\_category : “click” \n</li>\n<li>\n참고사진\n\n<image source=\"notion-file-block://c5802219-54bc-8364-94f9-012a53af3919/1eb50c90-e588-4fe3-b7ae-d42da04851af?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</li>\n</ul>\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 설명: 앱 메인 화면의 지금 인기있는 공지 배너 클릭.\n- screen\\_view:\n- event\\_name: <code>DA2</code>\n- event\\_label: <code>board__main__popular_notice__click</code>\n- value: “\\{공지명\\}”\n- event\\_category: <code>click</code>\n- 적용 플랫폼: ANDROID, IOS\n- 참고사항\n  - 클릭한 공지의 제목을 value로 전달합니다. 기존 popular\\_notice\\_banne 라벨을 새 네이밍으로 정리합니다.\n- 참고사진: 이전 로깅의 참고사진 참조\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:46.197Z"
+      },
+      "manifest": {
+        "notion_id": "cd30221954bc83b8b22b81648fd98eaf",
+        "service": "게시판",
+        "title": "8-2. 지금 인기있는 공지 배너_클릭",
+        "path": "event-log/08-게시판/8-2.-지금-인기있는-공지-배너_클릭.md",
+        "notion_url": "https://app.notion.com/p/cd30221954bc83b8b22b81648fd98eaf",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:46.197Z",
+        "source_body_sha256": "3280e13fcb171a2cc09e600c372d42231dd357b3d19aeec1dfaaf353ca8de082",
+        "output_sha256": "986366af5e10f0fac948efcf594bf0b82de097eedfac2c53b7df2f57f926198e",
+        "image_ids": [
+          "1eb50c90-e588-4fe3-b7ae-d42da04851af"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "cfd0221954bc82d7913c01d7e9442395",
+        "title": "8-3. 키워드 관리 진입 배너_클릭",
+        "service": "게시판",
+        "url": "https://app.notion.com/p/cfd0221954bc82d7913c01d7e9442395",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS"
+          ],
+          "url": "https://app.notion.com/p/cfd0221954bc82d7913c01d7e9442395",
+          "상태": "레거시",
+          "이름": "8-3. 키워드 관리 진입 배너\\_클릭",
+          "태그": [
+            "8. 앱 메인(APP)"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n<ul>\n<li>\n설명 : 메인 배너에서 키워드 알림설정 바로가기 (A/B테스트용)\n\n- 첫 배너에서 사용자당 업데이트 후 7일마다 변경됨\n</li>\n<li>\nevent\\_label : “to\\_manage\\_keyword”\n</li>\n<li>\nvalue : “안내글”<b>, “근로”, “해외탐방”, “자취방 양도”</b>\n</li>\n<li>\nevent\\_category : “click” \n</li>\n<li>\n참고사진\n\n<image source=\"notion-file-block://09a02219-54bc-8325-baa1-81a3d6abe03c/3d935f41-a6e6-4d9d-8c4e-2afa3f569fcc?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</li>\n</ul>\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 설명: 앱 메인 배너에서 키워드 알림 설정 바로가기 클릭.\n- screen\\_view:\n- event\\_name: <code>DA2</code>\n- event\\_label: <code>board__main__keyword_manage__banner_entry</code>\n- value: “안내글” 또는 “근로” 또는 “해외탐방” 또는 “자취방 양도”\n- event\\_category: <code>click</code>\n- 적용 플랫폼: ANDROID, IOS\n- 참고사항\n  - 기존 A/B 테스트용 배너 유형 구분과 사용자당 업데이트 후 7일마다 변경된다는 조건을 보존합니다. 현재 배너 노출 방식을 확인합니다.\n  - value에는 클릭한 배너의 유형을 전달합니다.\n- 참고사진: 이전 로깅의 참고사진 참조\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:47.225Z"
+      },
+      "manifest": {
+        "notion_id": "cfd0221954bc82d7913c01d7e9442395",
+        "service": "게시판",
+        "title": "8-3. 키워드 관리 진입 배너_클릭",
+        "path": "event-log/08-게시판/8-3.-키워드-관리-진입-배너_클릭.md",
+        "notion_url": "https://app.notion.com/p/cfd0221954bc82d7913c01d7e9442395",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:47.225Z",
+        "source_body_sha256": "05830c70f0ef457dcb9741a4f908f811d919e776da09b174ac5a4b0c27627937",
+        "output_sha256": "62cb91d0f9bc8b72ba45e73dd05b9f195e110d7025987bd76f1c8de3ec990dd3",
+        "image_ids": [
+          "3d935f41-a6e6-4d9d-8c4e-2afa3f569fcc"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "aa70221954bc83f0b9c301f5cbbadf5a",
+        "title": "[레거시] 1-1 메인 → 콜밴팟 모집 보기",
+        "service": "콜밴팟",
+        "url": "https://app.notion.com/p/aa70221954bc83f0b9c301f5cbbadf5a",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS"
+          ],
+          "url": "https://app.notion.com/p/aa70221954bc83f0b9c301f5cbbadf5a",
+          "상태": "레거시",
+          "이름": "\\[레거시\\] 1-1 메인 → 콜밴팟 모집 보기",
+          "태그": [
+            "1. 메인 -> 콜밴팟"
+          ]
+        },
+        "original_body": "<callout icon=\"📁\" color=\"gray_bg\">\n<b>레거시 보존 · 현행 기준은 홈화면 리디자인</b>\n\n- <date start=\"2026-11-05\" /> 사용자 지시: 홈화면 리디자인의 로깅은 모두 유지하고, 겹치는 다른 서비스 명세를 레거시로 보존한다.\n- 메인 콜밴팟 모집보기의 현행 기준: <mention url=\"https://app.notion.com/p/5440221954bc8223842101bfb898159a\">1-6 콜벤팟 모집 보기 클릭</mention>.\n- 이 페이지는 별도 신규 구현·추가 전송 대상이 아니다. 아래 라벨·value·category·event\\_name·screen\\_view·사진·플랫폼과 이전 로깅은 이력으로 보존한다.\n- 이전의 ‘이 페이지가 대표’·‘두 문서 별개 유지’·‘같은 라벨 문서 계약’ 설명은 이 최신 결정으로 대체한다. 홈 명세의 라벨·값·필드는 이번 작업에서 변경하지 않는다.\n- 실제 SDK의 옛 라벨 중단·전환·단일 전송은 미확인이다. 이 문서 정리는 운영 코드나 데이터의 삭제·변경을 뜻하지 않는다.\n</callout>\n\n<toggle>\n이전 로깅\n\n<p />\n\n<ul>\n<li>\nevent\\_name : CAMPUS\n</li>\n<li>\nevent\\_category : click\n</li>\n<li>\nevent\\_label : main\\_callvan\\_view\n</li>\n<li>\nvalue : \n</li>\n</ul>\n\n<p />\n\n<image source=\"notion-file-block://6ef02219-54bc-8223-a149-01ce52453247/27a45cc4-3504-4793-904a-1bcae7c350db?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅 (2026-10-15)\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 설명: 리디자인된 메인의 교통 영역에서 콜밴팟 ‘모집 보기’를 클릭한다.\n- screen\\_view: <code>main</code>\n- event\\_label: <code>callvan__main__callvan_entry__recruitment_list_entry__click</code>\n- event\\_name: <code>DA2</code>\n- event\\_category: <code>click</code>\n- value: 콜밴팟 모집보기\n\n<toggle>\n검토사항\n\n- 코드·수집 대조 (<date start=\"2026-11-01\" />): [iOS 메인 모집 보기 호출](https://github.com/BCSDLab/KOIN_iOS/blob/ea494b30ffa6197d62592369f7ae4265ced2e678/Koin/Presentation/Home/Home/HomeView.swift#L65-L74)은 이동 직전 value 콜밴팟 모집보기를 보낸다. 확인한 커밋은 callvanpot/CAMPUS를 사용한다. 10/25\\~31 raw GA4에서 callvanpot 137건(Android 72·iOS 59·WEB 6), 새 label 0건이다. WEB 관측은 과거 수집 사실이며 이 명세의 WEB 제외 범위를 변경하지 않는다. 새 DA2 label·고정 main 화면명·실제 한 번 전송은 검증 대기다.\n- 동일 이벤트 문서 계약 (<date start=\"2026-11-01\" />): 사용자 승인으로 새 value를 “콜밴팟 모집보기”로 통일한다. 기준 명세는 <mention url=\"https://app.notion.com/p/aa70221954bc83f0b9c301f5cbbadf5a\">[레거시] 1-1 메인 → 콜밴팟 모집 보기</mention>, 대응 명세는 <mention url=\"https://app.notion.com/p/5440221954bc8223842101bfb898159a\">1-6 콜벤팟 모집 보기 클릭</mention>다. 메인 교통 영역의 모집 보기 클릭 한 번에 문서 수만큼 추가·중복 전송하지 않는다. 기존 label·screen\\_view·event\\_name·category·플랫폼과 이전 로깅은 유지한다. 실제 호출 지점·플랫폼별 SDK 전송값·한 번 전송은 미확인이다.\n- 통합 가이드·후속: <mention url=\"https://app.notion.com/p/4129ae650b598060bb4bdf347b7d4c7a\" />\n- 변경 대응: 이전 메인의 ‘콜밴팟 찾기’ 진입을 현재 ‘모집 보기’ 진입으로 교체한다. 이전 UI 사진은 이전 로깅에 보존한다.\n- 대응 로깅 위치: <mention url=\"https://app.notion.com/p/3da0221954bc82fa99fd015675756f50\">홈화면 리디자인</mention>의 <mention url=\"https://app.notion.com/p/5440221954bc8223842101bfb898159a\">1-6 콜벤팟 모집 보기 클릭</mention>. 콜밴팟 문서의 1-6을 뜻하지 않는다.\n- label 통일 (2026-10-27): callvan\\_\\_main\\_\\_callvan\\_entry\\_\\_recruitment\\_list\\_entry → callvan\\_\\_main\\_\\_callvan\\_entry\\_\\_recruitment\\_list\\_entry\\_\\_click\n- 중복 방지: 1-1과 홈화면 리디자인 1-6은 동일한 현행 진입 기능의 대응 명세다. 한 번의 클릭에 두 이벤트를 새로 추가하는 요청이 아님.\n</toggle>\n\n### 참고사진 (기능 표시)\n\n<toggle>\n참고사진 · 모바일\n\n리디자인 메인에 제공된 기존 캡처. 빨간 박스는 교통 영역의 ‘모집 보기’. 이번 작업에서 실제 Android를 새로 캡처한 자료는 아님.\n\n<image source=\"notion-file-block://a4d02219-54bc-82cb-b2e8-812f181129cd/120b5274-fc4f-4c38-a96a-1a54415d204a?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=callvan-main.png\" />\n</toggle>\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:38:49.341Z"
+      },
+      "manifest": {
+        "notion_id": "aa70221954bc83f0b9c301f5cbbadf5a",
+        "service": "콜밴팟",
+        "title": "[레거시] 1-1 메인 → 콜밴팟 모집 보기",
+        "path": "event-log/11-콜밴팟/[레거시]-1-1-메인-→-콜밴팟-모집-보기.md",
+        "notion_url": "https://app.notion.com/p/aa70221954bc83f0b9c301f5cbbadf5a",
+        "platforms": [
+          "ANDROID",
+          "IOS"
+        ],
+        "status": "레거시",
+        "source_last_edited_at": "2026-11-23T13:38:49.341Z",
+        "source_body_sha256": "20140739f2a075485af79566a7f50d5659bcf35365a1b9bba7b965b52f981cc5",
+        "output_sha256": "16640be07dc05cb8725653d285240207bc6f0ca56c0ed96df83946617f897a33",
+        "image_ids": [
+          "27a45cc4-3504-4793-904a-1bcae7c350db",
+          "120b5274-fc4f-4c38-a96a-1a54415d204a"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "73a0221954bc82cda2a7812ab5d6a959",
+        "title": "1-1 회원가입 진입(클릭)",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "url": "https://app.notion.com/p/73a0221954bc82cda2a7812ab5d6a959",
+        "platforms": [
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/73a0221954bc82cda2a7812ab5d6a959",
+          "상태": "완료",
+          "생성일": "2026-11-23T13:39:14.689Z",
+          "이벤트 이름": "1-1 회원가입 진입(클릭)",
+          "태그": [
+            "로그아웃"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “header”\n- value : “회원가입 시작<b>”</b>\n- event\\_category : “click”\n\n<image source=\"notion-file-block://cea02219-54bc-8331-ad22-814b0083786c/0e83c001-29ca-431f-85ee-9d2b0416b08a?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: V1 명세. 새 로깅은 V2 페이지로 대체한다.\n- 대체 로깅: <mention url=\"https://app.notion.com/p/9ea0221954bc833b95ea01aebe168ff5\">1-1 헤더_회원가입진입(클릭)</mention> (<code>account__header__sign_up__header_entry__click</code>)\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:39:14.689Z"
+      },
+      "manifest": {
+        "notion_id": "73a0221954bc82cda2a7812ab5d6a959",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "title": "1-1 회원가입 진입(클릭)",
+        "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-1-회원가입-진입(클릭).md",
+        "notion_url": "https://app.notion.com/p/73a0221954bc82cda2a7812ab5d6a959",
+        "platforms": [
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:39:14.689Z",
+        "source_body_sha256": "b8e76e4a66b369fd6c9520815c9a3a45ab33919ff7182b8220b57abcd8a5eb8c",
+        "output_sha256": "ba7145ba121ae438665611256b1c097776bde94ce43257ff001782beecd56abe",
+        "image_ids": [
+          "0e83c001-29ca-431f-85ee-9d2b0416b08a"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "6840221954bc83e8870201a4124f7382",
+        "title": "1-1. (웹) 회원가입 (클릭)",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "url": "https://app.notion.com/p/6840221954bc83e8870201a4124f7382",
+        "platforms": [
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/6840221954bc83e8870201a4124f7382",
+          "상태": "완료",
+          "생성일": "2026-11-23T13:39:14.413Z",
+          "이벤트 이름": "1-1. (웹) 회원가입 (클릭)",
+          "태그": [
+            "회원가입"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “header”\n- value : “회원가입<b>”</b>\n- event\\_category : “click”\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: V1 명세. 새 로깅은 V2 페이지로 대체한다.\n- 대체 로깅: <mention url=\"https://app.notion.com/p/9ea0221954bc833b95ea01aebe168ff5\">1-1 헤더_회원가입진입(클릭)</mention> (<code>account__header__sign_up__header_entry__click</code>)\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:39:14.413Z"
+      },
+      "manifest": {
+        "notion_id": "6840221954bc83e8870201a4124f7382",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "title": "1-1. (웹) 회원가입 (클릭)",
+        "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-1.-(웹)-회원가입-(클릭).md",
+        "notion_url": "https://app.notion.com/p/6840221954bc83e8870201a4124f7382",
+        "platforms": [
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:39:14.413Z",
+        "source_body_sha256": "11bebdde30d3eeee864dfeaafaf973965d09d8cf1f254922c753199054cf4bf8",
+        "output_sha256": "a09945647765040bb6566d6657250a008c74e9c94a511f921fdff88c21253b47",
+        "image_ids": []
+      }
+    },
+    {
+      "source": {
+        "id": "4030221954bc83f4843e011fe427736d",
+        "title": "1-12. (앱, 웹) 회원가입 완료 성공 ",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "url": "https://app.notion.com/p/4030221954bc83f4843e011fe427736d",
+        "platforms": [
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/4030221954bc83f4843e011fe427736d",
+          "상태": "완료",
+          "생성일": "2026-11-23T13:39:14.323Z",
+          "이벤트 이름": "1-12. (앱, 웹) 회원가입 완료 성공 ",
+          "태그": [
+            "회원가입"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “complete\\_sign\\_up”\n- value : “회원가입 완료 성공<b>”</b>\n- event\\_category : “signup”\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: V1 명세. 새 로깅은 V2 페이지로 대체한다.\n- 대체 로깅: <mention url=\"https://app.notion.com/p/4d00221954bc833d8007011f8d4764c1\">1-9 학생_외부인_회원가입완료(클릭)</mention> (<code>account__input_user_info__sign_up__confirm__click</code>)\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:39:14.323Z"
+      },
+      "manifest": {
+        "notion_id": "4030221954bc83f4843e011fe427736d",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "title": "1-12. (앱, 웹) 회원가입 완료 성공 ",
+        "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-12.-(앱,-웹)-회원가입-완료-성공.md",
+        "notion_url": "https://app.notion.com/p/4030221954bc83f4843e011fe427736d",
+        "platforms": [
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:39:14.323Z",
+        "source_body_sha256": "1a5449820bb5d99c47995ea7968aadec43ef1e75ce1057d4253a3d3a56b87ea6",
+        "output_sha256": "e23772151a2641769612f37ba8218162f28c0d14f4b3278d9bf92c9fe03c9d19",
+        "image_ids": []
+      }
+    },
+    {
+      "source": {
+        "id": "ae50221954bc83269a9a81bd9e8b9fca",
+        "title": "1-2. (웹) 로그인 (클릭)",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "url": "https://app.notion.com/p/ae50221954bc83269a9a81bd9e8b9fca",
+        "platforms": [
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/ae50221954bc83269a9a81bd9e8b9fca",
+          "상태": "완료",
+          "생성일": "2026-11-23T13:39:14.480Z",
+          "이벤트 이름": "1-2. (웹) 로그인 (클릭)",
+          "태그": [
+            "로그인"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “header”\n- value : “로그인<b>”</b>\n- event\\_category : “click”\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: V1 명세. 새 로깅은 V2 페이지로 대체한다.\n- 대체 로깅: <mention url=\"https://app.notion.com/p/a9d0221954bc82e7b2d301c91012adaa\">2-1 헤더_로그인 진입(클릭)</mention> (<code>account__header__login__header_entry__click</code>)\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:39:14.480Z"
+      },
+      "manifest": {
+        "notion_id": "ae50221954bc83269a9a81bd9e8b9fca",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "title": "1-2. (웹) 로그인 (클릭)",
+        "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-2.-(웹)-로그인-(클릭).md",
+        "notion_url": "https://app.notion.com/p/ae50221954bc83269a9a81bd9e8b9fca",
+        "platforms": [
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:39:14.480Z",
+        "source_body_sha256": "09b0e99c5278d7e7017b8280516874939e91829ae5867bc0da0251721c002aa0",
+        "output_sha256": "3b0d91bd5a063c1d65813b5cc2344b8193c0b0a2dc4d772330eb40048d176e64",
+        "image_ids": []
+      }
+    },
+    {
+      "source": {
+        "id": "8fc0221954bc8378b8e501735c3d4ef2",
+        "title": "1-3. (웹) 정보수정 (클릭)",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "url": "https://app.notion.com/p/8fc0221954bc8378b8e501735c3d4ef2",
+        "platforms": [
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/8fc0221954bc8378b8e501735c3d4ef2",
+          "상태": "완료",
+          "생성일": "2026-11-23T13:39:14.554Z",
+          "이벤트 이름": "1-3. (웹) 정보수정 (클릭)",
+          "태그": [
+            "정보수정"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “header”\n- value : “정보수정<b>”</b>\n- event\\_category : “click”\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: V1 명세. 새 로깅은 V2 페이지로 대체한다.\n- 대체 로깅: <mention url=\"https://app.notion.com/p/c4b0221954bc8395ad4f013a2bab63a3\">3-1  헤더_정보수정하기(클릭)</mention> (<code>account__header__profile_edit__header_entry__click</code>)\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:39:14.554Z"
+      },
+      "manifest": {
+        "notion_id": "8fc0221954bc8378b8e501735c3d4ef2",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "title": "1-3. (웹) 정보수정 (클릭)",
+        "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-3.-(웹)-정보수정-(클릭).md",
+        "notion_url": "https://app.notion.com/p/8fc0221954bc8378b8e501735c3d4ef2",
+        "platforms": [
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:39:14.554Z",
+        "source_body_sha256": "f08e19d566b39697763b0891a468f5a8b18bcfaff9434198e5d1431864b6ee16",
+        "output_sha256": "4486ca8dc29bade1e1583c6d14c65491bf0297fca4487e907ba39f29735026be",
+        "image_ids": []
+      }
+    },
+    {
+      "source": {
+        "id": "8280221954bc8372813881b37edd2902",
+        "title": "1-5. (앱, 반응형 웹) 햄버거_로그인 (클릭)",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "url": "https://app.notion.com/p/8280221954bc8372813881b37edd2902",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/8280221954bc8372813881b37edd2902",
+          "상태": "완료",
+          "생성일": "2026-11-23T13:39:14.754Z",
+          "이벤트 이름": "1-5. (앱, 반응형 웹) 햄버거\\_로그인 (클릭)",
+          "태그": [
+            "로그인"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “hamburger”\n- value : “로그인<b>”</b>\n- event\\_category : “click”\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: V1 명세. 새 로깅은 V2 페이지로 대체한다.\n- 대체 로깅: <mention url=\"https://app.notion.com/p/d440221954bc83bb909281a0cb60314d\">[레거시] 2-2 로그인 진입(클릭)</mention> (<code>account__main_profile__login__entry__click</code>)\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:39:14.754Z"
+      },
+      "manifest": {
+        "notion_id": "8280221954bc8372813881b37edd2902",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "title": "1-5. (앱, 반응형 웹) 햄버거_로그인 (클릭)",
+        "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-5.-(앱,-반응형-웹)-햄버거_로그인-(클릭).md",
+        "notion_url": "https://app.notion.com/p/8280221954bc8372813881b37edd2902",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:39:14.754Z",
+        "source_body_sha256": "443e67742c80d9a8eaf235bf76365840cbc544f0894b84468f3ef47d4809b9c6",
+        "output_sha256": "7a122a331c12653d21543f5550fae70b48b3e45e10bb7a5b794ec294d2ac0599",
+        "image_ids": []
+      }
+    },
+    {
+      "source": {
+        "id": "eec0221954bc82bf89cd815df45d49f5",
+        "title": "1-6. (앱, 반응형 웹) 햄버거_내정보 (로그인 이후) (클릭)",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "url": "https://app.notion.com/p/eec0221954bc82bf89cd815df45d49f5",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/eec0221954bc82bf89cd815df45d49f5",
+          "상태": "완료",
+          "생성일": "2026-11-23T13:39:14.822Z",
+          "이벤트 이름": "1-6. (앱, 반응형 웹) 햄버거\\_내정보 (로그인 이후) (클릭)",
+          "태그": [
+            "정보수정"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “hamburger”\n- value : “정보수정 → 내정보<b>”</b>\n- event\\_category : “click”\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: V1 명세. 새 로깅은 V2 페이지로 대체한다.\n- 대체 로깅: <mention url=\"https://app.notion.com/p/69a0221954bc8373b7638117ffb87eec\">3-2 정보수정하기(클릭)</mention> (<code>account__account_config__profile_edit__entry__click</code>)\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:39:14.822Z"
+      },
+      "manifest": {
+        "notion_id": "eec0221954bc82bf89cd815df45d49f5",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "title": "1-6. (앱, 반응형 웹) 햄버거_내정보 (로그인 이후) (클릭)",
+        "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-6.-(앱,-반응형-웹)-햄버거_내정보-(로그인-이후)-(클릭).md",
+        "notion_url": "https://app.notion.com/p/eec0221954bc82bf89cd815df45d49f5",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:39:14.822Z",
+        "source_body_sha256": "dc35de1bdde930878fe319040304846f8654dee76a38b427aa027437854c87d1",
+        "output_sha256": "b3f50f093ee8589d5e19c470e4ab7c61a4ce7160cf0e0bf458101b474e583f97",
+        "image_ids": []
+      }
+    },
+    {
+      "source": {
+        "id": "d630221954bc83b9bb9901110217e3d3",
+        "title": "1-7. (앱, 반응형 웹) 햄버거_로그아웃 (클릭)",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "url": "https://app.notion.com/p/d630221954bc83b9bb9901110217e3d3",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/d630221954bc83b9bb9901110217e3d3",
+          "상태": "완료",
+          "생성일": "2026-11-23T13:39:14.890Z",
+          "이벤트 이름": "1-7. (앱, 반응형 웹) 햄버거\\_로그아웃 (클릭)",
+          "태그": [
+            "로그아웃"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “hamburger”\n- value : “로그아웃<b>”</b>\n- event\\_category : “click”\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: V1 명세. 새 로깅은 V2 페이지로 대체한다.\n- 대체 로깅: <mention url=\"https://app.notion.com/p/fed0221954bc8359a63e819acefd1598\">[레거시] 4-2 로그아웃(클릭)</mention> (<code>account__main_profile__logout__click</code>)\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:39:14.890Z"
+      },
+      "manifest": {
+        "notion_id": "d630221954bc83b9bb9901110217e3d3",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "title": "1-7. (앱, 반응형 웹) 햄버거_로그아웃 (클릭)",
+        "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-7.-(앱,-반응형-웹)-햄버거_로그아웃-(클릭).md",
+        "notion_url": "https://app.notion.com/p/d630221954bc83b9bb9901110217e3d3",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:39:14.890Z",
+        "source_body_sha256": "e890b2190aff59336c2509bc13469f70fc29dfe8fbcaebb014d8a2cf310ff4ad",
+        "output_sha256": "d797fe7e9b2f727257c296031b8f080eab4cf22c223d1f8eb4c521541a1a7527",
+        "image_ids": []
+      }
+    },
+    {
+      "source": {
+        "id": "fa30221954bc8391b2b5819310d58639",
+        "title": "1-8~11. 로그인 페이지 속에서 (클릭)",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "url": "https://app.notion.com/p/fa30221954bc8391b2b5819310d58639",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/fa30221954bc8391b2b5819310d58639",
+          "상태": "완료",
+          "생성일": "2026-11-23T13:39:14.261Z",
+          "이벤트 이름": "1-8\\~11. 로그인 페이지 속에서 (클릭)",
+          "태그": [
+            "로그인"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- event\\_label : “login”\n- value : “로그인완료”, “아이디찾기”, “비밀번호찾기”, “회원가입”\n- event\\_category : “click”\n</toggle>\n\n<toggle>\n새 로깅\n\n레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅\n\n보관된 이전 정의입니다. 신규 구현·전송에 적용하지 않으며 실제 수집 완료를 의미하지 않습니다.\n\n- 레거시: V1 명세. 새 로깅은 V2 페이지로 대체한다.\n- 대체 로깅 (로그인완료): <mention url=\"https://app.notion.com/p/1ab0221954bc8247aee801c8f994a0e1\">2-3 로그인 시도(클릭)</mention> (<code>account__login__login__confirm__click</code>)\n- 대체 로깅 (아이디찾기): <mention url=\"https://app.notion.com/p/7c50221954bc82618c2f810129528acd\">2-4 아이디찾기(클릭)</mention> (<code>account__login__account_recovery__id_entry__click</code>)\n- 대체 로깅 (비밀번호찾기): <mention url=\"https://app.notion.com/p/73b0221954bc833eb03d813ea01026c9\">2-5 비밀번호찾기(클릭)</mention> (<code>account__login__account_recovery__password_entry__click</code>)\n- 대체 로깅 (회원가입): <mention url=\"https://app.notion.com/p/bff0221954bc8377bd7981ac7ca001fb\">1-3 로그인 화면_회원가입진입(클릭)</mention> (<code>account__login__sign_up__entry__click</code>)\n</toggle>\n\n",
+        "last_edited_at": "2026-11-23T13:39:14.261Z"
+      },
+      "manifest": {
+        "notion_id": "fa30221954bc8391b2b5819310d58639",
+        "service": "로그인/회원가입/정보수정 - 레거시",
+        "title": "1-8~11. 로그인 페이지 속에서 (클릭)",
+        "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-8~11.-로그인-페이지-속에서-(클릭).md",
+        "notion_url": "https://app.notion.com/p/fa30221954bc8391b2b5819310d58639",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:39:14.261Z",
+        "source_body_sha256": "1606adbe3ac547d704290fc40accfb932ed96c484a57c791007fd397ff91d377",
+        "output_sha256": "69e1a4aa87deac1686020e0d87dde77f98b6a2782923d17258dc814ebdafc45a",
+        "image_ids": []
       }
     }
   ]
