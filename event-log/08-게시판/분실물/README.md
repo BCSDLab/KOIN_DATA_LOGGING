@@ -40,12 +40,12 @@
 
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
-| [11-18.분실물_게시물종류_클릭 (11-23 통합)](../11-18.%EB%B6%84%EC%8B%A4%EB%AC%BC_%EA%B2%8C%EC%8B%9C%EB%AC%BC%EC%A2%85%EB%A5%98_%ED%81%B4%EB%A6%AD-%2811-23-%ED%86%B5%ED%95%A9%29.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/04a0221954bc83c987980191e4eea42a) |
 
-## 레거시 원문
+## 레거시
 
 현재 전송 대상으로 새로 등록하지 않고 이력·이미지를 보존합니다.
 
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
-| [[레거시·중복 원문] 11-21. 카테고리_분실물_클릭](../%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%C2%B7%EC%A4%91%EB%B3%B5-%EC%9B%90%EB%AC%B8%5D-11-21.-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC_%EB%B6%84%EC%8B%A4%EB%AC%BC_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/8520221954bc824885bc81f310b96d29) |
+| [[레거시] 11-21. 카테고리_분실물_클릭 · 중복 원문](../%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%C2%B7%EC%A4%91%EB%B3%B5-%EC%9B%90%EB%AC%B8%5D-11-21.-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC_%EB%B6%84%EC%8B%A4%EB%AC%BC_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/8520221954bc824885bc81f310b96d29) |
+| [[레거시] 11-18.분실물_게시물종류_클릭 (11-23 통합)](../11-18.%EB%B6%84%EC%8B%A4%EB%AC%BC_%EA%B2%8C%EC%8B%9C%EB%AC%BC%EC%A2%85%EB%A5%98_%ED%81%B4%EB%A6%AD-%2811-23-%ED%86%B5%ED%95%A9%29.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/04a0221954bc83c987980191e4eea42a) |

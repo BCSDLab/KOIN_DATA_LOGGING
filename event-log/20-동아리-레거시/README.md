@@ -6,6 +6,10 @@
 
 Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 목록입니다.
 
+## 레거시
+
+이 서비스의 과거 명세와 이미지를 보존합니다. 현행 구현에는 위의 현행 명세를 사용하세요.
+
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
 | [[레거시] 0.코인_메인화면_동아리진입](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-0.%EC%BD%94%EC%9D%B8_%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4_%EB%8F%99%EC%95%84%EB%A6%AC%EC%A7%84%EC%9E%85.md) | ANDROID, IOS | [원문](https://app.notion.com/p/a460221954bc825b843001dfcb0cce96) |
@@ -62,8 +66,6 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 | [[레거시] 7.5동아리_모집수정확정 클릭](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-7.5%EB%8F%99%EC%95%84%EB%A6%AC_%EB%AA%A8%EC%A7%91%EC%88%98%EC%A0%95%ED%99%95%EC%A0%95-%ED%81%B4%EB%A6%AD.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/98c0221954bc83c5bf9b81420b9d3b7a) |
 | [[레거시] 7.7동아리_모집삭제 클릭](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-7.7%EB%8F%99%EC%95%84%EB%A6%AC_%EB%AA%A8%EC%A7%91%EC%82%AD%EC%A0%9C-%ED%81%B4%EB%A6%AD.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/5110221954bc82b9af0c0104096f1769) |
 | [[레거시] 7.8동아리_모집삭제확정 클릭](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-7.8%EB%8F%99%EC%95%84%EB%A6%AC_%EB%AA%A8%EC%A7%91%EC%82%AD%EC%A0%9C%ED%99%95%EC%A0%95-%ED%81%B4%EB%A6%AD.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/4760221954bc836794eb0157928db74a) |
-| [[레거시] <p>
-7.6동아리_모집수정취소 클릭
-</p>](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-7.6%EB%8F%99%EC%95%84%EB%A6%AC_%EB%AA%A8%EC%A7%91%EC%88%98%EC%A0%95%EC%B7%A8%EC%86%8C-%ED%81%B4%EB%A6%AD.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/71f0221954bc8220b9a101b5d8dd5600) |
-| [[레거시] 새 페이지 · 53e02219](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-%EC%83%88-%ED%8E%98%EC%9D%B4%EC%A7%80-53e02219.md) |  | [원문](https://app.notion.com/p/53e0221954bc83f2aebe01244944f9f4) |
-| [[레거시] 새 페이지 · 27702219](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-%EC%83%88-%ED%8E%98%EC%9D%B4%EC%A7%80-27702219.md) |  | [원문](https://app.notion.com/p/2770221954bc83ac9cf3017b53f9d266) |
+| [[레거시] 새 페이지](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-%EC%83%88-%ED%8E%98%EC%9D%B4%EC%A7%80-53e02219.md) |  | [원문](https://app.notion.com/p/53e0221954bc83f2aebe01244944f9f4) |
+| [[레거시] 새 페이지](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-%EC%83%88-%ED%8E%98%EC%9D%B4%EC%A7%80-27702219.md) |  | [원문](https://app.notion.com/p/2770221954bc83ac9cf3017b53f9d266) |
+| [[레거시] 7.6동아리_모집수정취소 클릭 ](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-7.6%EB%8F%99%EC%95%84%EB%A6%AC_%EB%AA%A8%EC%A7%91%EC%88%98%EC%A0%95%EC%B7%A8%EC%86%8C-%ED%81%B4%EB%A6%AD.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/71f0221954bc8220b9a101b5d8dd5600) |

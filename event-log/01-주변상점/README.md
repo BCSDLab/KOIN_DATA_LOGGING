@@ -4,28 +4,21 @@
 
 Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 목록입니다.
 
+## 현행 명세
+
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
-| [1-1 메인 → 상점 카테고리 (클릭) - 레거시](1-1-%EB%A9%94%EC%9D%B8-%E2%86%92-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%28%ED%81%B4%EB%A6%AD%29-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | WEB | [원문](https://app.notion.com/p/75b0221954bc82b5be7c01a52d64be29) |
-| [1-1-1 메인 → 주변상점 (클릭) - (레거시)](1-1-1-%EB%A9%94%EC%9D%B8-%E2%86%92-%EC%A3%BC%EB%B3%80%EC%83%81%EC%A0%90-%28%ED%81%B4%EB%A6%AD%29---%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | WEB, WEB (모바일), IOS, ANDROID | [원문](https://app.notion.com/p/c530221954bc8357bd5301267f04988c) |
-| [1-2 햄버거 → 상점 카테고리 (클릭) - 레거시](1-2-%ED%96%84%EB%B2%84%EA%B1%B0-%E2%86%92-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%28%ED%81%B4%EB%A6%AD%29-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/b150221954bc8281b86e81d96cf14724) |
 | [1-3 헤더 → 주변상점 (클릭)](1-3-%ED%97%A4%EB%8D%94-%E2%86%92-%EC%A3%BC%EB%B3%80%EC%83%81%EC%A0%90-%28%ED%81%B4%EB%A6%AD%29.md) | WEB | [원문](https://app.notion.com/p/3ca0221954bc837e896d8119e6803aae) |
 | [1-4 푸터 → 주변상점 (클릭) ](1-4-%ED%91%B8%ED%84%B0-%E2%86%92-%EC%A3%BC%EB%B3%80%EC%83%81%EC%A0%90-%28%ED%81%B4%EB%A6%AD%29.md) | WEB | [원문](https://app.notion.com/p/05b0221954bc82348ced01310d76b48b) |
-| [1-5 카테고리 → 주변상점 (클릭) - 레거시](1-5-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%EC%A3%BC%EB%B3%80%EC%83%81%EC%A0%90-%28%ED%81%B4%EB%A6%AD%29---%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | IOS, ANDROID, WEB (모바일) | [원문](https://app.notion.com/p/0240221954bc8334b19b81f35b1409da) |
 | [2-1 상점 카테고리 → 상점 카테고리 (클릭) ](2-1-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%28%ED%81%B4%EB%A6%AD%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/38d0221954bc82ba94db81315f8eb685) |
 | [2-10~12 상점 카테고리 정렬 ](2-10~12-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%A0%95%EB%A0%AC.md) | ANDROID, IOS, WEB (모바일) | [원문](https://app.notion.com/p/3d80221954bc83969b418168f7e24ed3) |
 | [2-13 ~ 17 상점 카테고리 필터](2-13-~-17-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%95%84%ED%84%B0.md) | ANDROID, IOS, WEB (모바일) | [원문](https://app.notion.com/p/df10221954bc83909ebb01c8f1712440) |
-| [2-18 상점 카테고리 최소주문금액 설정 - 레거시](2-18-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%B5%9C%EC%86%8C%EC%A3%BC%EB%AC%B8%EA%B8%88%EC%95%A1-%EC%84%A4%EC%A0%95-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | ANDROID, IOS | [원문](https://app.notion.com/p/0dd0221954bc83afa8aa81609dfd6b0c) |
-| [2-19 상점 카테고리 → 홈 - 레거시](2-19-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%ED%99%88-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | ANDROID, IOS | [원문](https://app.notion.com/p/0710221954bc831a990281f536e011ce) |
 | [2-2 상점 카테고리 (스크롤)](2-2-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%28%EC%8A%A4%ED%81%AC%EB%A1%A4%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/9280221954bc82e18ceb81dfdcfc292a) |
-| [2-20 상점 카테고리 → 주변상점 - 레거시](2-20-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%EC%A3%BC%EB%B3%80%EC%83%81%EC%A0%90-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | ANDROID, IOS | [원문](https://app.notion.com/p/49a0221954bc8377a1f081e00e13e100) |
-| [2-21 상점 카테고리 → 주문내역 - 레거시](2-21-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%EC%A3%BC%EB%AC%B8%EB%82%B4%EC%97%AD-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | ANDROID, IOS | [원문](https://app.notion.com/p/f2d0221954bc82008f760149f3a96d8f) |
 | [2-22 검색 결과 → 상점 상세 (클릭)](2-22-%EA%B2%80%EC%83%89-%EA%B2%B0%EA%B3%BC-%E2%86%92-%EC%83%81%EC%A0%90-%EC%83%81%EC%84%B8-%28%ED%81%B4%EB%A6%AD%29.md) | IOS, ANDROID | [원문](https://app.notion.com/p/b470221954bc83058265810d42d962c2) |
 | [2-23 상점 목록 뒤로가기 (Click · Swipe)](2-23-%EC%83%81%EC%A0%90-%EB%AA%A9%EB%A1%9D-%EB%92%A4%EB%A1%9C%EA%B0%80%EA%B8%B0-%28Click-%C2%B7-Swipe%29.md) | IOS, ANDROID | [원문](https://app.notion.com/p/4c30221954bc82b5afb4016b1b3be6a7) |
 | [2-3 상점카테고리 이벤트 (클릭) ](2-3-%EC%83%81%EC%A0%90%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%28%ED%81%B4%EB%A6%AD%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/d090221954bc820591078118a46a040c) |
 | [2-4 상점카테고리 검색 (클릭) ](2-4-%EC%83%81%EC%A0%90%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EA%B2%80%EC%83%89-%28%ED%81%B4%EB%A6%AD%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/2d90221954bc82c1bd0d0158452708c6) |
 | [2-5~8 상점 카테고리 토글 ](2-5~8-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%86%A0%EA%B8%80.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/1de0221954bc82a283ab0113f045affa) |
-| [2-9 상점 카테고리 → 카트 - 레거시](2-9-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%EC%B9%B4%ED%8A%B8-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | ANDROID, IOS | [원문](https://app.notion.com/p/8fe0221954bc824f9db281e2ef601498) |
 | [3-1 메뉴추가 ](3-1-%EB%A9%94%EB%89%B4%EC%B6%94%EA%B0%80.md) | WEB | [원문](https://app.notion.com/p/2ef0221954bc83dfaa88015d06ae46ad) |
 | [3-1 상점 카테고리 → 상점상세 (클릭) ](3-1-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%28%ED%81%B4%EB%A6%AD%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/75e0221954bc825f89bc01b07bb7c890) |
 | [3-10 상점상세 리뷰 (클릭) ](3-10-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%EB%A6%AC%EB%B7%B0-%28%ED%81%B4%EB%A6%AD%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/0640221954bc83298c8a81187484e873) |
@@ -51,28 +44,34 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 | [3-3 상점상세 사진 (클릭) ](3-3-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%EC%82%AC%EC%A7%84-%28%ED%81%B4%EB%A6%AD%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/0160221954bc83c6a97901f7cfe8a750) |
 | [3-4 메뉴추가 - 메뉴사진](3-4-%EB%A9%94%EB%89%B4%EC%B6%94%EA%B0%80-%EB%A9%94%EB%89%B4%EC%82%AC%EC%A7%84.md) | WEB | [원문](https://app.notion.com/p/3be0221954bc82c3b4d50121b89db3e9) |
 | [3-4, 4.5 상점상세 메뉴 (클릭,스크롤) ](3-4%2C-4.5-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%EB%A9%94%EB%89%B4-%28%ED%81%B4%EB%A6%AD%2C%EC%8A%A4%ED%81%AC%EB%A1%A4%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/f410221954bc8337a87c015d4bcdf9de) |
-| [3-5-1 상점상세 뒤로 가기 (shoplist) - 레거시](3-5-1-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%EB%92%A4%EB%A1%9C-%EA%B0%80%EA%B8%B0-%28shoplist%29-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | WEB, WEB (모바일), ANDROID, IOS | [원문](https://app.notion.com/p/6f00221954bc83b480bc81c89b26bfb3) |
 | [3-5-2 상점상세 뒤로 가기 (Click)](3-5-2-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%EB%92%A4%EB%A1%9C-%EA%B0%80%EA%B8%B0-%28Click%29.md) | ANDROID, IOS | [원문](https://app.notion.com/p/dbb0221954bc8329b877817365757ca7) |
 | [3-5-3 상점상세 뒤로 가기 (Swipe)](3-5-3-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%EB%92%A4%EB%A1%9C-%EA%B0%80%EA%B8%B0-%28Swipe%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/4220221954bc8218826a0190e9857ccb) |
-| [3-5-4 상점상세 뒤로 가기 (Logo) - 레거시](3-5-4-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%EB%92%A4%EB%A1%9C-%EA%B0%80%EA%B8%B0-%28Logo%29-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | WEB | [원문](https://app.notion.com/p/9d30221954bc83d1b16f0105e92d5c52) |
 | [3-8 상점상세 이벤트 (클릭) ](3-8-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%28%ED%81%B4%EB%A6%AD%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/a9f0221954bc8396bc1c01e71f2a5933) |
 | [3-9 상점상세 이벤트 (스크롤) ](3-9-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%28%EC%8A%A4%ED%81%AC%EB%A1%A4%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/bfe0221954bc830aaeb381a247f8733b) |
-| [4-1 전화 주문 혜택 클릭 (메인 페이지) - 레거시](4-1-%EC%A0%84%ED%99%94-%EC%A3%BC%EB%AC%B8-%ED%98%9C%ED%83%9D-%ED%81%B4%EB%A6%AD-%28%EB%A9%94%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80%29-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/dd80221954bc827b9923818d6909bcc0) |
 | [4-2 전화 주문 혜택 페이지 버튼 → 버튼 ](4-2-%EC%A0%84%ED%99%94-%EC%A3%BC%EB%AC%B8-%ED%98%9C%ED%83%9D-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B2%84%ED%8A%BC-%E2%86%92-%EB%B2%84%ED%8A%BC.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/cb00221954bc834d820781197df71f8d) |
 | [4-3 카테고리에서 혜택페이지(클릭) ](4-3-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EC%97%90%EC%84%9C-%ED%98%9C%ED%83%9D%ED%8E%98%EC%9D%B4%EC%A7%80%28%ED%81%B4%EB%A6%AD%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/0580221954bc8355be9501daf2fb44e5) |
 | [4-4 전화 주문 혜택 상점상세 페이지(클릭)](4-4-%EC%A0%84%ED%99%94-%EC%A3%BC%EB%AC%B8-%ED%98%9C%ED%83%9D-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80%28%ED%81%B4%EB%A6%AD%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/e350221954bc82a8be72811adc94f962) |
 | [4-5 전화 주문 혜택 상점상세 전화 (클릭) ](4-5-%EC%A0%84%ED%99%94-%EC%A3%BC%EB%AC%B8-%ED%98%9C%ED%83%9D-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%EC%A0%84%ED%99%94-%28%ED%81%B4%EB%A6%AD%29.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/d270221954bc821d95768159502d9ad2) |
 | [4-6 상점 혜택 화면 뒤로가기 (Click · Swipe)](4-6-%EC%83%81%EC%A0%90-%ED%98%9C%ED%83%9D-%ED%99%94%EB%A9%B4-%EB%92%A4%EB%A1%9C%EA%B0%80%EA%B8%B0-%28Click-%C2%B7-Swipe%29.md) | IOS, ANDROID | [원문](https://app.notion.com/p/6010221954bc83ecaa0d01f8bb852fea) |
 | [4-7 상점 혜택 문구 펼치기 (클릭)](4-7-%EC%83%81%EC%A0%90-%ED%98%9C%ED%83%9D-%EB%AC%B8%EA%B5%AC-%ED%8E%BC%EC%B9%98%EA%B8%B0-%28%ED%81%B4%EB%A6%AD%29.md) | IOS, ANDROID | [원문](https://app.notion.com/p/ee70221954bc82c69fdc01063313bb55) |
-| [해결  · 하위 이슈 기록 · 8f102219](%ED%95%B4%EA%B2%B0-8f102219.md) |  | [원문](https://app.notion.com/p/8f10221954bc8205b0bd01e687232cc5) |
-| [해결 (1) · 하위 이슈 기록 · 8a902219](%ED%95%B4%EA%B2%B0-%281%29-8a902219.md) |  | [원문](https://app.notion.com/p/8a90221954bc82429e7901ca01aef8d2) |
-| [해결 (1) · 하위 이슈 기록 · 37202219](%ED%95%B4%EA%B2%B0-%281%29-37202219.md) |  | [원문](https://app.notion.com/p/3720221954bc829494e8817700c89d0c) |
-| [해결 (1) · 하위 이슈 기록 · 82d02219](%ED%95%B4%EA%B2%B0-%281%29-82d02219.md) |  | [원문](https://app.notion.com/p/82d0221954bc828db13081821c421e0c) |
-| [해결 (1) · 하위 이슈 기록 · 96202219](%ED%95%B4%EA%B2%B0-%281%29-96202219.md) |  | [원문](https://app.notion.com/p/9620221954bc821d96770147757a0471) |
-| [해결 (1) · 하위 이슈 기록 · d5202219](%ED%95%B4%EA%B2%B0-%281%29-d5202219.md) |  | [원문](https://app.notion.com/p/d520221954bc831e95ec818df511e605) |
-| [해결 (1) · 하위 이슈 기록 · 51702219](%ED%95%B4%EA%B2%B0-%281%29-51702219.md) |  | [원문](https://app.notion.com/p/5170221954bc82808ffb81b81fbd7cf9) |
-| [해결 (1) · 하위 이슈 기록 · 4bf02219](%ED%95%B4%EA%B2%B0-%281%29-4bf02219.md) |  | [원문](https://app.notion.com/p/4bf0221954bc835f97e901a671bd0cf9) |
-| [해결 (1) · 하위 이슈 기록 · ef302219](%ED%95%B4%EA%B2%B0-%281%29-ef302219.md) |  | [원문](https://app.notion.com/p/ef30221954bc828e9dcd810b198746b6) |
-| [해결 (2) · 하위 이슈 기록 · c8702219](%ED%95%B4%EA%B2%B0-%282%29-c8702219.md) |  | [원문](https://app.notion.com/p/c870221954bc82c3902001306139bd0e) |
-| [해결 (4) · 하위 이슈 기록 · 3ca02219](%ED%95%B4%EA%B2%B0-%284%29-3ca02219.md) |  | [원문](https://app.notion.com/p/3ca0221954bc836fadf401d7f03dd980) |
-| [해결 (3) · 하위 이슈 기록 · cda02219](%ED%95%B4%EA%B2%B0-%283%29-cda02219.md) |  | [원문](https://app.notion.com/p/cda0221954bc821e98e10152ba778f43) |
+
+[이전 이슈 기록 보관](%EC%9D%B4%EC%A0%84-%EC%9D%B4%EC%8A%88/README.md)
+
+## 레거시
+
+이 서비스의 과거 명세와 이미지를 보존합니다. 현행 구현에는 위의 현행 명세를 사용하세요.
+
+| 명세 | 플랫폼 | Notion |
+| --- | --- | --- |
+| [[레거시] 1-1 메인 → 상점 카테고리 (클릭)- 레거시](1-1-%EB%A9%94%EC%9D%B8-%E2%86%92-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%28%ED%81%B4%EB%A6%AD%29-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | WEB | [원문](https://app.notion.com/p/75b0221954bc82b5be7c01a52d64be29) |
+| [[레거시] 1-1-1 메인 → 주변상점 (클릭) - (레거시)](1-1-1-%EB%A9%94%EC%9D%B8-%E2%86%92-%EC%A3%BC%EB%B3%80%EC%83%81%EC%A0%90-%28%ED%81%B4%EB%A6%AD%29---%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | WEB, WEB (모바일), IOS, ANDROID | [원문](https://app.notion.com/p/c530221954bc8357bd5301267f04988c) |
+| [[레거시] 1-2 햄버거 → 상점 카테고리 (클릭) - 레거시](1-2-%ED%96%84%EB%B2%84%EA%B1%B0-%E2%86%92-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%28%ED%81%B4%EB%A6%AD%29-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/b150221954bc8281b86e81d96cf14724) |
+| [[레거시] 1-5 카테고리 → 주변상점 (클릭) - 레거시](1-5-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%EC%A3%BC%EB%B3%80%EC%83%81%EC%A0%90-%28%ED%81%B4%EB%A6%AD%29---%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | IOS, ANDROID, WEB (모바일) | [원문](https://app.notion.com/p/0240221954bc8334b19b81f35b1409da) |
+| [[레거시] 2-18 상점 카테고리 최소주문금액 설정 - 레거시](2-18-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%B5%9C%EC%86%8C%EC%A3%BC%EB%AC%B8%EA%B8%88%EC%95%A1-%EC%84%A4%EC%A0%95-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | ANDROID, IOS | [원문](https://app.notion.com/p/0dd0221954bc83afa8aa81609dfd6b0c) |
+| [[레거시] 2-19 상점 카테고리 → 홈 - 레거시](2-19-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%ED%99%88-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | ANDROID, IOS | [원문](https://app.notion.com/p/0710221954bc831a990281f536e011ce) |
+| [[레거시] 2-20 상점 카테고리 → 주변상점 - 레거시](2-20-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%EC%A3%BC%EB%B3%80%EC%83%81%EC%A0%90-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | ANDROID, IOS | [원문](https://app.notion.com/p/49a0221954bc8377a1f081e00e13e100) |
+| [[레거시] 2-21 상점 카테고리 → 주문내역 - 레거시](2-21-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%EC%A3%BC%EB%AC%B8%EB%82%B4%EC%97%AD-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | ANDROID, IOS | [원문](https://app.notion.com/p/f2d0221954bc82008f760149f3a96d8f) |
+| [[레거시] 2-9 상점 카테고리 → 카트 - 레거시](2-9-%EC%83%81%EC%A0%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%E2%86%92-%EC%B9%B4%ED%8A%B8-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | ANDROID, IOS | [원문](https://app.notion.com/p/8fe0221954bc824f9db281e2ef601498) |
+| [[레거시] 3-5-1 상점상세 뒤로 가기 (shoplist) - 레거시](3-5-1-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%EB%92%A4%EB%A1%9C-%EA%B0%80%EA%B8%B0-%28shoplist%29-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | WEB, WEB (모바일), ANDROID, IOS | [원문](https://app.notion.com/p/6f00221954bc83b480bc81c89b26bfb3) |
+| [[레거시] 3-5-4 상점상세 뒤로 가기 (Logo) - 레거시](3-5-4-%EC%83%81%EC%A0%90%EC%83%81%EC%84%B8-%EB%92%A4%EB%A1%9C-%EA%B0%80%EA%B8%B0-%28Logo%29-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | WEB | [원문](https://app.notion.com/p/9d30221954bc83d1b16f0105e92d5c52) |
+| [[레거시] 4-1 전화 주문 혜택 클릭 (메인 페이지) - 레거시](4-1-%EC%A0%84%ED%99%94-%EC%A3%BC%EB%AC%B8-%ED%98%9C%ED%83%9D-%ED%81%B4%EB%A6%AD-%28%EB%A9%94%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80%29-%EB%A0%88%EA%B1%B0%EC%8B%9C.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/dd80221954bc827b9923818d6909bcc0) |

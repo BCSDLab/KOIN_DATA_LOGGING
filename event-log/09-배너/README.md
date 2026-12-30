@@ -6,7 +6,6 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
-| [0-1. 메인_모달진입](0-1.-%EB%A9%94%EC%9D%B8_%EB%AA%A8%EB%8B%AC%EC%A7%84%EC%9E%85.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/7b60221954bc82b884ca01988afdbbc2) |
 | [1-1. 메인_모달진입](1-1.-%EB%A9%94%EC%9D%B8_%EB%AA%A8%EB%8B%AC%EC%A7%84%EC%9E%85.md) | ANDROID, IOS | [원문](https://app.notion.com/p/eb70221954bc82048a20811f2461c24e) |
 | [1-2. 메인_모달_클릭](1-2.-%EB%A9%94%EC%9D%B8_%EB%AA%A8%EB%8B%AC_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/49e0221954bc82e3b43401a38f1ca782) |
 | [1-3. 메인_모달닫기_클릭](1-3.-%EB%A9%94%EC%9D%B8_%EB%AA%A8%EB%8B%AC%EB%8B%AB%EA%B8%B0_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/be30221954bc82bcb2258136d370dfc3) |
@@ -66,3 +65,11 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 | [8-2. 지금 인기있는 공지 배너_클릭](8-2.-%EC%A7%80%EA%B8%88-%EC%9D%B8%EA%B8%B0%EC%9E%88%EB%8A%94-%EA%B3%B5%EC%A7%80-%EB%B0%B0%EB%84%88_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/d030221954bc833fb65381e12a2e407b) |
 | [8-3. 키워드 관리 진입 배너_클릭](8-3.-%ED%82%A4%EC%9B%8C%EB%93%9C-%EA%B4%80%EB%A6%AC-%EC%A7%84%EC%9E%85-%EB%B0%B0%EB%84%88_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/6dd0221954bc82a8847501645ef8ec98) |
 | [9-1. 키워드 게시물_알림](9-1.-%ED%82%A4%EC%9B%8C%EB%93%9C-%EA%B2%8C%EC%8B%9C%EB%AC%BC_%EC%95%8C%EB%A6%BC.md) | ANDROID, IOS | [원문](https://app.notion.com/p/a5d0221954bc83a793f801071c4eadcb) |
+
+## 레거시
+
+이 서비스의 과거 명세와 이미지를 보존합니다.
+
+| 명세 | 플랫폼 | Notion |
+| --- | --- | --- |
+| [[레거시] 0-1. 메인_모달진입](0-1.-%EB%A9%94%EC%9D%B8_%EB%AA%A8%EB%8B%AC%EC%A7%84%EC%9E%85.md) | WEB, ANDROID, IOS | [원문](https://app.notion.com/p/7b60221954bc82b884ca01988afdbbc2) |

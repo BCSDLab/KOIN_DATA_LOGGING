@@ -10,6 +10,8 @@
 
 과거 보존본은 당시 기록입니다. 신규 구현에는 현행 가이드와 서비스별 개별 명세를 사용합니다.
 
+각 서비스 목록은 현행 명세를 먼저 보여주고, 해당 서비스의 레거시 페이지는 맨 아래 `레거시` 구역에서 확인합니다. GitHub의 `[레거시]` 접두어는 열람용 표시이며 Notion 원문 제목·로그 계약·이미지·기존 파일 경로는 보존합니다. 복덕방은 이번 정리에서 제외합니다.
+
 ## 새 로깅을 서비스 접두어로 찾기
 
 [게시판 관련 새 로깅: board · account · chat · facility](event-log/08-%EA%B2%8C%EC%8B%9C%ED%8C%90/%EC%84%9C%EB%B9%84%EC%8A%A4%EB%B3%84/README.md)
@@ -50,7 +52,6 @@
 | 3 | [로그인/회원가입/정보수정 - 레거시](event-log/14-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95-%EB%A0%88%EA%B1%B0%EC%8B%9C/README.md) |
 | 4 | [졸업학점 계산기 - 레거시](event-log/19-%EC%A1%B8%EC%97%85%ED%95%99%EC%A0%90-%EA%B3%84%EC%82%B0%EA%B8%B0-%EB%A0%88%EA%B1%B0%EC%8B%9C/README.md) |
 | 5 | [동아리 - 레거시](event-log/20-%EB%8F%99%EC%95%84%EB%A6%AC-%EB%A0%88%EA%B1%B0%EC%8B%9C/README.md) |
-| 6 | [복덕방 (레거시)](event-log/22-%EB%B3%B5%EB%8D%95%EB%B0%A9-%EB%A0%88%EA%B1%B0%EC%8B%9C/README.md) |
 
 [이전 원본·검증 자료·코드 생성 파일럿](./_archive/README.md)
 

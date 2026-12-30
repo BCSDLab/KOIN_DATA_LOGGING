@@ -114,8 +114,42 @@ export function verifyCurrent(root,{imageCache}={}){
   }
  }
 
+ const retiredSpecIds=new Set();let retiredImageReferences=0;
+ const retiredSpecPath='docs/current/retired-spec-pages.json';
+ if(fs.existsSync(safe(retiredSpecPath))){
+  for(const item of json(retiredSpecPath).pages){
+   const at=pages.findIndex(p=>p.path===item.path),m=pages[at];
+   const allowed=item.path.startsWith('event-log/22-복덕방-레거시/')||
+    (item.path.startsWith('event-log/11-콜밴팟/')&&m?.title.includes('동아리'));
+   const valid=m&&allowed&&!retiredSpecIds.has(item.notion_id)&&m.notion_id===item.notion_id&&
+    m.output_sha256===item.original_output_sha256&&item.user_confirmed===true&&item.notion_status==='in_trash';
+   check(valid,'Invalid retired specification '+item.path);if(!valid)continue;
+   check(!fs.existsSync(safe(item.path)),'Retired specification still present '+item.path);
+   retiredSpecIds.add(item.notion_id);retiredImageReferences+=m.image_ids.length;pages.splice(at,1);
+  }
+ }
+ const presentationPath='docs/current/legacy-presentation.json';
+ if(fs.existsSync(safe(presentationPath))){
+  const seen=new Set();
+  for(const item of json(presentationPath).pages){
+   const at=pages.findIndex(p=>p.path===item.path),m=pages[at];
+   const title=m?.title;
+   const marker=[['[레거시·중복 원문] ','중복 원문'],['[레거시·중복 명세] ','중복 명세'],['[레거시·이관 원문] ','이관 원문'],['[레거시 원문] ','원문']].find(([prefix])=>title?.startsWith(prefix));
+   const expected=title?.startsWith('[레거시] ')?title.trimEnd():marker?'[레거시] '+title.slice(marker[0].length).trimEnd()+' · '+marker[1]:'[레거시] '+title?.trimEnd();
+   const service=item.path.split('/')[1];
+   const valid=m&&!seen.has(item.path)&&m.notion_id===item.notion_id&&title===item.original_title&&
+    m.output_sha256===item.original_output_sha256&&!/^(02|22)-/.test(service)&&
+    (/레거시|래거시/.test(service+title)||sourceMap.get(m.notion_id)?.properties?.['상태']==='레거시')&&item.display_title===expected;
+   check(valid,'Invalid legacy presentation '+item.path);
+   if(!valid)continue;
+   const raw=read(item.path),heading=Buffer.from('# '+item.display_title+'\n');
+   check(raw.subarray(0,heading.length).equals(heading),'Legacy display heading '+item.path);
+   check(sha256(Buffer.concat([Buffer.from('# '+title+'\n'),raw.subarray(heading.length)]))===item.original_output_sha256,'Legacy presentation must preserve all source content '+item.path);
+   pages[at]={...m,display_title:item.display_title,output_sha256:item.output_sha256};seen.add(item.path);
+  }
+ }
  check(new Set(manifests.map(s=>s.service)).size===summary.services.length,'Service uniqueness');
- const ids=new Set(),files=new Set(),images=new Map();
+ const ids=new Set(retiredSpecIds),files=new Set(),images=new Map();
  for(const name of fs.readdirSync(safe(META+'/images')).filter(n=>n.endsWith('.json'))){
   for(const image of json(META+'/images/'+name)){
    check(!images.has(image.id),'Duplicate image ID '+image.id);images.set(image.id,image);
@@ -144,7 +178,7 @@ export function verifyCurrent(root,{imageCache}={}){
   const outside=text.slice(0,sourceBody.index)+text.slice(sourceBody.index+sourceBody[0].length);
   check(!/^(?:#{1,6}\s*(?:새|과거|이전)\s*로깅|\s*[-*]?\s*(?:event_label|event_name|event_category|screen_view|value|설명)\s*:)/m.test(outside),'Logging fields outside source body '+m.path);
   const body=sourceBody[1];
-  check(text.startsWith('# '+m.title+'\n'),'Title '+m.path);
+  check(text.startsWith('# '+(m.display_title||m.title)+'\n'),'Title '+m.path);
   check(text.includes('[Notion 기준 명세]('+m.notion_url+')'),'Canonical source link '+m.path);
   check(text.includes('원본 ID: '+String.fromCharCode(96)+m.notion_id+String.fromCharCode(96)),'Canonical source ID '+m.path);
   check(/^https:\/\/app\.notion\.com\/p\/[a-f0-9]{32}$/.test(m.notion_url),'Invalid Notion URL '+m.path);
@@ -198,7 +232,7 @@ export function verifyCurrent(root,{imageCache}={}){
   }
  }
  check(ids.size===sources.length,'All source pages accounted for');
- check(references===summary.images.occurrences+additional.reduce((n,x)=>n+x.manifest.image_ids.length,0)+updatedImageReferences,'Image reference count');
+ check(references===summary.images.occurrences+additional.reduce((n,x)=>n+x.manifest.image_ids.length,0)+updatedImageReferences-retiredImageReferences,'Image reference count');
  let imagesChecked=0;
  for(const image of images.values()){
   try{
@@ -228,7 +262,7 @@ export function verifyCurrent(root,{imageCache}={}){
  const known=new Set([...files,...summary.previous_exports.map(p=>p.previous_path)]);
  function walk(dir){for(const name of fs.readdirSync(safe(dir))){const rel=path.posix.join(dir,name);if(fs.statSync(safe(rel)).isDirectory())walk(rel);else if(rel.endsWith('.md')&&name!=='README.md')check(known.has(rel),'Unmapped reader document '+rel);}}
  walk('event-log');
- return {pages:pages.length,blankPages:blankPages.length,activeBlankPages:blankPages.length-retired.size,retiredBlankPages:retired.size,sourceRows:sources.length,services:manifests.length+extraServices.size,imageReferences:references,imagesChecked,notionLinks,errors};
+ return {pages:pages.length,retiredSpecPages:retiredSpecIds.size,blankPages:blankPages.length,activeBlankPages:blankPages.length-retired.size,retiredBlankPages:retired.size,sourceRows:sources.length,services:new Set(pages.map(p=>p.service)).size,imageReferences:references,imagesChecked,notionLinks,errors};
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
  const root=process.argv[2]||path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');

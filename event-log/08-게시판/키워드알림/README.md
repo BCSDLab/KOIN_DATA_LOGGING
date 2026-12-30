@@ -23,12 +23,12 @@
 | [7-9. 알림설정_공지사항 키워드 알림_클릭](../7-9.-%EC%95%8C%EB%A6%BC%EC%84%A4%EC%A0%95_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%95%8C%EB%A6%BC_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/6090221954bc8350ae8101d27555cf97) |
 | [9-1. 키워드 게시물_알림](../9-1.-%ED%82%A4%EC%9B%8C%EB%93%9C-%EA%B2%8C%EC%8B%9C%EB%AC%BC_%EC%95%8C%EB%A6%BC.md) | ANDROID, IOS | [원문](https://app.notion.com/p/ac40221954bc83939c6081bb6a96285c) |
 
-## 레거시 원문
+## 레거시
 
 과거 정의·이미지를 보존한 이력입니다. 현행 전송 계약으로 새로 등록하지 않습니다.
 
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
-| [7-3. 새 키워드 추가_클릭](../7-3.-%EC%83%88-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%B6%94%EA%B0%80_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/dcf0221954bc823f9f7e81801cc043ec) |
-| [7-4. [알림받을 키워드] 입력값 >> DB저장 (1)](../7-4.-%5B%EC%95%8C%EB%A6%BC%EB%B0%9B%EC%9D%84-%ED%82%A4%EC%9B%8C%EB%93%9C%5D-%EC%9E%85%EB%A0%A5%EA%B0%92-DB%EC%A0%80%EC%9E%A5-%281%29.md) | ANDROID, IOS | [원문](https://app.notion.com/p/d410221954bc8342ba9c81d99f7d0e49) |
-| [8-3. 키워드 관리 진입 배너_클릭](../8-3.-%ED%82%A4%EC%9B%8C%EB%93%9C-%EA%B4%80%EB%A6%AC-%EC%A7%84%EC%9E%85-%EB%B0%B0%EB%84%88_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/cfd0221954bc82d7913c01d7e9442395) |
+| [[레거시] 7-3. 새 키워드 추가_클릭](../7-3.-%EC%83%88-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%B6%94%EA%B0%80_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/dcf0221954bc823f9f7e81801cc043ec) |
+| [[레거시] 7-4. [알림받을 키워드] 입력값 >> DB저장 (1)](../7-4.-%5B%EC%95%8C%EB%A6%BC%EB%B0%9B%EC%9D%84-%ED%82%A4%EC%9B%8C%EB%93%9C%5D-%EC%9E%85%EB%A0%A5%EA%B0%92-DB%EC%A0%80%EC%9E%A5-%281%29.md) | ANDROID, IOS | [원문](https://app.notion.com/p/d410221954bc8342ba9c81d99f7d0e49) |
+| [[레거시] 8-3. 키워드 관리 진입 배너_클릭](../8-3.-%ED%82%A4%EC%9B%8C%EB%93%9C-%EA%B4%80%EB%A6%AC-%EC%A7%84%EC%9E%85-%EB%B0%B0%EB%84%88_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/cfd0221954bc82d7913c01d7e9442395) |

@@ -1,0 +1,2089 @@
+{
+  "purpose": "GitHub display titles only; Notion original titles, logging bodies, paths, platforms and assets are unchanged.",
+  "excluded_services": [
+    "02-복덕방",
+    "22-복덕방-레거시"
+  ],
+  "pages": [
+    {
+      "path": "event-log/01-주변상점/1-1-메인-→-상점-카테고리-(클릭)-레거시.md",
+      "notion_id": "75b0221954bc82b5be7c01a52d64be29",
+      "original_title": "1-1 메인 → 상점 카테고리 (클릭) - 레거시",
+      "display_title": "[레거시] 1-1 메인 → 상점 카테고리 (클릭) - 레거시",
+      "original_output_sha256": "470906803c59d0cdee26bd6ee29b1766d52ddd1ba819c5d1a7fb2e0d0bbd1766",
+      "output_sha256": "692a338086b75505d20359f0e138fc6a388322b283d60a63a2c27195911ca14c"
+    },
+    {
+      "path": "event-log/01-주변상점/1-2-햄버거-→-상점-카테고리-(클릭)-레거시.md",
+      "notion_id": "b150221954bc8281b86e81d96cf14724",
+      "original_title": "1-2 햄버거 → 상점 카테고리 (클릭) - 레거시",
+      "display_title": "[레거시] 1-2 햄버거 → 상점 카테고리 (클릭) - 레거시",
+      "original_output_sha256": "5eccb35e17d50f4c052202d551730de3e834b28e5e0edc59de1a52af981b2a4f",
+      "output_sha256": "8d4966a46b5451519b06493a7e0257fe8d873ce8114dccbf048e4c1a6b2e17d0"
+    },
+    {
+      "path": "event-log/01-주변상점/2-18-상점-카테고리-최소주문금액-설정-레거시.md",
+      "notion_id": "0dd0221954bc83afa8aa81609dfd6b0c",
+      "original_title": "2-18 상점 카테고리 최소주문금액 설정 - 레거시",
+      "display_title": "[레거시] 2-18 상점 카테고리 최소주문금액 설정 - 레거시",
+      "original_output_sha256": "09911e13dd917c6fa5bcd617aea612bf0fdf9cf85b70b9b39dfb231c3faedbec",
+      "output_sha256": "cc9011b19235b83947d196887eb5f39811856eab5b897164f9132bb72e0fd1f1"
+    },
+    {
+      "path": "event-log/01-주변상점/2-19-상점-카테고리-→-홈-레거시.md",
+      "notion_id": "0710221954bc831a990281f536e011ce",
+      "original_title": "2-19 상점 카테고리 → 홈 - 레거시",
+      "display_title": "[레거시] 2-19 상점 카테고리 → 홈 - 레거시",
+      "original_output_sha256": "df729839e323d7dc554e3b2ff9d3fc00922b525be158a0d345678e3fee9edff4",
+      "output_sha256": "867bfc5a7502bac28621035736621dc585d5f20741a61d443559f87a0cda4a04"
+    },
+    {
+      "path": "event-log/01-주변상점/2-20-상점-카테고리-→-주변상점-레거시.md",
+      "notion_id": "49a0221954bc8377a1f081e00e13e100",
+      "original_title": "2-20 상점 카테고리 → 주변상점 - 레거시",
+      "display_title": "[레거시] 2-20 상점 카테고리 → 주변상점 - 레거시",
+      "original_output_sha256": "7c37f4b238c5c2f0a6dfefc7aa572e9d813dfc593faa995ac2aeb5297e0ff029",
+      "output_sha256": "cc4d8f0a491a101e63749e4ccb1229428299dd366e8292a9497b65af4afa9dde"
+    },
+    {
+      "path": "event-log/01-주변상점/2-21-상점-카테고리-→-주문내역-레거시.md",
+      "notion_id": "f2d0221954bc82008f760149f3a96d8f",
+      "original_title": "2-21 상점 카테고리 → 주문내역 - 레거시",
+      "display_title": "[레거시] 2-21 상점 카테고리 → 주문내역 - 레거시",
+      "original_output_sha256": "d379321d67b8476251624cd77e0a701a90a1a664903cdc073d9b0fb33756201f",
+      "output_sha256": "f5a2000a80251e06f9463c244bf22bf25967617b7fa86008f071fcd2a4d4d4c5"
+    },
+    {
+      "path": "event-log/01-주변상점/2-9-상점-카테고리-→-카트-레거시.md",
+      "notion_id": "8fe0221954bc824f9db281e2ef601498",
+      "original_title": "2-9 상점 카테고리 → 카트 - 레거시",
+      "display_title": "[레거시] 2-9 상점 카테고리 → 카트 - 레거시",
+      "original_output_sha256": "30db25facc9fe1bc2bce8ef501420bf311a6c49b537cde162684663c42005755",
+      "output_sha256": "e30f1a8b0f8f18bff0d43eb6d4ed18971d2d3401b181207be719e9f9d5583f67"
+    },
+    {
+      "path": "event-log/01-주변상점/3-5-1-상점상세-뒤로-가기-(shoplist)-레거시.md",
+      "notion_id": "6f00221954bc83b480bc81c89b26bfb3",
+      "original_title": "3-5-1 상점상세 뒤로 가기 (shoplist) - 레거시",
+      "display_title": "[레거시] 3-5-1 상점상세 뒤로 가기 (shoplist) - 레거시",
+      "original_output_sha256": "1ff6277cf2cd01728f94e3d8f9afa0d180ad6fedff7d2c1f66d9320f0315dec7",
+      "output_sha256": "c360320b29154649dbe8478a4ba18852f06f5a129ab922da978c482dee086fe4"
+    },
+    {
+      "path": "event-log/01-주변상점/3-5-4-상점상세-뒤로-가기-(Logo)-레거시.md",
+      "notion_id": "9d30221954bc83d1b16f0105e92d5c52",
+      "original_title": "3-5-4 상점상세 뒤로 가기 (Logo) - 레거시",
+      "display_title": "[레거시] 3-5-4 상점상세 뒤로 가기 (Logo) - 레거시",
+      "original_output_sha256": "19922858f8287a0bfdeb79cb8c8624aee4f0d381e16793c0b481bcb04039cce3",
+      "output_sha256": "eab39093d144c7a6c1a7049cf789bef660e7c4ab1b2b0e9a60e091fe0ea0a41f"
+    },
+    {
+      "path": "event-log/01-주변상점/4-1-전화-주문-혜택-클릭-(메인-페이지)-레거시.md",
+      "notion_id": "dd80221954bc827b9923818d6909bcc0",
+      "original_title": "4-1 전화 주문 혜택 클릭 (메인 페이지) - 레거시",
+      "display_title": "[레거시] 4-1 전화 주문 혜택 클릭 (메인 페이지) - 레거시",
+      "original_output_sha256": "ec32ddad0cefc915e3bd6376a3323ce5453b15dcf7a80b95082875c9ba17b6e6",
+      "output_sha256": "d0f39473b29d5e59d8de74c55d5ec922300166fa4e30587b729fb3144720bb43"
+    },
+    {
+      "path": "event-log/01-주변상점/1-1-1-메인-→-주변상점-(클릭)---(레거시).md",
+      "notion_id": "c530221954bc8357bd5301267f04988c",
+      "original_title": "1-1-1 메인 → 주변상점 (클릭) - (레거시)",
+      "display_title": "[레거시] 1-1-1 메인 → 주변상점 (클릭) - (레거시)",
+      "original_output_sha256": "a727fc1d7a783192c94d7ffb3e5b00eecbceab2d4b85a6e1f2239bee8fbc9df0",
+      "output_sha256": "610f5e358a3b7c1ea66f9baca728a46f5c207965ad8f0483899521a3a3322678"
+    },
+    {
+      "path": "event-log/01-주변상점/1-5-카테고리-→-주변상점-(클릭)---레거시.md",
+      "notion_id": "0240221954bc8334b19b81f35b1409da",
+      "original_title": "1-5 카테고리 → 주변상점 (클릭) - 레거시",
+      "display_title": "[레거시] 1-5 카테고리 → 주변상점 (클릭) - 레거시",
+      "original_output_sha256": "ce2d3bf32c4707abc5b7b70415a901606520f78ff1edcb02ab16445583fe79bd",
+      "output_sha256": "11d75a890a630f99a57b9de95c1b160f14f2f5a5f3117f48206a97672ae2075c"
+    },
+    {
+      "path": "event-log/06-식단/0-1.-식단_ABtest_상점가기_클릭-레거시.md",
+      "notion_id": "ae90221954bc8243bf49018115c1b22a",
+      "original_title": "0-1. 식단_ABtest_상점가기_클릭 - 레거시",
+      "display_title": "[레거시] 0-1. 식단_ABtest_상점가기_클릭 - 레거시",
+      "original_output_sha256": "cdbbc1a795629530e28dd3e1de4c3d91798d5411eb73fbd4e3e48118ca32ea98",
+      "output_sha256": "af140708ed5a543d37c8969f3cc2aa884acc7a7001071384dfbb3c075607d2dd"
+    },
+    {
+      "path": "event-log/06-식단/0-2.-식단_ABtest_진입-레거시.md",
+      "notion_id": "c140221954bc8286a52881ec296b497b",
+      "original_title": "0-2. 식단_ABtest_진입 - 레거시",
+      "display_title": "[레거시] 0-2. 식단_ABtest_진입 - 레거시",
+      "original_output_sha256": "f0ec9be2cc3333d564fe875ac65e156742a249a06825edbc755ec34d534f1483",
+      "output_sha256": "a807c93acd91972001577a222b101bb908f8b8bc88e32365e429463304c5f3c1"
+    },
+    {
+      "path": "event-log/06-식단/0-3.-식단_ABtest_상점가기_닫기-레거시.md",
+      "notion_id": "69b0221954bc82b8af6a813c4d006856",
+      "original_title": "0-3. 식단_ABtest_상점가기_닫기 - 레거시",
+      "display_title": "[레거시] 0-3. 식단_ABtest_상점가기_닫기 - 레거시",
+      "original_output_sha256": "618a527e2655f9b30b36186d88d7a9dee1dd42ff4047594b4466886851fb8d76",
+      "output_sha256": "c45015e6b5a6b516880e21fbf8048d83817da717dc523d6c82fc68c7a0432a04"
+    },
+    {
+      "path": "event-log/06-식단/1-1.메인_식단_더보기버튼_클릭-(홈화면-리디자인-로깅으로-찍히고-있음)-→-따라서-1-1부터-1-7까지-전부-다-수정할-필요-없음-(레거시).md",
+      "notion_id": "4c50221954bc8259af100113f83dba3b",
+      "original_title": "1-1.메인_식단_더보기버튼_클릭 (홈화면 리디자인 로깅으로 찍히고 있음) → 따라서  1-1부터 1-7까지 전부 다 수정할 필요 없음 (레거시)",
+      "display_title": "[레거시] 1-1.메인_식단_더보기버튼_클릭 (홈화면 리디자인 로깅으로 찍히고 있음) → 따라서  1-1부터 1-7까지 전부 다 수정할 필요 없음 (레거시)",
+      "original_output_sha256": "c187d2f515f995280bca13aba065b16d38f88be32ff23c5e0a3c1b9aa5d91a6e",
+      "output_sha256": "58b862d79731d5c13f93186caf065b85ed0038b67d30123b1adaea48e1efb145"
+    },
+    {
+      "path": "event-log/06-식단/1-2.메인_식단_클릭-(레거시).md",
+      "notion_id": "b9f0221954bc825e98dc018bf2e3e6e5",
+      "original_title": "1-2.메인_식단_클릭 (레거시)",
+      "display_title": "[레거시] 1-2.메인_식단_클릭 (레거시)",
+      "original_output_sha256": "a51d053b8766794c77453c16365d6a03b8cdcafdcb59aee77202e5a3d57a4d67",
+      "output_sha256": "4db62e18bd6c2136643a379f1715425408eb016ce4d291e9638562e6ee97fba3"
+    },
+    {
+      "path": "event-log/06-식단/1-3.메인_식단_A코너_클릭-(레거시).md",
+      "notion_id": "3480221954bc83b6b1fc8153afb62f05",
+      "original_title": "1-3.메인_식단_A코너_클릭 (레거시)",
+      "display_title": "[레거시] 1-3.메인_식단_A코너_클릭 (레거시)",
+      "original_output_sha256": "3101a5d12b299beec279c7a9f0d462b9498b045d0d46396c5215857ba2046925",
+      "output_sha256": "d639c1e0981661db467bf4d4670704ac3878821b26eb578b0882c6a30d836162"
+    },
+    {
+      "path": "event-log/06-식단/2-3.-햄버거_식단_클릭-(레거시).md",
+      "notion_id": "ebc0221954bc834e9ab381b45b95ffca",
+      "original_title": "2-3. 햄버거_식단_클릭 (레거시)",
+      "display_title": "[레거시] 2-3. 햄버거_식단_클릭 (레거시)",
+      "original_output_sha256": "d63465ba7924de640434654d01b38807de2d018d00b4bf374c37b99abdc9c0d9",
+      "output_sha256": "dbd11de32bace3d2bc629d994efd9d056479b2645a7a314f69988e47985dc48f"
+    },
+    {
+      "path": "event-log/07-버스/1-11.-셔틀-탑승권_클릭-(레거시).md",
+      "notion_id": "e550221954bc83fca3508135c012c504",
+      "original_title": "1-11. 셔틀 탑승권_클릭 (레거시)",
+      "display_title": "[레거시] 1-11. 셔틀 탑승권_클릭 (레거시)",
+      "original_output_sha256": "ffd0e4e55915f4454a410a1123e50bc99c9b6c150f3eb3a6404328cdd5d4c167",
+      "output_sha256": "2824b908e98bf6fa035a0017150f403b418cfb9fb04ab73418e1a7df718bc411"
+    },
+    {
+      "path": "event-log/07-버스/1-12.-버스-시간표_클릭-(레거시).md",
+      "notion_id": "9310221954bc8278a36f01f028ea8014",
+      "original_title": "1-12. 버스 시간표_클릭 (레거시)",
+      "display_title": "[레거시] 1-12. 버스 시간표_클릭 (레거시)",
+      "original_output_sha256": "f779bb155c5fdb1a7d8c610a874e18d3c55956f400d2bceceafc050b39636684",
+      "output_sha256": "de6b56a02a150863c8b228e29f98ac4718e34c467a6691316a5955c987425c77"
+    },
+    {
+      "path": "event-log/07-버스/1-13.-교통편-조회하기_클릭-(레거시).md",
+      "notion_id": "2b30221954bc827b952a81d9c6dc5b1e",
+      "original_title": "1-13. 교통편 조회하기_클릭 (레거시)",
+      "display_title": "[레거시] 1-13. 교통편 조회하기_클릭 (레거시)",
+      "original_output_sha256": "df6ad1cf704e4bcb52321e9255c297e93b07449aa0e7fdcfd5a19011faf7f9de",
+      "output_sha256": "a9e7e86f26863213bbd9d00c517d10962c3466cb2b8ea5e498b606760005ce65"
+    },
+    {
+      "path": "event-log/08-게시판/2-3.-공지사항_클릭-(레거시).md",
+      "notion_id": "adc0221954bc82c99b1a0195e579b8a6",
+      "original_title": "2-3. 공지사항_클릭 (레거시)",
+      "display_title": "[레거시] 2-3. 공지사항_클릭 (레거시)",
+      "original_output_sha256": "fab1d361ca68a1191fa50c3237cfc89791230b753e212921fb10ca3c92ad42d3",
+      "output_sha256": "234fb32db0d9008ad9e49a5fe4851cd509154aaa5d706e2dd873d7b043b523de"
+    },
+    {
+      "path": "event-log/08-게시판/[레거시·중복-원문]-11-21.-카테고리_분실물_클릭.md",
+      "notion_id": "8520221954bc824885bc81f310b96d29",
+      "original_title": "[레거시·중복 원문] 11-21. 카테고리_분실물_클릭",
+      "display_title": "[레거시] 11-21. 카테고리_분실물_클릭 · 중복 원문",
+      "original_output_sha256": "99d9c9515c7e260f359bb893e1bc8528384d02c93949237d669ba0062530347b",
+      "output_sha256": "41431734842ef7e07e971c615e53130aa3c8a41293622fd679856baf30322dcc"
+    },
+    {
+      "path": "event-log/13-팀원-모집/[레거시·중복-원문]-14.-카테고리_팀원-모집-진입-(클릭)-추가된-로깅.md",
+      "notion_id": "da80221954bc8248b007014bc11d91be",
+      "original_title": "[레거시·중복 원문] 14. 카테고리_팀원 모집 진입 (클릭) - 추가된 로깅",
+      "display_title": "[레거시] 14. 카테고리_팀원 모집 진입 (클릭) - 추가된 로깅 · 중복 원문",
+      "original_output_sha256": "0d6490cf571fe356fab42863e5f68ebb67a7f418bb6cf021bb7277408a882cc2",
+      "output_sha256": "ca3e7f045dfd6c101da5acfeab8a93b0066176830178ee9bb40ccd49cca7d872"
+    },
+    {
+      "path": "event-log/15-로그인-회원가입-정보수정-V2/1-2-회원가입진입(클릭)-레거시.md",
+      "notion_id": "18c0221954bc82d385790183784f9003",
+      "original_title": "1-2 회원가입진입(클릭) - 레거시",
+      "display_title": "[레거시] 1-2 회원가입진입(클릭) - 레거시",
+      "original_output_sha256": "c98c4adb46be1b670d0c1f0e8572a11e749cf0d43c1d7a53f3f87d0fd3938e92",
+      "output_sha256": "d7f751c5c88777e2a1e8e938bcc56fbdaf0de4dec05babfa0fe2a497fcf0d162"
+    },
+    {
+      "path": "event-log/16-시간표/[레거시·이관-원문]-2-5.-(앱,-반응형-웹)-햄버거_시간표.md",
+      "notion_id": "9d40221954bc837fa57201c1f0cf166c",
+      "original_title": "[레거시·이관 원문] 2-5. (앱, 반응형 웹) 햄버거_시간표",
+      "display_title": "[레거시] 2-5. (앱, 반응형 웹) 햄버거_시간표 · 이관 원문",
+      "original_output_sha256": "256bbf12f0302abde8084cf63ce815359d8bdf8facffbb41d701a12c7180fcfb",
+      "output_sha256": "51c7b419fba1e1fa4a304b8c89494ae80098a5b72f1e431f3b3eaaafea8cadc0"
+    },
+    {
+      "path": "event-log/16-시간표/[레거시·중복-명세]-2-22.-(웹)-시간표_모의-수강신청-(클릭).md",
+      "notion_id": "5cc0221954bc820cbc628127334ac8a1",
+      "original_title": "[레거시·중복 명세] 2-22. (웹) 시간표_모의 수강신청 (클릭)",
+      "display_title": "[레거시] 2-22. (웹) 시간표_모의 수강신청 (클릭) · 중복 명세",
+      "original_output_sha256": "de28946a810a6d2fb195b76ee83d581f1f922cfcac7855273c7a9b3a629b81a9",
+      "output_sha256": "758df928d47e3d83cd9d9cf82054cf1adc92b2a193c70386e5aaa46271ee096a"
+    },
+    {
+      "path": "event-log/16-시간표/[레거시·중복-원문]-2-21.-(앱,-반응형-웹)-카테고리_시간표-진입-(클릭)-추가된-로깅.md",
+      "notion_id": "98b0221954bc83efaf6501e4310311c5",
+      "original_title": "[레거시·중복 원문] 2-21. (앱, 반응형 웹) 카테고리_시간표 진입 (클릭) - 추가된 로깅",
+      "display_title": "[레거시] 2-21. (앱, 반응형 웹) 카테고리_시간표 진입 (클릭) - 추가된 로깅 · 중복 원문",
+      "original_output_sha256": "9b0368753eaf388055bdadbd2136616fe058db1b84f29a82ae6c24b0374fca8b",
+      "output_sha256": "2bb49050a07cd4e69aec849afd40f155405e6963bd68048bbbd532e7db664f81"
+    },
+    {
+      "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-1-회원가입-진입(클릭).md",
+      "notion_id": "73a0221954bc82cda2a7812ab5d6a959",
+      "original_title": "1-1 회원가입 진입(클릭)",
+      "display_title": "[레거시] 1-1 회원가입 진입(클릭)",
+      "original_output_sha256": "ba7145ba121ae438665611256b1c097776bde94ce43257ff001782beecd56abe",
+      "output_sha256": "442dfff6442068f7e39d072332833d4ea6aa35a389383f0cacc40e0955770fed"
+    },
+    {
+      "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-1.-(웹)-회원가입-(클릭).md",
+      "notion_id": "6840221954bc83e8870201a4124f7382",
+      "original_title": "1-1. (웹) 회원가입 (클릭)",
+      "display_title": "[레거시] 1-1. (웹) 회원가입 (클릭)",
+      "original_output_sha256": "a09945647765040bb6566d6657250a008c74e9c94a511f921fdff88c21253b47",
+      "output_sha256": "ff1a7a37518f61a2bbdbfa118092ccd7fd771f10a066da8ca4139c16cb021957"
+    },
+    {
+      "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-12.-(앱,-웹)-회원가입-완료-성공.md",
+      "notion_id": "4030221954bc83f4843e011fe427736d",
+      "original_title": "1-12. (앱, 웹) 회원가입 완료 성공 ",
+      "display_title": "[레거시] 1-12. (앱, 웹) 회원가입 완료 성공",
+      "original_output_sha256": "e23772151a2641769612f37ba8218162f28c0d14f4b3278d9bf92c9fe03c9d19",
+      "output_sha256": "7e3c59d6ee58edccc3eeaebbf85c8320b71c7e8d65e65d84c33c4ac5d7b0d19e"
+    },
+    {
+      "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-2.-(웹)-로그인-(클릭).md",
+      "notion_id": "ae50221954bc83269a9a81bd9e8b9fca",
+      "original_title": "1-2. (웹) 로그인 (클릭)",
+      "display_title": "[레거시] 1-2. (웹) 로그인 (클릭)",
+      "original_output_sha256": "3b0d91bd5a063c1d65813b5cc2344b8193c0b0a2dc4d772330eb40048d176e64",
+      "output_sha256": "6bad818b0636d9f9bba191b332699ae063654b39049f565c45b0dd915951a89a"
+    },
+    {
+      "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-3.-(웹)-정보수정-(클릭).md",
+      "notion_id": "8fc0221954bc8378b8e501735c3d4ef2",
+      "original_title": "1-3. (웹) 정보수정 (클릭)",
+      "display_title": "[레거시] 1-3. (웹) 정보수정 (클릭)",
+      "original_output_sha256": "4486ca8dc29bade1e1583c6d14c65491bf0297fca4487e907ba39f29735026be",
+      "output_sha256": "c895fb0bb173cb599402c7e6894672f70c2742dce7a6b8bfb9c5f5834ef2ed8b"
+    },
+    {
+      "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-5.-(앱,-반응형-웹)-햄버거_로그인-(클릭).md",
+      "notion_id": "8280221954bc8372813881b37edd2902",
+      "original_title": "1-5. (앱, 반응형 웹) 햄버거_로그인 (클릭)",
+      "display_title": "[레거시] 1-5. (앱, 반응형 웹) 햄버거_로그인 (클릭)",
+      "original_output_sha256": "7a122a331c12653d21543f5550fae70b48b3e45e10bb7a5b794ec294d2ac0599",
+      "output_sha256": "26588ea9189cb437b9501a34a1501e2b7ab79bba1cc3d64dba6eced84f1212e1"
+    },
+    {
+      "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-6.-(앱,-반응형-웹)-햄버거_내정보-(로그인-이후)-(클릭).md",
+      "notion_id": "eec0221954bc82bf89cd815df45d49f5",
+      "original_title": "1-6. (앱, 반응형 웹) 햄버거_내정보 (로그인 이후) (클릭)",
+      "display_title": "[레거시] 1-6. (앱, 반응형 웹) 햄버거_내정보 (로그인 이후) (클릭)",
+      "original_output_sha256": "b3f50f093ee8589d5e19c470e4ab7c61a4ce7160cf0e0bf458101b474e583f97",
+      "output_sha256": "6fb01e60a8eb105a211827ee3e83ae68fca74edf71a2ffa585946a138a7ba52b"
+    },
+    {
+      "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-7.-(앱,-반응형-웹)-햄버거_로그아웃-(클릭).md",
+      "notion_id": "d630221954bc83b9bb9901110217e3d3",
+      "original_title": "1-7. (앱, 반응형 웹) 햄버거_로그아웃 (클릭)",
+      "display_title": "[레거시] 1-7. (앱, 반응형 웹) 햄버거_로그아웃 (클릭)",
+      "original_output_sha256": "d797fe7e9b2f727257c296031b8f080eab4cf22c223d1f8eb4c521541a1a7527",
+      "output_sha256": "d9409563b4bcae39f102daed5880dc86c46a517e2fb42bd81e124ce253b514e7"
+    },
+    {
+      "path": "event-log/14-로그인-회원가입-정보수정-레거시/1-8~11.-로그인-페이지-속에서-(클릭).md",
+      "notion_id": "fa30221954bc8391b2b5819310d58639",
+      "original_title": "1-8~11. 로그인 페이지 속에서 (클릭)",
+      "display_title": "[레거시] 1-8~11. 로그인 페이지 속에서 (클릭)",
+      "original_output_sha256": "69e1a4aa87deac1686020e0d87dde77f98b6a2782923d17258dc814ebdafc45a",
+      "output_sha256": "c189c2e9c58aadfcb746957f3d7852bdc1ec8a7b471fcf0cc701b37ac3b974f5"
+    },
+    {
+      "path": "event-log/14-로그인-회원가입-정보수정-레거시/2-1.-(웹,-모바일)-로그인-유입.md",
+      "notion_id": "c4d0221954bc82a4a04801bf6c431e6c",
+      "original_title": "2-1. (웹, 모바일) 로그인 유입",
+      "display_title": "[레거시] 2-1. (웹, 모바일) 로그인 유입",
+      "original_output_sha256": "db8792594611d244af87b14392b6d096c2e5d8b9118c4f9bc206b3d9eab33ac2",
+      "output_sha256": "f9409e71665537a60a00e5e214686f3d48311c67cd935525f2105a177ae8197e"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/1-1-메인-→-상점-카테고리-(클릭).md",
+      "notion_id": "7430221954bc8355af8801c7b7a85722",
+      "original_title": "1-1 메인 → 상점 카테고리 (클릭) ",
+      "display_title": "[레거시] 1-1 메인 → 상점 카테고리 (클릭)",
+      "original_output_sha256": "556baf50932020a35d9af41f0cf6ba3bc4fe4cfdfe13dea8be9136dee951efb8",
+      "output_sha256": "98e98d3958fceafa027ba52045ff23398bab424ca84bbb4089b8fb4822ad7452"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/1-2-햄버거-→-상점-카테고리-(클릭).md",
+      "notion_id": "fe60221954bc8320b69981c821e4d5d3",
+      "original_title": "1-2 햄버거 → 상점 카테고리 (클릭)",
+      "display_title": "[레거시] 1-2 햄버거 → 상점 카테고리 (클릭)",
+      "original_output_sha256": "ada4f15411c3106c229262076c0741696568052d51fe4b98970a3dad5d69a5c8",
+      "output_sha256": "d51ee0a61cf1a96fd5678c0749e992930079172899683ff6cbbee64173d41afd"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/1-3-헤더-→-주변상점-(클릭).md",
+      "notion_id": "1270221954bc823196fa012d030bbff1",
+      "original_title": "1-3 헤더 → 주변상점 (클릭)",
+      "display_title": "[레거시] 1-3 헤더 → 주변상점 (클릭)",
+      "original_output_sha256": "a19c19094d9c1370eddef5a783dca53aef19a902e5331a8e343bc6992e750014",
+      "output_sha256": "78c28748afe730283b28404db8b4fa57ab0ba913c26d5c0e167c59b2a989af6c"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/1-4-푸터-→-주변상점-(클릭).md",
+      "notion_id": "4570221954bc83319eb601a66290fdaa",
+      "original_title": "1-4 푸터 → 주변상점 (클릭) ",
+      "display_title": "[레거시] 1-4 푸터 → 주변상점 (클릭)",
+      "original_output_sha256": "cb870956d166c457838bc9506fddf6f2e89385311100e90f628ca7fbc4252792",
+      "output_sha256": "7167fe534d1d085818e06a9f7204c1b0c8604152cea98d5337e7c194025f3bb9"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/2-1-상점-카테고리-→-상점-카테고리-(클릭).md",
+      "notion_id": "3860221954bc82a690c981afe39600b2",
+      "original_title": "2-1 상점 카테고리 → 상점 카테고리 (클릭) ",
+      "display_title": "[레거시] 2-1 상점 카테고리 → 상점 카테고리 (클릭)",
+      "original_output_sha256": "b09ef6c395c6a6dede07b3c249c4a42443203bc6a8a598480a0656de5146f67f",
+      "output_sha256": "f82fef93d130501aaeb0338bf8642826378175cbf0195874060de901419826c4"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/2-14-상점-카테고리-최소주문금액-설정.md",
+      "notion_id": "c8e0221954bc8225b72e0171c8c9fc95",
+      "original_title": "2-14 상점 카테고리 최소주문금액 설정",
+      "display_title": "[레거시] 2-14 상점 카테고리 최소주문금액 설정",
+      "original_output_sha256": "9d03befba0ece3c1bf7a8eb7c746238c4b407036fe555704ca46199503b72ffc",
+      "output_sha256": "90b29658261a85dae51d22ba1adc74e475c440ea845708f27d98b2e21cf67478"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/2-15-상점-카테고리-→-홈.md",
+      "notion_id": "bba0221954bc82419e87811df7e73f68",
+      "original_title": "2-15 상점 카테고리 → 홈",
+      "display_title": "[레거시] 2-15 상점 카테고리 → 홈",
+      "original_output_sha256": "4609174339a2397b0b238479f59432f83ec4ba2da75a968090edf085c093463b",
+      "output_sha256": "fe0594523de78bd4840f52e87af2190b29dfc13cacc3d8409636eab0b7273f5f"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/2-16-상점-카테고리-→-주변상점.md",
+      "notion_id": "60e0221954bc83f6938481532c7e8372",
+      "original_title": "2-16 상점 카테고리 → 주변상점",
+      "display_title": "[레거시] 2-16 상점 카테고리 → 주변상점",
+      "original_output_sha256": "16ea69ee8257ee1e82a38c701e2b839348b7aaf1e7864c55e987e7a1a25d545f",
+      "output_sha256": "1ec36abf4036a89fd0921039f8d69452321dea0d6a9a9a76b8850235dc8f7838"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/2-17-상점-카테고리-→-주문내역.md",
+      "notion_id": "0d30221954bc833e9c608116495e140b",
+      "original_title": "2-17 상점 카테고리 → 주문내역",
+      "display_title": "[레거시] 2-17 상점 카테고리 → 주문내역",
+      "original_output_sha256": "074f6c9d3fce7eeba397559db5e2b0ece395ce10cbed55366a522b4432b75d36",
+      "output_sha256": "235a8b318003e2f91fec0e8884ccad02659937e5b645d96e927be2bfb5727f88"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/2-18-상점-카테고리-이탈.md",
+      "notion_id": "c1e0221954bc83d8ace401d2436a8b79",
+      "original_title": "2-18 상점 카테고리 이탈",
+      "display_title": "[레거시] 2-18 상점 카테고리 이탈",
+      "original_output_sha256": "b73fbc9cba7a6b4798c6cd6af238416ef8aba5d7422d1c6773f64e5166c0b1e6",
+      "output_sha256": "0cbcc2c461d134e32497e1444cd961eed4c48f617f7d56ca64ad0dedc15fd9c9"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/2-19-상점-카테고리-→-플로팅-바.md",
+      "notion_id": "a480221954bc8311b1c4014e6867acd2",
+      "original_title": "2-19 상점 카테고리 → 플로팅 바",
+      "display_title": "[레거시] 2-19 상점 카테고리 → 플로팅 바",
+      "original_output_sha256": "29bdad5a04e8da7191ecc2c27b2bcb09101644c829ca1548acf45ca772c30784",
+      "output_sha256": "4104590a4a22b76969de8ea3f26bdb04ef933e9b984e91bb4a960bd0f4cbf551"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/2-2-상점-카테고리-(스크롤).md",
+      "notion_id": "0390221954bc827e8e87818ced3bf498",
+      "original_title": "2-2 상점 카테고리 (스크롤)",
+      "display_title": "[레거시] 2-2 상점 카테고리 (스크롤)",
+      "original_output_sha256": "4d8bb58f398c40fa181c8ab5789f39d12cf90d3ccad4d75c966df9ac1b503369",
+      "output_sha256": "7b04a35faf1cb6a14849101b44ab30154746d904e7758ec0f377aebfbda4cee2"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/2-3-상점카테고리-이벤트-(클릭).md",
+      "notion_id": "55a0221954bc82c8b8be012d94505674",
+      "original_title": "2-3 상점카테고리 이벤트 (클릭) ",
+      "display_title": "[레거시] 2-3 상점카테고리 이벤트 (클릭)",
+      "original_output_sha256": "ee99b183091802c426a6ef23a2e6d1620266dd68f155736189a1d09f828d5432",
+      "output_sha256": "c8a4ca52e24ecb9d86759f8e9eecff8ab1fd42c393986f092a5eb8aa3f2780f7"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/2-4-상점카테고리-검색-(클릭).md",
+      "notion_id": "4a60221954bc8219894681eef86cef5e",
+      "original_title": "2-4 상점카테고리 검색 (클릭) ",
+      "display_title": "[레거시] 2-4 상점카테고리 검색 (클릭)",
+      "original_output_sha256": "7f7857691b09e7401e808e6311d8b66b9c1ed89376de30f06035c4808c1d1e02",
+      "output_sha256": "e96c6b937a9b02b4b15548d65a5e400f080535c0c28cff78dbcc7614ae477edd"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/2-5-상점-카테고리-→-카트.md",
+      "notion_id": "4410221954bc83b0ae1801cc24e9128e",
+      "original_title": "2-5 상점 카테고리 → 카트",
+      "display_title": "[레거시] 2-5 상점 카테고리 → 카트",
+      "original_output_sha256": "e303f709a2e05bbacfeaf95768591a7f65d602b635a5343a78c9d54e92d45374",
+      "output_sha256": "cc489b554359850bb598ba8b0f3f0ba4eb1559f1ddeddf05d05b0871aa70fe9c"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/2-6~8-상점-카테고리-정렬.md",
+      "notion_id": "38c0221954bc83c8983d01e94bcc5348",
+      "original_title": "2-6~8 상점 카테고리 정렬 ",
+      "display_title": "[레거시] 2-6~8 상점 카테고리 정렬",
+      "original_output_sha256": "6105ccf563be9947b4bfb19bf7555a70fc3a9c0df028f3a19f72dc17b18b13f1",
+      "output_sha256": "dc3eb6d2d1f34c9282b684136aedb390a7b4aedfcbbb3782d8ffa6b239669f87"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/2-9-~-13-상점-카테고리-필터.md",
+      "notion_id": "c540221954bc837f8f0681ae8c90ffe3",
+      "original_title": "2-9 ~ 13 상점 카테고리 필터",
+      "display_title": "[레거시] 2-9 ~ 13 상점 카테고리 필터",
+      "original_output_sha256": "ac4733a7dc4fa20164505696701d6f59b4fe378c5175693e8f566909e306d252",
+      "output_sha256": "8f2d0d57c2bfd12136138029c1b92013ad3a19811291fa5e5f04a42718f368ed"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-1-메뉴추가.md",
+      "notion_id": "f780221954bc835c95bf0173fe7c659b",
+      "original_title": "3-1 메뉴추가 ",
+      "display_title": "[레거시] 3-1 메뉴추가",
+      "original_output_sha256": "459ca0b6cbfab59820139b169f9bc5bede0edc06e31759546f493123d9d30ddf",
+      "output_sha256": "4af40f31952e761bcbe271315f285a211454d60763ea895e66c532fa880c460e"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-1-상점-카테고리-→-상점상세-(클릭).md",
+      "notion_id": "4280221954bc833a8e9c014068363aa4",
+      "original_title": "3-1 상점 카테고리 → 상점상세 (클릭) ",
+      "display_title": "[레거시] 3-1 상점 카테고리 → 상점상세 (클릭)",
+      "original_output_sha256": "4629a0147e7d08d1b3f17585e2f4c48ab8034c8ddac30dff446aa8fb22e50dc0",
+      "output_sha256": "497dd4f570b3528ca12406caa044b5203e9e441d90090d5a97fb74e903f1646c"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-10-메뉴-선택-후-카트-클릭.md",
+      "notion_id": "d690221954bc827ea31101beccf7dbf2",
+      "original_title": "3-10 메뉴 선택 후 카트 클릭",
+      "display_title": "[레거시] 3-10 메뉴 선택 후 카트 클릭",
+      "original_output_sha256": "7adc48d8cc66b8ac8b1480d321d9f7378c999d5cec2ca8e76d5b15c502e83e79",
+      "output_sha256": "849bdf93352870f27158205fb49aadcd0eb74df191dc96f0c509b0cd8ce181f6"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-11-메뉴-선택-후-카트-추가-클릭.md",
+      "notion_id": "3290221954bc83c3b03c016d7df65751",
+      "original_title": "3-11 메뉴 선택 후 카트 추가 클릭",
+      "display_title": "[레거시] 3-11 메뉴 선택 후 카트 추가 클릭",
+      "original_output_sha256": "640bd9392890855bd28f44167783551d195802adc3e194bc69b7aed4f489cd65",
+      "output_sha256": "7502983e91d932a62f675d877ed86a20e3f78cd07db62f987106be6096867f1d"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-12-영업시간으로-인한-카트-추가-실패.md",
+      "notion_id": "f050221954bc832f81ad810328120777",
+      "original_title": "3-12 영업시간으로 인한 카트 추가 실패",
+      "display_title": "[레거시] 3-12 영업시간으로 인한 카트 추가 실패",
+      "original_output_sha256": "9a4a03074804368171a7b601d0df895b8ae2f956f88061142864bce6c4e8ffdc",
+      "output_sha256": "3b417bab359b4019c209fac68c40a530bc3a04d13bfd048fd206fa93799b7801"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-13-다른-가게-메뉴로-인한-카트-추가-실패.md",
+      "notion_id": "f1a0221954bc82e086eb01941167f525",
+      "original_title": "3-13 다른 가게 메뉴로 인한 카트 추가 실패",
+      "display_title": "[레거시] 3-13 다른 가게 메뉴로 인한 카트 추가 실패",
+      "original_output_sha256": "ed46323407ad8876aec5340b761bc58970c53a73a77f1a3cc1824cfbd12dd4f6",
+      "output_sha256": "2a38ab0bb33fcbf95017ab2aa72e806168e321893dfffecf2693fdcab2cf2f74"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-2-메뉴추가-확인.md",
+      "notion_id": "a210221954bc837c911f81fc08b40e67",
+      "original_title": "3-2 메뉴추가 - 확인",
+      "display_title": "[레거시] 3-2 메뉴추가 - 확인",
+      "original_output_sha256": "d1241ee467d824014409e8d28f2d2e27c572a13dedc47907ed2fde6f9aad2cd5",
+      "output_sha256": "9bb64fbf0a740db3a34c660471e0e8c163933044ce3658a369c8593442aaa3b0"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-2-상점상세-사진-슬라이드.md",
+      "notion_id": "db10221954bc827e876e0101f434ee33",
+      "original_title": "3-2 상점상세 사진 슬라이드",
+      "display_title": "[레거시] 3-2 상점상세 사진 슬라이드",
+      "original_output_sha256": "487aaefdf8f4b94e9f014caf3a54f41a47fc3a2d099b816a774f04798feb02ea",
+      "output_sha256": "330a0de54b0a20d5f1407566523c017641d27bb39bec39ddd239405b36ba9a7c"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-3-메뉴추가-취소.md",
+      "notion_id": "c630221954bc83ebabc80192455be066",
+      "original_title": "3-3 메뉴추가 - 취소",
+      "display_title": "[레거시] 3-3 메뉴추가 - 취소",
+      "original_output_sha256": "ec84c20b078dc392364f8bf33c5be7669e27b99a503a1445fc9b1488abd3e569",
+      "output_sha256": "11cb84b597257804e7a98a73fd80e3948fabca71c5fc89c3e0da91ea89500963"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-3-1,-3-3-2-상점상세-메뉴-(클릭,스크롤).md",
+      "notion_id": "a3c0221954bc8223b9708121c5bb1e63",
+      "original_title": "3-3-1, 3-3-2 상점상세 메뉴 (클릭,스크롤) ",
+      "display_title": "[레거시] 3-3-1, 3-3-2 상점상세 메뉴 (클릭,스크롤)",
+      "original_output_sha256": "31856f88d222c1385f7a95befc542d23c8b01fdbf6ef953eece37c904adf0cd4",
+      "output_sha256": "b4bda1ce79cfbe45e149912d64f1b9465277a119adddbe3aeffb4f4294337b66"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-4-메뉴추가-메뉴사진.md",
+      "notion_id": "3760221954bc83a6aade0134fb3d758b",
+      "original_title": "3-4 메뉴추가 - 메뉴사진",
+      "display_title": "[레거시] 3-4 메뉴추가 - 메뉴사진",
+      "original_output_sha256": "ce9f957413ebcc0446cfbf3614a34681f7d3160af00b539e314ccaf8fbe0784f",
+      "output_sha256": "34b87c98c8c15c5133f9eec48cf29207c56c6e95e3225b257d52ebe68e96d017"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-4-1,-3-4-2-상점상세-뒤로-가기.md",
+      "notion_id": "fdf0221954bc82349b82010d993caf12",
+      "original_title": "3-4-1, 3-4-2 상점상세 뒤로 가기 ",
+      "display_title": "[레거시] 3-4-1, 3-4-2 상점상세 뒤로 가기",
+      "original_output_sha256": "e3128d66eba290582f257a805b65962731a6e12e8f8bb46eafaebdbbd56650e6",
+      "output_sha256": "166125906409fe25a8a0433b129bf8684b60cd90dcc93376f2c687abcad0c170"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-5-상점상세-상점정보.md",
+      "notion_id": "6f20221954bc8359b9fb01e2c4a4c384",
+      "original_title": "3-5 상점상세 상점정보",
+      "display_title": "[레거시] 3-5 상점상세 상점정보",
+      "original_output_sha256": "76758aaaacaf4f27472e77a596e67373024914612fc74bc1d9d29fde51bd238b",
+      "output_sha256": "c0e79366352fd2e18bc5a0f2f5960fb0897ac896efeb5f5c460410c3a532cb9c"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-6-상점상세-카트-클릭(상단).md",
+      "notion_id": "fa20221954bc826084dd81c800e20643",
+      "original_title": "3-6 상점상세 카트 클릭(상단)",
+      "display_title": "[레거시] 3-6 상점상세 카트 클릭(상단)",
+      "original_output_sha256": "0eed212110307555719c6deb05e6cbd20b921a84aa842db842f17764cbb6afe6",
+      "output_sha256": "29d9baaa4f653c30663f78fa0e5d2d3e5f26a85ac988f4dda8b63064253f46bb"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-7-상점상세-카트-클릭(하단).md",
+      "notion_id": "9310221954bc82fd96d1017ac37f7076",
+      "original_title": "3-7 상점상세 카트 클릭(하단)",
+      "display_title": "[레거시] 3-7 상점상세 카트 클릭(하단)",
+      "original_output_sha256": "66afbb2db3185cb062024a3818b53b83cf88e06b22ba7729560e75024dbad5fa",
+      "output_sha256": "1bfde8fd48a51de3a38eb91e4bd726bdb12d1d2d1f6cfa769acddcfb9b0c351e"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-8-상점상세-가게정보-카트-클릭.md",
+      "notion_id": "27b0221954bc8295b4c301e3fbd4b803",
+      "original_title": "3-8 상점상세 가게정보 카트 클릭",
+      "display_title": "[레거시] 3-8 상점상세 가게정보 카트 클릭",
+      "original_output_sha256": "8ec60ce9fc327adf1f40624b1ecd990b1a380c8e314c995ec1d29d3c828565d6",
+      "output_sha256": "9686307a5b8ac95e027c563362f50f17b6e256cab1e12a940c97f3df58f054ac"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/3-9-1,-3-9-2-메뉴-선택-후-뒤로-가기.md",
+      "notion_id": "5b30221954bc826096d28198237425ea",
+      "original_title": "3-9-1, 3-9-2 메뉴 선택 후 뒤로 가기",
+      "display_title": "[레거시] 3-9-1, 3-9-2 메뉴 선택 후 뒤로 가기",
+      "original_output_sha256": "0d32dccc0e5ec328699b718ff5a4b91fe383297865aebb046b0e23d1ae260566",
+      "output_sha256": "3d34a70b462ebb76bc0b76098ca751a787467e05248f24a5559901fd0b5a842d"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/4-1-전화-주문-혜택-클릭-(메인-페이지).md",
+      "notion_id": "1570221954bc82f6b35881982f11f1b1",
+      "original_title": "4-1 전화 주문 혜택 클릭 (메인 페이지)",
+      "display_title": "[레거시] 4-1 전화 주문 혜택 클릭 (메인 페이지)",
+      "original_output_sha256": "34394e83fd803d950c830e824c8d0be8484e8caa095526e13c56b89a4268d608",
+      "output_sha256": "06c8a4c9ef5abb146277453b26c4f34387a6d3e6cc947dbb09f0b7e9af9c5a9a"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/4-2-전화-주문-혜택-페이지-버튼-→-버튼.md",
+      "notion_id": "fce0221954bc832bbcb9012c9a587eba",
+      "original_title": "4-2 전화 주문 혜택 페이지 버튼 → 버튼 ",
+      "display_title": "[레거시] 4-2 전화 주문 혜택 페이지 버튼 → 버튼",
+      "original_output_sha256": "2d0264fde7f459dd994c478b637692a6f4a8cae9f7a09c8a151b69437afce2ad",
+      "output_sha256": "4d4c586ec60ac0a0399e39334c80d13dcaf87f07967bea1310308e7bd49b0a2e"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/4-3-카테고리에서-혜택페이지(클릭).md",
+      "notion_id": "fe30221954bc821eb67001b9ed75e429",
+      "original_title": "4-3 카테고리에서 혜택페이지(클릭) ",
+      "display_title": "[레거시] 4-3 카테고리에서 혜택페이지(클릭)",
+      "original_output_sha256": "e21ae61cb8c43373024dc4358484b24462660171499329f8c8a00d533968b2f7",
+      "output_sha256": "39303a4ad72ef0def18ee4355d9c085269fa1bba878bda0081201189c689ef59"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/4-4-전화-주문-혜택-상점상세-페이지(클릭).md",
+      "notion_id": "2f20221954bc827d8d7e81d0ac3602e1",
+      "original_title": "4-4 전화 주문 혜택 상점상세 페이지(클릭)",
+      "display_title": "[레거시] 4-4 전화 주문 혜택 상점상세 페이지(클릭)",
+      "original_output_sha256": "b955438b8c7b9186e2fcd06d1a419680950c87b5bce071b347e87b9c875777fb",
+      "output_sha256": "d803e816dafd4db446287724ed9d08386e5ded2f4053efd0a1bbc02f38bc15d9"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/4-5-전화-주문-혜택-상점상세-전화-(클릭).md",
+      "notion_id": "62e0221954bc82ea908f01d75e6836e6",
+      "original_title": "4-5 전화 주문 혜택 상점상세 전화 (클릭) ",
+      "display_title": "[레거시] 4-5 전화 주문 혜택 상점상세 전화 (클릭)",
+      "original_output_sha256": "4bff5f4accea0ba3dda72a4e8d19689e9976f8bd7111b6e6e89b9deacb2c958d",
+      "output_sha256": "b7f9fd6f270295a94650a5b34b4346ad6100173b3a8ea27ccf80e3ee44fe066b"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/5-1-상점상세-리뷰-(클릭).md",
+      "notion_id": "bc30221954bc82168e5b01cd5b2f5fb1",
+      "original_title": "5-1 상점상세 리뷰 (클릭) ",
+      "display_title": "[레거시] 5-1 상점상세 리뷰 (클릭)",
+      "original_output_sha256": "d131fdf5c7dd490a53773782e113dc4f941b21fec1465f30458384cc7c4ee25d",
+      "output_sha256": "32db311709574ab22bb2e35ec5444309ce456e0169e8836a7bbeab11df326ccc"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/5-2-상점상세-리뷰-(스크롤).md",
+      "notion_id": "0c20221954bc83459b3301984cd87745",
+      "original_title": "5-2 상점상세 리뷰 (스크롤) ",
+      "display_title": "[레거시] 5-2 상점상세 리뷰 (스크롤)",
+      "original_output_sha256": "c53c6cef2b8085d3ef0214fe858ea6ce4b60826d886891a19fcafa264c5abdad",
+      "output_sha256": "6e5460ba3ce4b19e93ab935da988445f0e7c1092b8fe7f386ec137114006ff9e"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/5-3-상점상세-리뷰-작성-들어간-후-작성하기-(클릭).md",
+      "notion_id": "0730221954bc834b8e82818e0e27cd86",
+      "original_title": "5-3 상점상세 리뷰 작성 들어간 후 작성하기 (클릭)  ",
+      "display_title": "[레거시] 5-3 상점상세 리뷰 작성 들어간 후 작성하기 (클릭)",
+      "original_output_sha256": "113a47693cacd0bcebbfc39cf3e49d6d8e4ce27623e9d6345f063a276133928a",
+      "output_sha256": "adb5c8dbcf4e8c9fcddd7708db339ac6cd131e020d01e983ba0c68e24bb7e919"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/5-4-상점상세-리뷰-신고-(클릭).md",
+      "notion_id": "3b70221954bc82ae83d281c8996af1a6",
+      "original_title": "5-4 상점상세 리뷰 신고 (클릭) ",
+      "display_title": "[레거시] 5-4 상점상세 리뷰 신고 (클릭)",
+      "original_output_sha256": "0b3ae5215a8f85fbd00cda030d6e9a3bd7424baf6407abd367120b9de5f3a1e5",
+      "output_sha256": "48af3bc8e5e4e4f91be7a3d6ab542acc6620c786869e3c8d7a8df709930829a6"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/5-5-상점상세-리뷰-탭-탈출.md",
+      "notion_id": "3140221954bc8275995c01402a49717b",
+      "original_title": "5-5 상점상세 리뷰 탭 탈출 ",
+      "display_title": "[레거시] 5-5 상점상세 리뷰 탭 탈출",
+      "original_output_sha256": "d55f6eef5479e5916742fc48cef70dc22523cf3a2ea26f035cdcbb97dd5f3c2c",
+      "output_sha256": "0ac833aa2ac14864debf59008fc7fc9911303efd59f79a27a34146b95e4ba7f0"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/5-6-상점상세-리뷰-삭제하기-(클릭).md",
+      "notion_id": "bc70221954bc8236b60201eaf28091a2",
+      "original_title": "5-6 상점상세 리뷰 삭제하기  (클릭) ",
+      "display_title": "[레거시] 5-6 상점상세 리뷰 삭제하기  (클릭)",
+      "original_output_sha256": "0c4a7608470cfb499ff72a785701bbe12e07d05b9338fdaddfecca1b6bd856ec",
+      "output_sha256": "58fb361eda95a2e13d52997ffc4aa033be0ba3e0a6c0d0af76de4f0ef3ee3ae8"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/5-7-상점상세-리뷰-최종삭제하기-(클릭).md",
+      "notion_id": "efd0221954bc833094d6010a964dd6ed",
+      "original_title": "5-7 상점상세 리뷰 최종삭제하기  (클릭) ",
+      "display_title": "[레거시] 5-7 상점상세 리뷰 최종삭제하기  (클릭)",
+      "original_output_sha256": "28a4e75a9edcc2a72318cd10c231076c2b30513431439a1c719958f32b02d4a2",
+      "output_sha256": "32eccde29e5519d795d837f22a2524c2d67d629a9a3dd92b9007980128189c9b"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/5-8-상점상세-리뷰-정렬.md",
+      "notion_id": "8520221954bc83c1913c81a365c49a79",
+      "original_title": "5-8 상점상세 리뷰 정렬",
+      "display_title": "[레거시] 5-8 상점상세 리뷰 정렬",
+      "original_output_sha256": "3c1386e8e48b300559fd27bb106df7f047458c7a72c2314cb262205c1b6e2afa",
+      "output_sha256": "47bd010d3413ca01123f7e11548fdf2ed478636a09d3c2cf65c8e14510723fc9"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/6-1-장바구니-진입-후-뒤로가기.md",
+      "notion_id": "8320221954bc826cbbed01e1e9d05795",
+      "original_title": "6-1 장바구니 진입 후 뒤로가기",
+      "display_title": "[레거시] 6-1 장바구니 진입 후 뒤로가기",
+      "original_output_sha256": "2866618aee4ecad1b8ca5ed71c77dadb2a84630705840aea637014f50d96a705",
+      "output_sha256": "18d8ae90890079a94d090afb4cb034438152f977f6a7e398cac51a00afe63a3f"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/6-10-장바구니-더-담으러가기.md",
+      "notion_id": "e470221954bc82699985011a6f4bec02",
+      "original_title": "6-10 장바구니 더 담으러가기 ",
+      "display_title": "[레거시] 6-10 장바구니 더 담으러가기",
+      "original_output_sha256": "52bdbda004777e3e82046c663319154770fc63f67b7d0fce5bb6a25d4c009d62",
+      "output_sha256": "dcba55f31451874fed23e96d55afbe058165debc9ce1b72bb2d7ae7d6bdf84a7"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/6-11-장바구니-주문하기.md",
+      "notion_id": "acc0221954bc838aab87814945917c5b",
+      "original_title": "6-11 장바구니 주문하기 ",
+      "display_title": "[레거시] 6-11 장바구니 주문하기",
+      "original_output_sha256": "cd3bf3ed9007522f2906b67bf806a6e66b86aa6d2045d8b230f243039d6e356d",
+      "output_sha256": "de82dbddd70d42b4bbc460a2f4ccbd10c8e29fca6e65eb158eae99e3acea8e83"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/6-12-장바구니-주문하기-실패.md",
+      "notion_id": "f170221954bc833a9b6a01ac037b0b81",
+      "original_title": "6-12 장바구니 주문하기 실패",
+      "display_title": "[레거시] 6-12 장바구니 주문하기 실패",
+      "original_output_sha256": "ca9a8136c2fb2ea23903cc981f9da6701b20618f3869100adc8a30c1dcfd685a",
+      "output_sha256": "2a8ba0e68e51e131fb86e2c8a021e3d6c1325c6cfec20f82debbd9de5dab3a49"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/6-13-장바구니-비로그인-모달.md",
+      "notion_id": "1700221954bc820a82eb0139f8523390",
+      "original_title": "6-13 장바구니 비로그인 모달",
+      "display_title": "[레거시] 6-13 장바구니 비로그인 모달",
+      "original_output_sha256": "14a93c9350824ebb848e391eaedc24ff7519c07b7f682abdf990689ffa0f3af3",
+      "output_sha256": "afe2411d0db28b7b9b81c61d6e2ad1e8e693d0a5d8bab751457bea816482e06e"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/6-2-장바구니-삭제.md",
+      "notion_id": "c920221954bc831889d801f74a74cc4d",
+      "original_title": "6-2 장바구니 삭제 ",
+      "display_title": "[레거시] 6-2 장바구니 삭제",
+      "original_output_sha256": "1846d023121093e875bc7a896d547a7c08898dcc6c4f3a8bfd4306533c10b257",
+      "output_sha256": "601799d6d3992bf428e68d84b391e76bad32d62b865462813c569efdf879e22b"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/6-3-빈-장바구니-메뉴-추가.md",
+      "notion_id": "6ba0221954bc83feac0301797d116182",
+      "original_title": "6-3 빈 장바구니 메뉴 추가",
+      "display_title": "[레거시] 6-3 빈 장바구니 메뉴 추가",
+      "original_output_sha256": "007cc65ca2d2a5ae3ca13b6773801bca8abc2587b12bf549dbc1ca59439c66b8",
+      "output_sha256": "ee9d92d5c8c4e1b8c1fbae56295ae3847154323c3b5827bae7a2c87cffc32bb7"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/6-4-장바구니-배달-여부-선택.md",
+      "notion_id": "1480221954bc820cb47701a5664d66fd",
+      "original_title": "6-4 장바구니 배달 여부 선택",
+      "display_title": "[레거시] 6-4 장바구니 배달 여부 선택",
+      "original_output_sha256": "4d176bd38393c13e8ae6c06c12e20c51cd5229b81b5beb5d8ce4dabf4ec7df7e",
+      "output_sha256": "b8b4bf0bc7746ae0b902fa8f3868b0383330f424143ea5d944335ba96defd9a0"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/6-5-장바구니-포장-여부-선택.md",
+      "notion_id": "0500221954bc822ab738810780c45449",
+      "original_title": "6-5 장바구니 포장 여부 선택",
+      "display_title": "[레거시] 6-5 장바구니 포장 여부 선택",
+      "original_output_sha256": "09ff8f2dae94b77e8debf322228dcb124d5f396e408ca584d555b7f676489f38",
+      "output_sha256": "37831eb20741b3bcce9bcfad0f4ba8de0bc06cb054a36a954651971ef26ce375"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/6-6-장바구니-상점-클릭.md",
+      "notion_id": "4150221954bc82cb8dab81afd4397c01",
+      "original_title": "6-6 장바구니 상점 클릭",
+      "display_title": "[레거시] 6-6 장바구니 상점 클릭",
+      "original_output_sha256": "615e0856e79e0b65cab34e6290a449591815dc4858976cc9d0361a2f2e8d11a2",
+      "output_sha256": "f8423d99a1e3820b1273df50d051d55b1118886e219a2bd509a47f1d25cc79df"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/6-7-장바구니-옵션-변경.md",
+      "notion_id": "e690221954bc8293a54b81b5dab2fb69",
+      "original_title": "6-7 장바구니 옵션 변경",
+      "display_title": "[레거시] 6-7 장바구니 옵션 변경",
+      "original_output_sha256": "710315e736d3d9c6050928f5a5ac2179e82097987b472a77195f132a8fa3e265",
+      "output_sha256": "37faf6cdf09a192b6740daa6f9ff6f8c7bf7265ae8f993995b017129dfebf256"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/6-8-장바구니-메뉴-수량-추가.md",
+      "notion_id": "a3a0221954bc83f7a16181340b1fea42",
+      "original_title": "6-8 장바구니 메뉴 수량 추가 ",
+      "display_title": "[레거시] 6-8 장바구니 메뉴 수량 추가",
+      "original_output_sha256": "35e6764528ef6920f1ee4ddfafb93e96fc55113cca6a86f8e3c5a53eebb5ae1a",
+      "output_sha256": "3fd4564930393695a4a325bb4923ea7abe72e6d6ae8f61d0ce30da69fd23b89c"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/6-9-장바구니-메뉴-수량-감소.md",
+      "notion_id": "0d80221954bc82c0a73a8184b61fbe3d",
+      "original_title": "6-9 장바구니 메뉴 수량 감소",
+      "display_title": "[레거시] 6-9 장바구니 메뉴 수량 감소",
+      "original_output_sha256": "ea4116965c10a74308afd11fc4a5724ff8cd236d41f0bf2152311bd01e254a77",
+      "output_sha256": "8afa9720d49639cf9fc86266b1d71223107038d9a179e71cbe7be20aea4d5f6e"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-1-결제-페이지-이탈.md",
+      "notion_id": "1880221954bc8203b5b901d89fcb7e8d",
+      "original_title": "7-1 결제 페이지 이탈",
+      "display_title": "[레거시] 7-1 결제 페이지 이탈",
+      "original_output_sha256": "09429c54dc07ababd1233fe146db1899d7c955461d7b17fafe632f6f1424c93a",
+      "output_sha256": "ae2e1292d01ccebec2b1a06e2332c844594308007c5bfa647f1677c1035d4866"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-10-결제-→-교외-주문-페이지-주소-선택-(6월-29일-수정).md",
+      "notion_id": "80d0221954bc83b6b336813201e634e1",
+      "original_title": "7-10 결제 → 교외 주문 페이지 주소 선택 (6월 29일 수정)",
+      "display_title": "[레거시] 7-10 결제 → 교외 주문 페이지 주소 선택 (6월 29일 수정)",
+      "original_output_sha256": "02d97b79bd9c00f4155d672933cd151d46c7807ed6e43d3dcaaf29d2bbc73221",
+      "output_sha256": "b460f719161ad6e5dc4b7d2c9add8b6b53bf8b6b907df676101931a68c1e09c2"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-11-결제-→-교외-주문-페이지-주소-재설정.md",
+      "notion_id": "8c40221954bc837c84fb0145a56c9689",
+      "original_title": "7-11 결제 → 교외 주문 페이지 주소 재설정",
+      "display_title": "[레거시] 7-11 결제 → 교외 주문 페이지 주소 재설정",
+      "original_output_sha256": "e8b72a952eeb7714deaa6c6fac4b8ec9c1edbe99f38c68eeaab74a57f93f4462",
+      "output_sha256": "849fc7c65486f13b423c7cea3dbb2e506357b8733ab37e8a7e980b94e7a6a71a"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-12-결제-→-교외-주문-페이지-배달-불가능-지역.md",
+      "notion_id": "b9c0221954bc83beac62817ebe2b6255",
+      "original_title": "7-12 결제 → 교외 주문 페이지 배달 불가능 지역",
+      "display_title": "[레거시] 7-12 결제 → 교외 주문 페이지 배달 불가능 지역",
+      "original_output_sha256": "4b2ffdfcdb1ac54ed7fb2d65a3f73f8a3f93096af2e668e9125d6b7b2dfa5d78",
+      "output_sha256": "2c6ea6cdc30ee92b6b58198f9a81e1d06697569591f1931c4f653724d8b25fff"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-13-결제-→-교내-및-교외-주문-페이지-기사님-요청사항.md",
+      "notion_id": "b0e0221954bc832a8247810a1ff675d4",
+      "original_title": "7-13 결제 → 교내 및 교외 주문 페이지 기사님 요청사항",
+      "display_title": "[레거시] 7-13 결제 → 교내 및 교외 주문 페이지 기사님 요청사항",
+      "original_output_sha256": "6346086dc1e5bd8f9cf1a2b4efaaffce42caf2e9f12d432be598690957cf9dc9",
+      "output_sha256": "432c2c00501c12f66ad0c96c609893d1a9104db1277a7d30e53324cef32f2713"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-14-결제-→-교내-및-교외-주문-페이지-주소-선택.md",
+      "notion_id": "c660221954bc8256b641019633f7cf75",
+      "original_title": "7-14 결제 → 교내 및 교외 주문 페이지 주소 선택",
+      "display_title": "[레거시] 7-14 결제 → 교내 및 교외 주문 페이지 주소 선택",
+      "original_output_sha256": "e1e9715e4cf012f3f2e9239992412b2197e74e59b21f977d8439ec2e641e3ea7",
+      "output_sha256": "6b4397c567f4b08f4f32e67293dbbf449e552cbfd6e254c798fab4336248f5b6"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-15-결제-페이지-가게-요청사항-클릭.md",
+      "notion_id": "9050221954bc836c95d48194cab36b2d",
+      "original_title": "7-15 결제 페이지 가게 요청사항 클릭",
+      "display_title": "[레거시] 7-15 결제 페이지 가게 요청사항 클릭",
+      "original_output_sha256": "945cadb3f155c37626e530221c6691b8ced91b4c24c767687aa2f6f4aa87bbcd",
+      "output_sha256": "3078129bafad1155e03b969b3500ede6ea89aa07d379282d377caf95e81ed159"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-16-결제-페이지-가게-요청사항-설정.md",
+      "notion_id": "87c0221954bc82338b520109a5e16358",
+      "original_title": "7-16 결제 페이지 가게 요청사항 설정",
+      "display_title": "[레거시] 7-16 결제 페이지 가게 요청사항 설정",
+      "original_output_sha256": "90f301e3ccc4d2cdc39b8ab3e89617e151c7002c6919775325065af8385c3fca",
+      "output_sha256": "3f964cec1af617538b373ccede570cac72cf95d4ff9f880497c074c696411cc9"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-17-결제-페이지-결제-실패-(교외만-배달-가능,-6월-29일-수정).md",
+      "notion_id": "3ad0221954bc82609471813d5f44d55b",
+      "original_title": "7-17 결제 페이지 결제 실패 (교외만 배달 가능, 6월 29일 수정)",
+      "display_title": "[레거시] 7-17 결제 페이지 결제 실패 (교외만 배달 가능, 6월 29일 수정)",
+      "original_output_sha256": "a4e3d64c5a903f4e86d4bba01775c76d3564bcfadb3ef29d109753a44e93afbd",
+      "output_sha256": "00aa872c9a0787e543ee3b52f8aaeda3d7d64fc92d4abe85f18d6e261098a29e"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-18-결제-페이지-결제-실패-(교내만-배달-가능,-6월-29일-수정).md",
+      "notion_id": "4640221954bc8343b6d5810eb80052f2",
+      "original_title": "7-18 결제 페이지 결제 실패 (교내만 배달 가능, 6월 29일 수정)",
+      "display_title": "[레거시] 7-18 결제 페이지 결제 실패 (교내만 배달 가능, 6월 29일 수정)",
+      "original_output_sha256": "5cb1460c9caff075d22777e3ad3625ffe32ffa7cea240525627873b200a2bd03",
+      "output_sha256": "594adb8e047e8f172ad1b7239ff4c3fcebd88e7e9326e84d658b0a821596d7de"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-2-결제-페이지-배달-위치-클릭.md",
+      "notion_id": "18f0221954bc83ea94078136b3ff080d",
+      "original_title": "7-2 결제 페이지 배달 위치 클릭",
+      "display_title": "[레거시] 7-2 결제 페이지 배달 위치 클릭",
+      "original_output_sha256": "eccc493eecf9c7d980a0ac7eb672b657a20006ed27de3ab4f39609da54ad29e5",
+      "output_sha256": "7ad449b62f75faf2b5133c1de09b65c476eddc6629d55fae1ff80d0f99981cd5"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-3-결제-→-교내-주문-페이지-이탈.md",
+      "notion_id": "e400221954bc8377968a010d01ee8e6d",
+      "original_title": "7-3 결제 → 교내 주문 페이지 이탈",
+      "display_title": "[레거시] 7-3 결제 → 교내 주문 페이지 이탈",
+      "original_output_sha256": "1b7fabac10d390a2a938df297a79cd3170dd9e4bf8c253781065d026abe37d36",
+      "output_sha256": "66a915f2dd2815a41e7e6da7110eeb938f92444211048f0d83a62bf87b35a471"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-4-결제-→-교내-주문-페이지-교내-주소-맵-설정.md",
+      "notion_id": "8a90221954bc82aba7cd81d21f35eaf5",
+      "original_title": "7-4 결제 → 교내 주문 페이지 교내 주소 맵 설정",
+      "display_title": "[레거시] 7-4 결제 → 교내 주문 페이지 교내 주소 맵 설정",
+      "original_output_sha256": "5994b5bc822ca40c8cb19e872a9f28a1e9ccabc8bdc5d851fdf784862f5e78ea",
+      "output_sha256": "818911c3a00dace215d2b8de8c148e7703ac89cb69492c2d0d9ff7c70ca17f9a"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-5-결제-→-교내-주문-페이지-기숙사-위치-설정.md",
+      "notion_id": "b340221954bc837e91cb010aed991236",
+      "original_title": "7-5 결제 → 교내 주문 페이지 기숙사 위치 설정",
+      "display_title": "[레거시] 7-5 결제 → 교내 주문 페이지 기숙사 위치 설정",
+      "original_output_sha256": "fb022cb8d6b7945c90e8abcf774eac67cfaa76d3f80bdf5877a17623ba889bbb",
+      "output_sha256": "8142ec080174c12a38e93faf29ef45a6ee811f555c22eaacf6beacaa2e463f41"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-6-결제-→-교내-주문-페이지-공학관-위치-설정.md",
+      "notion_id": "dee0221954bc822296b981612ab09e37",
+      "original_title": "7-6 결제 → 교내 주문 페이지 공학관 위치 설정",
+      "display_title": "[레거시] 7-6 결제 → 교내 주문 페이지 공학관 위치 설정",
+      "original_output_sha256": "94836686ea967e9efd954595b0468c1c89985b9044072cb3fa44af98031a67c9",
+      "output_sha256": "b060b82990e26940fd013dcf7187ca6704643d3cc826bb60a99f1557d6baabd8"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-7-결제-→-교내-주문-페이지-기타-지역-위치-설정.md",
+      "notion_id": "1ab0221954bc82d3846481236db15aab",
+      "original_title": "7-7 결제 → 교내 주문 페이지 기타 지역 위치 설정",
+      "display_title": "[레거시] 7-7 결제 → 교내 주문 페이지 기타 지역 위치 설정",
+      "original_output_sha256": "2fc4bfd65bbfcb4b7b1330c2c10981624fabfde4538f6ed23eede93c68b0134d",
+      "output_sha256": "bba19730d1760d43b3b8840f308b5c01ca42fa89db506fdb7363f14b5e55a5fc"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-8-결제-→-교외-주문-페이지-이탈.md",
+      "notion_id": "f670221954bc834c9b7f8186dd78339a",
+      "original_title": "7-8 결제 → 교외 주문 페이지 이탈 ",
+      "display_title": "[레거시] 7-8 결제 → 교외 주문 페이지 이탈",
+      "original_output_sha256": "4aef44abf1f5a9597b097dd2007c8bcb7165322f2ff6ba7e28b3f46b2f06ab7e",
+      "output_sha256": "8cc37772c6b313eaca1b0f8e108c04a8660073070178d25eed0d132e9f5df75b"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/7-9-결제-→-교외-주문-페이지-주소-검색-클릭(6월-29일-수정).md",
+      "notion_id": "63e0221954bc83b588b381dc4ad02bfa",
+      "original_title": "7-9 결제 → 교외 주문 페이지 주소 검색 클릭(6월 29일 수정)",
+      "display_title": "[레거시] 7-9 결제 → 교외 주문 페이지 주소 검색 클릭(6월 29일 수정)",
+      "original_output_sha256": "72ee98e66b3c5901c351ab67797078383a9b074432412881264b27871d957aa8",
+      "output_sha256": "b7ded1463924c16d68249c9c7a6cc305d7448c19118cd9e00a29407a27dd5381"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/8-1-주문-완료-페이지-이탈.md",
+      "notion_id": "e600221954bc82eca50f81c14429b9a7",
+      "original_title": "8-1 주문 완료 페이지 이탈",
+      "display_title": "[레거시] 8-1 주문 완료 페이지 이탈",
+      "original_output_sha256": "59e20b6a02763adc9db9c6e523a24ff9de02034425bc6fb1ff2cf93d2947943b",
+      "output_sha256": "1abe184c97cb313e7b2e2259f8598248b2c0b674a48b65482d8b3110095d7419"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/8-2-주문-완료-페이지-주문-취소하기(6월-29일-수정).md",
+      "notion_id": "4420221954bc8238954a019def3168ea",
+      "original_title": "8-2 주문 완료 페이지 주문 취소하기(6월 29일 수정)",
+      "display_title": "[레거시] 8-2 주문 완료 페이지 주문 취소하기(6월 29일 수정)",
+      "original_output_sha256": "b725f676d14525cbb1e5818cdb4103b4f8d0e4859951e6eb8a90e2bdc33c8be7",
+      "output_sha256": "e6d27bf7715afaf10c18019faafffa70768f803d70484896446ff2c561c7cb28"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/8-3-주문-완료-페이지-배달-완료.md",
+      "notion_id": "0250221954bc832b89a781263611ba29",
+      "original_title": "8-3 주문 완료 페이지 배달 완료",
+      "display_title": "[레거시] 8-3 주문 완료 페이지 배달 완료",
+      "original_output_sha256": "38abb4dcc80f25e95333af79fb822a1e9ed64703be09a60c30745863df8b32a8",
+      "output_sha256": "1c0e951643b23977a51c3e05af9ee42fedb1f1a040bd5b3e9958d37b015c2b11"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/8-4-주문-완료-페이지-배달-미도착-이탈.md",
+      "notion_id": "8ac0221954bc822d9654012f7b14a5b1",
+      "original_title": "8-4 주문 완료 페이지 배달 미도착 이탈",
+      "display_title": "[레거시] 8-4 주문 완료 페이지 배달 미도착 이탈",
+      "original_output_sha256": "1c7791e1543b3085d14604664b471f6e73a4b673d056c22e69bfe5c71011c68d",
+      "output_sha256": "d3240a2cb26ea193d4a819428008f5dee158cbc1fc0811d0cc5922e5d1f2a9f0"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/8-5-주문-완료-페이지-배달-미도착-전화.md",
+      "notion_id": "5c40221954bc83b9bbbf0104eb954075",
+      "original_title": "8-5 주문 완료 페이지 배달 미도착 전화",
+      "display_title": "[레거시] 8-5 주문 완료 페이지 배달 미도착 전화",
+      "original_output_sha256": "a023d54e6b8b4f0c65620d7330b473da155f517c2583d6f1835129c8dbdfaefc",
+      "output_sha256": "3b09809c6cdf99f4b79c03d7e50ec8ccd0deee0e6381d55ef3021677f375becf"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/9-1-주문내역-상단-탭.md",
+      "notion_id": "3770221954bc8219a49a81d33fbca058",
+      "original_title": "9-1 주문내역 상단 탭",
+      "display_title": "[레거시] 9-1 주문내역 상단 탭",
+      "original_output_sha256": "30ae4634670cfa474b881a4f9bca6bdfb4d23870a55ffe22a86b5662ac6a18b4",
+      "output_sha256": "c68c3b7ec2605110319de35c076c6c1632268ff030071d779056f88fd315254f"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/9-10-주문내역-이탈.md",
+      "notion_id": "9ed0221954bc820cb15281b00c8b57eb",
+      "original_title": "9-10 주문내역 이탈",
+      "display_title": "[레거시] 9-10 주문내역 이탈",
+      "original_output_sha256": "d5eaa730503055c2dbfa98a01961fd6b732c55b1cbf6768a56de8d46298cd92d",
+      "output_sha256": "744d69e6fe4df73e63855f35f3851db6ba12cbbda329586330ece1d92e077fab"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/9-2-주문내역-검색.md",
+      "notion_id": "3190221954bc832ba4a1017e066e774d",
+      "original_title": "9-2 주문내역 검색",
+      "display_title": "[레거시] 9-2 주문내역 검색",
+      "original_output_sha256": "bd3f4a29ac9c7ae98be9290741d7db8708f6da54192ab5559f28ecf5d25634cc",
+      "output_sha256": "0292c6dc354787db13c7ea993b26a66d8ea33d12f29bc1634cdd453886e3b5f9"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/9-3-주문내역-검색창-리뷰쓰기.md",
+      "notion_id": "f400221954bc831aa44e8128afeea811",
+      "original_title": "9-3 주문내역 검색창 리뷰쓰기",
+      "display_title": "[레거시] 9-3 주문내역 검색창 리뷰쓰기",
+      "original_output_sha256": "5ff043a319bd6f1261cad7ca077b82684d84e11dedb17eff47f8694861783d78",
+      "output_sha256": "be9fa1e4974b51d061166610a07fac42e303237e25d9b3c49b3d3aa3a5f4aacb"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/9-4-주문내역-검색창-같은-메뉴-담기.md",
+      "notion_id": "72e0221954bc8363862181c9cdc03089",
+      "original_title": "9-4 주문내역 검색창 같은 메뉴 담기",
+      "display_title": "[레거시] 9-4 주문내역 검색창 같은 메뉴 담기",
+      "original_output_sha256": "bb500d9c72befb8ab013d593aaacc7a8100070f1e6a0a1beb1710f6fd50851e6",
+      "output_sha256": "830b2180121f2e0f78e40098fd09985ee15277893d6c7b1e1c250420a53877ab"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/9-5-주문내역-필터-적용하기.md",
+      "notion_id": "50e0221954bc821eab8b01abc0221588",
+      "original_title": "9-5 주문내역 필터 적용하기",
+      "display_title": "[레거시] 9-5 주문내역 필터 적용하기",
+      "original_output_sha256": "9bd2ef7212c407f985d6cce75f090ae2e352c6b59ecf74a3ef234f4ecd807304",
+      "output_sha256": "8d5274736903a03d7bc3e2d509115053a22b05fd4150cc2efbb1fb65a0127a52"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/9-6-주문내역-리뷰쓰기.md",
+      "notion_id": "5340221954bc823fbc280194bf4206db",
+      "original_title": "9-6 주문내역 리뷰쓰기",
+      "display_title": "[레거시] 9-6 주문내역 리뷰쓰기",
+      "original_output_sha256": "7b97110c8b5215b3d5db08faf2566f8383a8dc429e53e353203596a112b0f20b",
+      "output_sha256": "9511cf87425c3550769e65386bb1e4044231495a03190f5d6929086ed106b16d"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/9-7-주문내역-같은-메뉴-담기.md",
+      "notion_id": "90d0221954bc8277a0f3816cab2ede4e",
+      "original_title": "9-7 주문내역 같은 메뉴 담기",
+      "display_title": "[레거시] 9-7 주문내역 같은 메뉴 담기",
+      "original_output_sha256": "6c719c621ce7518eb1baec1c16c7ba098784c7d9a01533668c0b7931a3f14a8a",
+      "output_sha256": "749c894723d8c6d23bdfa59963501a7a055a74009d4c659d92859dfc08230fbc"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/9-8-주문내역-준비-중-주문-상세보기.md",
+      "notion_id": "0890221954bc83af95af01a733bfd2f4",
+      "original_title": "9-8 주문내역 준비 중 주문 상세보기 ",
+      "display_title": "[레거시] 9-8 주문내역 준비 중 주문 상세보기",
+      "original_output_sha256": "b62cccf0f75dab1370e5567d0516d0e7e6973f04d52b0a4eea62f1334dfad1f7",
+      "output_sha256": "6482dd90aa5e07ea7127495d0cfebc3cd90ef5a445f1dd176e364750120742f9"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/9-9-주문내역-장바구니-진입.md",
+      "notion_id": "de10221954bc82a694eb0193a4bf7c07",
+      "original_title": "9-9 주문내역 장바구니 진입",
+      "display_title": "[레거시] 9-9 주문내역 장바구니 진입",
+      "original_output_sha256": "4eaa6b3d27f4620d2e7c3d4d144ba69f51f7f95ddbd2e670280bf4acc0d2498a",
+      "output_sha256": "8ee3f33abdd552afc78d51a102c96c31616e4011f5d287396682b23967fd0329"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/해결-(1)-fb602219.md",
+      "notion_id": "4030221954bc8390a35281f0c4b348b1",
+      "original_title": "해결 (1)",
+      "display_title": "[레거시] 해결 (1)",
+      "original_output_sha256": "383d21c064cd2ed6c31609e5bc1b41837bdc21b0cda2bd2d3664ff6844f28f10",
+      "output_sha256": "d4cb5605a6c0e11645e7719ab1099788d8d135b3bb1c7879c35b3c01caa6f498"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/1-1-메인-→-상점-카테고리-(클릭).md",
+      "notion_id": "97f0221954bc83b1978a81c2ad59d60d",
+      "original_title": "1-1 메인 → 상점 카테고리 (클릭) ",
+      "display_title": "[레거시] 1-1 메인 → 상점 카테고리 (클릭)",
+      "original_output_sha256": "f92369ea08b0b8804de213059a83dbc9ab51a64a45180c000c91cb24f232605d",
+      "output_sha256": "12a8490c5a7934ca01fb35c026d2947a01dd4057e0b8082601ce04e5840a6e4f"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/1-2-햄버거-→-상점-카테고리-(클릭).md",
+      "notion_id": "7760221954bc8228862b81e5bbbc35e2",
+      "original_title": "1-2 햄버거 → 상점 카테고리 (클릭)",
+      "display_title": "[레거시] 1-2 햄버거 → 상점 카테고리 (클릭)",
+      "original_output_sha256": "2ee769e4d8af3265ca91f0aa2387981494063d47725b52c3fbf51faf2d3262df",
+      "output_sha256": "3ecfb8ef5957f1d4cfe5dc9d4215cf2300266a1fd7ebeb69fc3c3c527b68574e"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/1-3-헤더-→-주변상점-(클릭).md",
+      "notion_id": "2610221954bc83a78d8e8127915c22fd",
+      "original_title": "1-3 헤더 → 주변상점 (클릭)",
+      "display_title": "[레거시] 1-3 헤더 → 주변상점 (클릭)",
+      "original_output_sha256": "a9288ef0e8f33f3881d60e45d09445de6bb0dd78b5ad39e28957ce23117b30c4",
+      "output_sha256": "8a5af950ef7b528e0922c1512f2ce4f295764e22b20ee27f6f5ae4079208db92"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/1-4-푸터-→-주변상점-(클릭).md",
+      "notion_id": "5bb0221954bc8385957901420efd0e85",
+      "original_title": "1-4 푸터 → 주변상점 (클릭) ",
+      "display_title": "[레거시] 1-4 푸터 → 주변상점 (클릭)",
+      "original_output_sha256": "d36df765ad7565c947384b652502887a50ba5dc2fc6a0c1c61e2d053d2f04ff2",
+      "output_sha256": "830c61738039475eb17cdccef72b3e114f7cc6d33d758ace2964287937a9d49a"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/2-1-상점-카테고리-→-상점-카테고리-(클릭).md",
+      "notion_id": "2210221954bc8361ba5f81c6759f3e1f",
+      "original_title": "2-1 상점 카테고리 → 상점 카테고리 (클릭) ",
+      "display_title": "[레거시] 2-1 상점 카테고리 → 상점 카테고리 (클릭)",
+      "original_output_sha256": "51e8c44744314eb1368239f8b8b650033c9f7bb415c4e99bbe3fc99aabac79f9",
+      "output_sha256": "6a8bdafaba200ba39e3b2643c68406fc445506964e28e62ca52c42bc69621aff"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/2-10-상점-카테고리-이탈.md",
+      "notion_id": "50e0221954bc8395b3bc8134eb20b019",
+      "original_title": "2-10 상점 카테고리 이탈",
+      "display_title": "[레거시] 2-10 상점 카테고리 이탈",
+      "original_output_sha256": "338a6fdfe7514532e2946043eab8a6eecf27ec84d26fc62d47abfd106fd98430",
+      "output_sha256": "525d325ebb7ed6aa51763a90180e8d69a08648596fe30071bdd6ba069f349039"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/2-2-상점-카테고리-(스크롤).md",
+      "notion_id": "9720221954bc832a9325018a298d1377",
+      "original_title": "2-2 상점 카테고리 (스크롤)",
+      "display_title": "[레거시] 2-2 상점 카테고리 (스크롤)",
+      "original_output_sha256": "225ce621d5933fc9a7badbc56b7e196c486fbca0c75df02f3a79eac548cab30f",
+      "output_sha256": "fba43174b226ea46086f085bd5b045de90e4f96e05e2d0ee7927c17bf7db8379"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/2-3-상점카테고리-이벤트-(클릭).md",
+      "notion_id": "e2f0221954bc8316b8298147cbc92b55",
+      "original_title": "2-3 상점카테고리 이벤트 (클릭) ",
+      "display_title": "[레거시] 2-3 상점카테고리 이벤트 (클릭)",
+      "original_output_sha256": "c9471e48a9fa68ab1a9390cfa8790ebb9918566710dbbe3d16aae895a887c6e5",
+      "output_sha256": "a740d51a0b6153b609d1925dca5647580f05aa55c563c15fcda8d67dfdd5277f"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/2-4-상점카테고리-검색-(클릭).md",
+      "notion_id": "5dd0221954bc8237b4a781520eb99bfb",
+      "original_title": "2-4 상점카테고리 검색 (클릭) ",
+      "display_title": "[레거시] 2-4 상점카테고리 검색 (클릭)",
+      "original_output_sha256": "27597dd779509292d33749ed4b6674dc92263e7e604a37978391c06794227b05",
+      "output_sha256": "4e5a026d246320b6493130b619f57b5eb39bc55db11ac3e8a1398c6be3482c51"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/2-5-상점카테고리-검색-후-상점-진입.md",
+      "notion_id": "4630221954bc82c3b1c1813db23b9cc6",
+      "original_title": "2-5 상점카테고리 검색 후 상점 진입",
+      "display_title": "[레거시] 2-5 상점카테고리 검색 후 상점 진입",
+      "original_output_sha256": "7c7b9380f7af517d3ed847499e5ea67f7495d569ac88f6d20a6b79ba938da79c",
+      "output_sha256": "65b0bedca8d3638a6cfe704c2164c596800d821895abb522f70f536854b6bad8"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/2-6~9-상점-카테고리-정렬.md",
+      "notion_id": "5ce0221954bc824a9a2281adcae049b7",
+      "original_title": "2-6~9 상점 카테고리 정렬 ",
+      "display_title": "[레거시] 2-6~9 상점 카테고리 정렬",
+      "original_output_sha256": "b64bbe554b5034bd9bb8f8f43bb91e878cb01f441b38e06ea30832c12210141a",
+      "output_sha256": "82733c631128bef78d6fe90dae6ff07ba41a6f8603aad03183c3b730d9265be2"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/3-1-메뉴추가.md",
+      "notion_id": "13b0221954bc8208b7bd01f4787a81ff",
+      "original_title": "3-1 메뉴추가 ",
+      "display_title": "[레거시] 3-1 메뉴추가",
+      "original_output_sha256": "3ffabb9212b30395c88bade094bac279863130044203906c81ce7d76f19ce52b",
+      "output_sha256": "9bf917f8f1955dc3a1b4bcad879b90e33c994af0e737c0ae9a16027a065728f2"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/3-1-상점-카테고리-→-상점상세-(클릭).md",
+      "notion_id": "fe30221954bc830a975b81be2605ea95",
+      "original_title": "3-1 상점 카테고리 → 상점상세 (클릭) ",
+      "display_title": "[레거시] 3-1 상점 카테고리 → 상점상세 (클릭)",
+      "original_output_sha256": "51b91268b4452524e10ab0c786d44d2ebee0d19f49957a7581f25264cefda596",
+      "output_sha256": "5d02c06e9e50fb84bf97b6c1077e1cdcd4e6dd920b9e6ad9a6d04fbca71917fb"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/3-2-메뉴추가-확인.md",
+      "notion_id": "38b0221954bc830195ef819bea1bee14",
+      "original_title": "3-2 메뉴추가 - 확인",
+      "display_title": "[레거시] 3-2 메뉴추가 - 확인",
+      "original_output_sha256": "c7018b884acc31a5c5431ec4c992060a9693e66673b6629edc39314b9833d96d",
+      "output_sha256": "39b0042475b8798f0a78f197a2ae36b700ec02de9412e98436bf6036aaf14869"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/3-2-상점상세-뒤로-가기.md",
+      "notion_id": "2600221954bc83e5961d813b0b9ee934",
+      "original_title": "3-2 상점상세 뒤로 가기 ",
+      "display_title": "[레거시] 3-2 상점상세 뒤로 가기",
+      "original_output_sha256": "123f1ffcaccfde18bb517d72e49102e9d3113d392c233a945456fdf8e4ffee5b",
+      "output_sha256": "f5d9ad8c369199ccee606ac2c617bada38c02f1be8ead2ac53ef9eaa8b1bf15c"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/3-3-메뉴추가-취소.md",
+      "notion_id": "a170221954bc82bc86a0014cbbc616ef",
+      "original_title": "3-3 메뉴추가 - 취소",
+      "display_title": "[레거시] 3-3 메뉴추가 - 취소",
+      "original_output_sha256": "79d67da4aaab79922385e80961f407b112b82e8f78b2d89f4085ece038b09d9a",
+      "output_sha256": "5d8fc333ef124491da095779af2ebb50c8ce6378fbcf44d7afb15ed1ad684a76"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/3-3-상점-상세-스크롤-상점정보.md",
+      "notion_id": "6ad0221954bc83d8ac9281a2ffb17ddf",
+      "original_title": "3-3 상점 상세 스크롤 상점정보",
+      "display_title": "[레거시] 3-3 상점 상세 스크롤 상점정보",
+      "original_output_sha256": "14668c1056565d448128f4bed5c68e6db91828de7ef2f0fc25e3f9e2251cc139",
+      "output_sha256": "3b6c5a60048e2769b57105e8972bfcad717da40794453410fc4cb9704f194e6d"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/3-4-메뉴추가-메뉴사진.md",
+      "notion_id": "31a0221954bc82bba53a8118df9d0cd4",
+      "original_title": "3-4 메뉴추가 - 메뉴사진",
+      "display_title": "[레거시] 3-4 메뉴추가 - 메뉴사진",
+      "original_output_sha256": "0d527087d365029c337d4ecf1044b9e4497b84b37573749c3be6d8d882e10924",
+      "output_sha256": "62c5713e2db2607425aa2c8cc20347da69cfcbd3adbded821eedfc420c6e2923"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/3-4-상점-전화하기.md",
+      "notion_id": "fec0221954bc837796c1011d9b17a7c7",
+      "original_title": "3-4 상점 전화하기",
+      "display_title": "[레거시] 3-4 상점 전화하기",
+      "original_output_sha256": "36c49a5f504a4247933c224be7cd4e5e094e38d5fbb7be25b4aba8aef5b290b1",
+      "output_sha256": "2233ebdf5e384fa8b3e688de351f09776dee275eaa858da09de7677cb2b6017c"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/4-1-상점상세-리뷰-(클릭).md",
+      "notion_id": "fd20221954bc838ebdc381545efb5e7c",
+      "original_title": "4-1 상점상세 리뷰 (클릭) ",
+      "display_title": "[레거시] 4-1 상점상세 리뷰 (클릭)",
+      "original_output_sha256": "267f8be5961652bb6e553c59eb7258ccc0d01a4d9f4fcf17e2bb89354c63e63f",
+      "output_sha256": "69b5f3f2dbe9d24a31f8199be6691695fd85d99eaf93d062d67d6727e58919ff"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/4-1-전화-주문-혜택-클릭-(메인-페이지).md",
+      "notion_id": "8810221954bc836e8d54016d6c536fd2",
+      "original_title": "4-1 전화 주문 혜택 클릭 (메인 페이지)",
+      "display_title": "[레거시] 4-1 전화 주문 혜택 클릭 (메인 페이지)",
+      "original_output_sha256": "130fa2bc512a747df30d06043edb3b9e93bb424e4a0dd2709e5d499930f7543a",
+      "output_sha256": "db6a225f0a661ed655d1e98ab6da0878ecef7902a20c5e15bf2555838b256ce3"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/4-2-상점상세-리뷰-(스크롤).md",
+      "notion_id": "2d40221954bc82118f9c016949515962",
+      "original_title": "4-2 상점상세 리뷰 (스크롤) ",
+      "display_title": "[레거시] 4-2 상점상세 리뷰 (스크롤)",
+      "original_output_sha256": "f399b4b70168a0b1c2f3879d4a666af4d12ca95ae93f6d1ae511c2b037e13d88",
+      "output_sha256": "73cd4ed714aca4c24a34dc32791b9b1244a40e276b82acd52c778235a9fd5baf"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/4-2-전화-주문-혜택-페이지-버튼-→-버튼.md",
+      "notion_id": "e6f0221954bc83c0982801a6e39c255a",
+      "original_title": "4-2 전화 주문 혜택 페이지 버튼 → 버튼 ",
+      "display_title": "[레거시] 4-2 전화 주문 혜택 페이지 버튼 → 버튼",
+      "original_output_sha256": "c994a2982dbcf47518b2c22055fc43d6a21e0c55ecdcb3b197bda489df80efb9",
+      "output_sha256": "9234174a0c82ade58e5af5703d30da4ad9a3a6b9667bb72d1107bde7267348d9"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/4-3-상점상세-리뷰-작성-들어간-후-작성하기-(클릭).md",
+      "notion_id": "0070221954bc831ab57b81fc0bb0e03d",
+      "original_title": "4-3 상점상세 리뷰 작성 들어간 후 작성하기 (클릭)  ",
+      "display_title": "[레거시] 4-3 상점상세 리뷰 작성 들어간 후 작성하기 (클릭)",
+      "original_output_sha256": "2dab516bbe6ec544897a5f873bb0c1686d78b5283a51d6a5a8e9792096d137bf",
+      "output_sha256": "cb574eb5f099a89c760947bf63359fb2bd6293c589ed6280eaa1799582be20e2"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/4-3-카테고리에서-혜택페이지(클릭).md",
+      "notion_id": "7220221954bc834398de81f3236bb23c",
+      "original_title": "4-3 카테고리에서 혜택페이지(클릭) ",
+      "display_title": "[레거시] 4-3 카테고리에서 혜택페이지(클릭)",
+      "original_output_sha256": "69a6173f043eebcf87d9b129a8d63b036c500ee39307652ab9aad45e04cdda98",
+      "output_sha256": "580b02e12c6ae2fd611f8519bcbc5f8b72f608d9da08c6ef6dceab3e250d00c9"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/4-4-상점상세-리뷰-신고-(클릭).md",
+      "notion_id": "b180221954bc8383acb18116adecd8bd",
+      "original_title": "4-4 상점상세 리뷰 신고 (클릭) ",
+      "display_title": "[레거시] 4-4 상점상세 리뷰 신고 (클릭)",
+      "original_output_sha256": "2a68f32c2b4fd34d5415367fecc08ea354cd90807fea4f2ae34e6394eda83bb0",
+      "output_sha256": "b12e8546cf0e1d47343b05a30b82006500c5c56299892cb145286b34ab4031df"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/4-4-전화-주문-혜택-상점상세-페이지(클릭).md",
+      "notion_id": "5b10221954bc83ccac1701fed6128367",
+      "original_title": "4-4 전화 주문 혜택 상점상세 페이지(클릭)",
+      "display_title": "[레거시] 4-4 전화 주문 혜택 상점상세 페이지(클릭)",
+      "original_output_sha256": "b6861100eb52989c6c76b90c2e9f9c84160851a353266dd763bc78ddce11228b",
+      "output_sha256": "1535cb55842c7db6d6568765662d150b86755d6296c67fec003b1621223e9e62"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/4-5-상점상세-리뷰-탭-탈출.md",
+      "notion_id": "1620221954bc83ccb0c301e658c293a9",
+      "original_title": "4-5 상점상세 리뷰 탭 탈출 ",
+      "display_title": "[레거시] 4-5 상점상세 리뷰 탭 탈출",
+      "original_output_sha256": "80f2a977f62856dea30c4b09df9cc995e482b56abbd8b575361e5272310dd68a",
+      "output_sha256": "ca12ddaecfb7d74fe385d847f6d3850d9b99f433418b34a5c2702e8e25a6de8e"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/4-5-전화-주문-혜택-상점상세-전화-(클릭).md",
+      "notion_id": "d440221954bc82398bf801426f531bc0",
+      "original_title": "4-5 전화 주문 혜택 상점상세 전화 (클릭) ",
+      "display_title": "[레거시] 4-5 전화 주문 혜택 상점상세 전화 (클릭)",
+      "original_output_sha256": "38c708528156670139f5e56925ca5bf70950dbff39ed1167a734d35584438a11",
+      "output_sha256": "4d7e04edac84e7a855bb98230963b8ef3d82cf32d9facca1bea566f774c1e666"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/4-6-상점상세-리뷰-삭제하기-(클릭).md",
+      "notion_id": "e6d0221954bc83a697a881a4e21bb4e6",
+      "original_title": "4-6 상점상세 리뷰 삭제하기  (클릭) ",
+      "display_title": "[레거시] 4-6 상점상세 리뷰 삭제하기  (클릭)",
+      "original_output_sha256": "8e94d8ceb97ed00acd0ddb12b143bdfd4c84d57c9569c3872f0e57938deeed4f",
+      "output_sha256": "5ba629edb8e9becc3dc6f00f73791e6eb4180ecde07954831a9656a500c5e538"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/4-7-상점상세-리뷰-최종삭제하기-(클릭).md",
+      "notion_id": "67c0221954bc823ab9ae81ab5050b401",
+      "original_title": "4-7 상점상세 리뷰 최종삭제하기  (클릭) ",
+      "display_title": "[레거시] 4-7 상점상세 리뷰 최종삭제하기  (클릭)",
+      "original_output_sha256": "addb79b6097a8b447725a05a387e19c7830b8606d07e7b3c63d56b30a32d36d2",
+      "output_sha256": "57dbe1d9c934c82d929a5c7ddb9aa417442660f80c26c827b170c147572fa290"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/4-8-상점상세-리뷰-정렬.md",
+      "notion_id": "27d0221954bc82e0bde28151b25617b3",
+      "original_title": "4-8 상점상세 리뷰 정렬",
+      "display_title": "[레거시] 4-8 상점상세 리뷰 정렬",
+      "original_output_sha256": "425b4ee1bbda1a6256f3fd502720b723cd935b166a4d259f499f56116a100fdd",
+      "output_sha256": "e2f092bc0be00f07cfd0e1644d8d936895eea47431b6dfb9e160f79eb50f94ba"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/5.0-혜택-페이지-진입.md",
+      "notion_id": "f1b0221954bc82e2a9a9011a2abf35b5",
+      "original_title": "5.0 혜택 페이지 진입",
+      "display_title": "[레거시] 5.0 혜택 페이지 진입",
+      "original_output_sha256": "eba580f5c57bd7d9cb3b032ee2103b511a550aeb8988f20409ee2eef6daa88ab",
+      "output_sha256": "facd35734aea78ad5e27dddf8d7c49c10cb4b846e44f872e1ee341593cb10e51"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/5.1-혜택-페이지-이탈.md",
+      "notion_id": "5150221954bc836e9f2e0190ab753d43",
+      "original_title": "5.1 혜택 페이지 이탈",
+      "display_title": "[레거시] 5.1 혜택 페이지 이탈",
+      "original_output_sha256": "95f65e91077e0a2deaac945d17389bd0a2f250c82d7b3467080729ed4d56130f",
+      "output_sha256": "303d6d24860b81c67edd799182890fab2af014ae9ba8d8c988104871bf598757"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/5.2-혜택-페이지-상세보기.md",
+      "notion_id": "5a50221954bc820c9dcb818c89a0f1a4",
+      "original_title": "5.2 혜택 페이지 상세보기",
+      "display_title": "[레거시] 5.2 혜택 페이지 상세보기",
+      "original_output_sha256": "7cfce56d03b282f36bb28d7194c45a8cf4ecb98aa6b3f8c3ae1bf2ae883c4db8",
+      "output_sha256": "ea491c854a56f16413dbd2c3b45df1d94c61ccad96e8b14c4de24b7e600c9ce9"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/6-1-장바구니-진입-후-뒤로가기.md",
+      "notion_id": "46b0221954bc82a49c5f01796327774c",
+      "original_title": "6-1 장바구니 진입 후 뒤로가기",
+      "display_title": "[레거시] 6-1 장바구니 진입 후 뒤로가기",
+      "original_output_sha256": "b2545110a791e539fd3ac5379e7c1399ccb9036c53c8d44b98715aba382a3684",
+      "output_sha256": "d3ff6a6beea42827b09cc5526f1142884efd6fee0e398409dd11c801077b739b"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/6-10-장바구니-더-담으러가기.md",
+      "notion_id": "3fb0221954bc8242861181f52f98f8a3",
+      "original_title": "6-10 장바구니 더 담으러가기 ",
+      "display_title": "[레거시] 6-10 장바구니 더 담으러가기",
+      "original_output_sha256": "df2efe2abe0073f0df1f042c8da02f006fb0971e9697cea545a2a85d311b5e45",
+      "output_sha256": "39a8bbf47bfb9439459535cb067b5794fc7b1cd305f7b66000877493db9e54ff"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/6-11-장바구니-주문하기.md",
+      "notion_id": "ad50221954bc82eabf2b01b666e6e461",
+      "original_title": "6-11 장바구니 주문하기 ",
+      "display_title": "[레거시] 6-11 장바구니 주문하기",
+      "original_output_sha256": "38a5183614f0d8e9fde87368fad819a2009473e038d524317a38c6cbe1e54948",
+      "output_sha256": "ae9c503095a3095bbf96f919d7cf41fa09ed8a7ffe9b5928e0231fff8f1061a1"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/6-12-장바구니-주문하기-실패.md",
+      "notion_id": "0e60221954bc8293814e01a42ac967e6",
+      "original_title": "6-12 장바구니 주문하기 실패",
+      "display_title": "[레거시] 6-12 장바구니 주문하기 실패",
+      "original_output_sha256": "ab082efdd40c0f7a8b1cb21cc21a3764bbf51b530eec69af3ec30a64e86bf141",
+      "output_sha256": "d7de9f2bb81ffd9118c1291532ff871924f59910d36d763d6c9dd0e87474989c"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/6-13-장바구니-비로그인-모달.md",
+      "notion_id": "eec0221954bc8257a83c0160156e32c0",
+      "original_title": "6-13 장바구니 비로그인 모달",
+      "display_title": "[레거시] 6-13 장바구니 비로그인 모달",
+      "original_output_sha256": "8d2c2def27284e9b1016f106b43a5631f277c1c2317c20a285bd275b16bfb806",
+      "output_sha256": "b9175bd597f14264f65b42ee4565d539698a81123c63e339e412e347033a592e"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/6-2-장바구니-삭제.md",
+      "notion_id": "6a60221954bc8221a7e3012855cec68e",
+      "original_title": "6-2 장바구니 삭제 ",
+      "display_title": "[레거시] 6-2 장바구니 삭제",
+      "original_output_sha256": "14305c671e4e004850f31207712cb5276825559a98980c91b7f3d46dc33c75a0",
+      "output_sha256": "0b4c03ae77a6d047b759e6b97f7a1c4baf3d3f0c27c36a848d2169c324dac20c"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/6-3-빈-장바구니-메뉴-추가.md",
+      "notion_id": "8360221954bc8236bbd4013a078da2d3",
+      "original_title": "6-3 빈 장바구니 메뉴 추가",
+      "display_title": "[레거시] 6-3 빈 장바구니 메뉴 추가",
+      "original_output_sha256": "364689ed643f8d14a2151c19f17eb62bdc373a17a17768854beae3cd7ae0b124",
+      "output_sha256": "a185276e658b2279bf1d655dcae4cdbe403617cba7b9f706aa00868670f6f280"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/6-4-장바구니-배달-여부-선택.md",
+      "notion_id": "fb70221954bc83cb9fbe011f0ad03815",
+      "original_title": "6-4 장바구니 배달 여부 선택",
+      "display_title": "[레거시] 6-4 장바구니 배달 여부 선택",
+      "original_output_sha256": "a5de94148e099f0a90365240caa1f317f5ce3f2198c6e7942ceb86b2e4bd4945",
+      "output_sha256": "376ca0eb774de4571858164c5149c1a5e219798ec73148ecb3721d67d560989a"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/6-5-장바구니-포장-여부-선택.md",
+      "notion_id": "ddd0221954bc82f1bc7381ae230fedfb",
+      "original_title": "6-5 장바구니 포장 여부 선택",
+      "display_title": "[레거시] 6-5 장바구니 포장 여부 선택",
+      "original_output_sha256": "9fb8ef9d9c96aefb3f86853ad5853b41d35ebd006c9d1a96cccb7f4b8002bb88",
+      "output_sha256": "a64ef2483cf9ac691aa7a1f07956aba2cf44a13aee4a2637afa329bce02d03de"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/6-6-장바구니-상점-클릭.md",
+      "notion_id": "7640221954bc824ebc8401f68d7ca67f",
+      "original_title": "6-6 장바구니 상점 클릭",
+      "display_title": "[레거시] 6-6 장바구니 상점 클릭",
+      "original_output_sha256": "369deed3095ab259890071713268153731830215c67ea159a8e0f974f75cdba4",
+      "output_sha256": "d5683f049680f62b18565795e331dad4f61905beb0c3edfda318fd4e4c61af65"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/6-7-장바구니-옵션-변경.md",
+      "notion_id": "1ca0221954bc8279bfcb81bf10f20afc",
+      "original_title": "6-7 장바구니 옵션 변경",
+      "display_title": "[레거시] 6-7 장바구니 옵션 변경",
+      "original_output_sha256": "c30dff6b8dcce52a190c3b8393a33ac29dba7f5d977f65537348bf857519efa9",
+      "output_sha256": "9144cfbecb3032d82b0e82ec07213d791f4704f4bf38c55c4e990694dd973ec7"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/6-8-장바구니-메뉴-수량-추가.md",
+      "notion_id": "c620221954bc82f99dec81c30048d820",
+      "original_title": "6-8 장바구니 메뉴 수량 추가 ",
+      "display_title": "[레거시] 6-8 장바구니 메뉴 수량 추가",
+      "original_output_sha256": "0e0e41f224337a26936f58123eec6b516da8670d3dc72cccb588e18f8e2e1578",
+      "output_sha256": "e98a001042fe95422668f98da7f77e31dc51bfca4a732c331e0fbef6f68636ba"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/6-9-장바구니-메뉴-수량-감소.md",
+      "notion_id": "d180221954bc832cbf3601c5702e3ab5",
+      "original_title": "6-9 장바구니 메뉴 수량 감소",
+      "display_title": "[레거시] 6-9 장바구니 메뉴 수량 감소",
+      "original_output_sha256": "4db4df9ff050ffaff9af7f32dd48f7f3932957358f9d77f51e63cb35948a6d61",
+      "output_sha256": "eb12748b7dec66175198bfbc0aa905459c87ede9b807bc68d6b487b01a360100"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-1-결제-페이지-이탈.md",
+      "notion_id": "cf00221954bc827c98da817f69356abf",
+      "original_title": "7-1 결제 페이지 이탈",
+      "display_title": "[레거시] 7-1 결제 페이지 이탈",
+      "original_output_sha256": "325d732f57f672c75d7efcb63b93249933ed227b0c894e7011d25307666934c5",
+      "output_sha256": "99e9c08430f5882b30c077fad3c39cf34d54e318e2b63e8ba2d44903a5ca1ce3"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-10-결제-→-교외-주문-페이지-주소-선택-(6월-29일-수정).md",
+      "notion_id": "0c70221954bc823da095015406794837",
+      "original_title": "7-10 결제 → 교외 주문 페이지 주소 선택 (6월 29일 수정)",
+      "display_title": "[레거시] 7-10 결제 → 교외 주문 페이지 주소 선택 (6월 29일 수정)",
+      "original_output_sha256": "7c1d91ce14d4fa7dc0a7d89f9a6be24f5820e0a70832e2fefa3ee34bb3fc9245",
+      "output_sha256": "ad5d2664ddd29b7cf8127e91ab598191cd6facabb6d6039a5b90b129c5fe1676"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-11-결제-→-교외-주문-페이지-주소-재설정.md",
+      "notion_id": "6a20221954bc837dbc8101e1c5aef5ae",
+      "original_title": "7-11 결제 → 교외 주문 페이지 주소 재설정",
+      "display_title": "[레거시] 7-11 결제 → 교외 주문 페이지 주소 재설정",
+      "original_output_sha256": "2b8ad972b57ae3bbafbaea72d0e4e2d242c6f7da7ca16ca2c4836654e3b61ccb",
+      "output_sha256": "5481a29faa33716c8ac2fb308559bc44d17db860f0f36c257347949b5259a58c"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-12-결제-→-교외-주문-페이지-배달-불가능-지역.md",
+      "notion_id": "7ff0221954bc824c87a2019d19f6d8ad",
+      "original_title": "7-12 결제 → 교외 주문 페이지 배달 불가능 지역",
+      "display_title": "[레거시] 7-12 결제 → 교외 주문 페이지 배달 불가능 지역",
+      "original_output_sha256": "8262432f67447d876ca393145fff04de39d43ff939b89781ee53138ffbe84711",
+      "output_sha256": "cb91871a4acbdef01c6119a5f8ad699addca4c9b827b99acb922c1b4b473464d"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-13-결제-→-교내-및-교외-주문-페이지-기사님-요청사항.md",
+      "notion_id": "a980221954bc82ffb56981ddc3ba0c53",
+      "original_title": "7-13 결제 → 교내 및 교외 주문 페이지 기사님 요청사항",
+      "display_title": "[레거시] 7-13 결제 → 교내 및 교외 주문 페이지 기사님 요청사항",
+      "original_output_sha256": "72465e649eb41fc6e6512f08af842284ddc258832408b7fd4af316c74c03fd97",
+      "output_sha256": "a5c86f6255b6534833c1dab9e8906135f25606c25b33fb2bf6b2c4b7ab616114"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-14-결제-→-교내-및-교외-주문-페이지-주소-선택.md",
+      "notion_id": "a830221954bc8301a9f6815e32d808aa",
+      "original_title": "7-14 결제 → 교내 및 교외 주문 페이지 주소 선택",
+      "display_title": "[레거시] 7-14 결제 → 교내 및 교외 주문 페이지 주소 선택",
+      "original_output_sha256": "895dbde7f4bca468ea85b36f0e13bad33392e964224e1115753d977120e0a3ef",
+      "output_sha256": "809925773bc6a1d124da73155031d617a5261763fcd92d5334b1457f24819ca9"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-15-결제-페이지-가게-요청사항-클릭.md",
+      "notion_id": "4b80221954bc82c8b07e813eb4d23b92",
+      "original_title": "7-15 결제 페이지 가게 요청사항 클릭",
+      "display_title": "[레거시] 7-15 결제 페이지 가게 요청사항 클릭",
+      "original_output_sha256": "95f1438f442ab3f90dd140240060513bd7a18eee121f26853a5b3c00934f066c",
+      "output_sha256": "dae902c88a320739675bc172dd11ec7a76e69916e5d4610664e15a322ccef0f5"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-16-결제-페이지-가게-요청사항-설정.md",
+      "notion_id": "b420221954bc83afab2b81e6d234d6a7",
+      "original_title": "7-16 결제 페이지 가게 요청사항 설정",
+      "display_title": "[레거시] 7-16 결제 페이지 가게 요청사항 설정",
+      "original_output_sha256": "37968893da0499ec3ceb8a7656f24cd55cf417183d5f83e26f79e464962e4674",
+      "output_sha256": "729b3613277eab5fa3177fffd71e6a7d56e8dd0f43c49b0635b6d890ef1b535d"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-17-결제-페이지-결제-실패-(교외만-배달-가능,-6월-29일-수정).md",
+      "notion_id": "7910221954bc83fb8f378100284c8523",
+      "original_title": "7-17 결제 페이지 결제 실패 (교외만 배달 가능, 6월 29일 수정)",
+      "display_title": "[레거시] 7-17 결제 페이지 결제 실패 (교외만 배달 가능, 6월 29일 수정)",
+      "original_output_sha256": "13c74b63961f884dec1581985752c709b93481063f7c063d3f7879fc432d1684",
+      "output_sha256": "cb952e32db329484bfdcece3a2cb617758b0300724abf7222b3604965bf1c6e5"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-18-결제-페이지-결제-실패-(교내만-배달-가능,-6월-29일-수정).md",
+      "notion_id": "a030221954bc8397af5b0145dcb1e495",
+      "original_title": "7-18 결제 페이지 결제 실패 (교내만 배달 가능, 6월 29일 수정)",
+      "display_title": "[레거시] 7-18 결제 페이지 결제 실패 (교내만 배달 가능, 6월 29일 수정)",
+      "original_output_sha256": "66688c3f6a474df0d8991431e0cc1a6a09284fbb69605b0a39824c193ddb918d",
+      "output_sha256": "1b80fc42c0374d8f921a86e45f81894f228561de8be0df0fded1f882d2067f94"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-2-결제-페이지-배달-위치-클릭.md",
+      "notion_id": "c010221954bc827bbfae01cb9c1cb4ab",
+      "original_title": "7-2 결제 페이지 배달 위치 클릭",
+      "display_title": "[레거시] 7-2 결제 페이지 배달 위치 클릭",
+      "original_output_sha256": "b9f9d2a6303ca37b0d5b4ab1945a2e2a6080e27a986be9142945ef39af563190",
+      "output_sha256": "2728071b479636ce4ad119c82dd2d8b4fca325ecdd42f4c5c5e9fc42665bd7af"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-3-결제-→-교내-주문-페이지-이탈.md",
+      "notion_id": "3d60221954bc8228812581f9b704aa33",
+      "original_title": "7-3 결제 → 교내 주문 페이지 이탈",
+      "display_title": "[레거시] 7-3 결제 → 교내 주문 페이지 이탈",
+      "original_output_sha256": "a54c8bd4f988836969337a160d167676d523bb799ee35adc2b664442bc6c7dca",
+      "output_sha256": "4d492c0259fd51a59e0bfd29d161e8dfaa81f9541a9774935aa7eded7ea7eae7"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-4-결제-→-교내-주문-페이지-교내-주소-맵-설정.md",
+      "notion_id": "2e40221954bc83beb0ae01e4eef1672a",
+      "original_title": "7-4 결제 → 교내 주문 페이지 교내 주소 맵 설정",
+      "display_title": "[레거시] 7-4 결제 → 교내 주문 페이지 교내 주소 맵 설정",
+      "original_output_sha256": "78a57004d608c13657427d402e9b68f841a4741be6a1c86ce2e783afc488e2df",
+      "output_sha256": "f067d6fcafc8b714b3f6a7d50eec146d3298e8210335b93d51448f1d6048bc2c"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-5-결제-→-교내-주문-페이지-기숙사-위치-설정.md",
+      "notion_id": "7ba0221954bc82f79ad9817ba592b5b9",
+      "original_title": "7-5 결제 → 교내 주문 페이지 기숙사 위치 설정",
+      "display_title": "[레거시] 7-5 결제 → 교내 주문 페이지 기숙사 위치 설정",
+      "original_output_sha256": "dcff828d795f707e90eea0477def2569705d2a2d5d3c4f3111d80b3ece2136ce",
+      "output_sha256": "36dbb5f5edd29e9eea9886b92635ff9c644b5d13a46d7b035494396ac3c43858"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-6-결제-→-교내-주문-페이지-공학관-위치-설정.md",
+      "notion_id": "ee00221954bc82728bd181d04717d5ef",
+      "original_title": "7-6 결제 → 교내 주문 페이지 공학관 위치 설정",
+      "display_title": "[레거시] 7-6 결제 → 교내 주문 페이지 공학관 위치 설정",
+      "original_output_sha256": "863b9855610104fc06c03e8abcbf5f8874025882be07a5f8a649df092d953199",
+      "output_sha256": "b8427bd50a11eeba1b7fe35082470a9efab7266c4560d9af3bc6f3cf717dea8c"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-7-결제-→-교내-주문-페이지-기타-지역-위치-설정.md",
+      "notion_id": "c420221954bc83a48a4481cb23ac282c",
+      "original_title": "7-7 결제 → 교내 주문 페이지 기타 지역 위치 설정",
+      "display_title": "[레거시] 7-7 결제 → 교내 주문 페이지 기타 지역 위치 설정",
+      "original_output_sha256": "f7d3e348a59f053c94c10beb64fd8ab43c937d5dc5c62b9f7bc756505ddbdd00",
+      "output_sha256": "3cea6bf8302475907703016f786694b2b19209d120c82a7bce094c061656be0e"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-8-결제-→-교외-주문-페이지-이탈.md",
+      "notion_id": "91d0221954bc8375baf78193d675f579",
+      "original_title": "7-8 결제 → 교외 주문 페이지 이탈 ",
+      "display_title": "[레거시] 7-8 결제 → 교외 주문 페이지 이탈",
+      "original_output_sha256": "05833f783aac871e5bb82172209f34a50836e1a5fb4d2860dd24add4cc380aae",
+      "output_sha256": "ec954651821ff0a2f41225c46fc5c25cce8c3314b75e91ee8c0d93bc3b01a0cd"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/7-9-결제-→-교외-주문-페이지-주소-검색-클릭(6월-29일-수정).md",
+      "notion_id": "c1a0221954bc83519f6781c0f3499394",
+      "original_title": "7-9 결제 → 교외 주문 페이지 주소 검색 클릭(6월 29일 수정)",
+      "display_title": "[레거시] 7-9 결제 → 교외 주문 페이지 주소 검색 클릭(6월 29일 수정)",
+      "original_output_sha256": "633160de7dfc412f8fea9af20f0517de023c8a9fc7214e90ee37b2ebb3735171",
+      "output_sha256": "6b16c39446b9286fb952bd9bc856898c8ab6f2ccbd9beb6858b5cc3a6c689e8e"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/8-1-주문-완료-페이지-이탈.md",
+      "notion_id": "9a00221954bc832e90b681d4d6f83586",
+      "original_title": "8-1 주문 완료 페이지 이탈",
+      "display_title": "[레거시] 8-1 주문 완료 페이지 이탈",
+      "original_output_sha256": "caa317bde17946f79ff13aa6743ffe042e4f3b0c1c05bcbd4409bbeeab22fe6f",
+      "output_sha256": "639d855a824355cb7c77dec4ad9a104a2d2d955728f525262c8eddebf36397f2"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/8-2-주문-완료-페이지-주문-취소하기(6월-29일-수정).md",
+      "notion_id": "2c80221954bc8320992201e0a5be41a4",
+      "original_title": "8-2 주문 완료 페이지 주문 취소하기(6월 29일 수정)",
+      "display_title": "[레거시] 8-2 주문 완료 페이지 주문 취소하기(6월 29일 수정)",
+      "original_output_sha256": "28a0607bf86055733ebc19e6cabb29fbd39ca9e96590a4930d6cbbc02e3c0e55",
+      "output_sha256": "f48e4279f1479abb40c12d00e0c0bbe763140d60389e67f06cfeec788dc9e396"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/8-3-주문-완료-페이지-배달-완료.md",
+      "notion_id": "0510221954bc8295aa98010b191d8fc5",
+      "original_title": "8-3 주문 완료 페이지 배달 완료",
+      "display_title": "[레거시] 8-3 주문 완료 페이지 배달 완료",
+      "original_output_sha256": "dc1abbbbf0759091f01b7bb09b60888fc6153443b8c5b2b43a53b69010df7e63",
+      "output_sha256": "9baedb53485a3a2163bd1100c9402cac9fb9e357ded33c6f6ac2eae1d4dcf9b4"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/8-4-주문-완료-페이지-배달-미도착-이탈.md",
+      "notion_id": "f570221954bc83108a90011c54907a40",
+      "original_title": "8-4 주문 완료 페이지 배달 미도착 이탈",
+      "display_title": "[레거시] 8-4 주문 완료 페이지 배달 미도착 이탈",
+      "original_output_sha256": "b47f4eef1c40b8813292268ed5065fe8702c0967fa1a36a3779c43bfb87eeb02",
+      "output_sha256": "b1b867fa3a54d7c4a571badb4625cb3b619b92216a8c454ecdc7aa3daf222bd5"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/8-5-주문-완료-페이지-배달-미도착-전화.md",
+      "notion_id": "ad80221954bc83baa9ed8104bbdffcf1",
+      "original_title": "8-5 주문 완료 페이지 배달 미도착 전화",
+      "display_title": "[레거시] 8-5 주문 완료 페이지 배달 미도착 전화",
+      "original_output_sha256": "a2c0782e393e6ef4b7e8f6aa985c3ca8d7a168a05f74b6fec76674271637d5a0",
+      "output_sha256": "560c9ee31e977a359945957d6c4ec9496cfd3a6bf1d06bd202330d84d2311d99"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/9-1-주문내역-상단-탭.md",
+      "notion_id": "fc50221954bc828495ad01b35599cc50",
+      "original_title": "9-1 주문내역 상단 탭",
+      "display_title": "[레거시] 9-1 주문내역 상단 탭",
+      "original_output_sha256": "096e5eb5891b368b08a1eede8888357268944edb58a2a4154295e6a0866057f6",
+      "output_sha256": "e215a017f64468d28ee2e36f1f91b9a15d6d040ad0474801c2fa0b996dc90329"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/9-10-주문내역-이탈.md",
+      "notion_id": "83f0221954bc8370a72901d97f23cd3d",
+      "original_title": "9-10 주문내역 이탈",
+      "display_title": "[레거시] 9-10 주문내역 이탈",
+      "original_output_sha256": "fa3bdf6eadab7e290c0fc7e2721044fb69b150ddb91fe1e41e8ab9533900899a",
+      "output_sha256": "1a707fe32a97b70f675fedee34e4fac08cde97464dcc14b94be3432daf15974e"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/9-2-주문내역-검색.md",
+      "notion_id": "77e0221954bc832dab5f81b5d9a3de87",
+      "original_title": "9-2 주문내역 검색",
+      "display_title": "[레거시] 9-2 주문내역 검색",
+      "original_output_sha256": "dbe7d2a7ac61acbfdbd5bbc443683c8fab0371063203362bceaefd7fd9fcd49f",
+      "output_sha256": "6b6de493223b5c235a8d37a13de7b252f51fada4afd998b768e9f6d28dd4b3e8"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/9-3-주문내역-검색창-리뷰쓰기.md",
+      "notion_id": "ef00221954bc827488c2011caabcda64",
+      "original_title": "9-3 주문내역 검색창 리뷰쓰기",
+      "display_title": "[레거시] 9-3 주문내역 검색창 리뷰쓰기",
+      "original_output_sha256": "c4d32d67907879fbbf51d3bf99ebbb452f9423c2712bcaaa9b14ce5aed58f4d9",
+      "output_sha256": "a7ded95a30a876a291978aa238dd956ced222a49d195891d91d72ecf54d10f3c"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/9-4-주문내역-검색창-같은-메뉴-담기.md",
+      "notion_id": "e700221954bc82d9b3b001a938989798",
+      "original_title": "9-4 주문내역 검색창 같은 메뉴 담기",
+      "display_title": "[레거시] 9-4 주문내역 검색창 같은 메뉴 담기",
+      "original_output_sha256": "bfc69c8b1331dd89e63881839417874d0f5a152ebafff9defad99d333b22172a",
+      "output_sha256": "5dddead6865837c5a406570dca19b2d01c12c4ac6d1688968b91fc9fee4e3136"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/9-5-주문내역-필터-적용하기.md",
+      "notion_id": "45d0221954bc83fbbfe38151a6d33e7b",
+      "original_title": "9-5 주문내역 필터 적용하기",
+      "display_title": "[레거시] 9-5 주문내역 필터 적용하기",
+      "original_output_sha256": "66c8c536e441aa7bf2f60df8b79198456ff75e69b9fdbb0b35bf70fd18bf6bd8",
+      "output_sha256": "1d1507e04ac00fd298b5b4739c6454e3dc7c0b709a6cb96d999765003629fed6"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/9-6-주문내역-리뷰쓰기.md",
+      "notion_id": "6950221954bc82e3ab7b817fa69a5ebc",
+      "original_title": "9-6 주문내역 리뷰쓰기",
+      "display_title": "[레거시] 9-6 주문내역 리뷰쓰기",
+      "original_output_sha256": "43bd676150064db99e128bea4ab2f34e1e09089eabdeea677f9da823fcc7eef4",
+      "output_sha256": "cf848c5a974fa3313fe14632bb3ff6aace600db74bf304af6f5b321d03386956"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/9-7-주문내역-같은-메뉴-담기.md",
+      "notion_id": "afd0221954bc829e8bd581c95f60c67f",
+      "original_title": "9-7 주문내역 같은 메뉴 담기",
+      "display_title": "[레거시] 9-7 주문내역 같은 메뉴 담기",
+      "original_output_sha256": "0ddc785aed2f99e51e23c168828af46c68152bda3e722f43b550dcdf130756a4",
+      "output_sha256": "1a59bd2a7beb4e6892e67bfa4d71412b16e224fa615f4c467462fb4bd90ec185"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/9-8-주문내역-준비-중-주문-상세보기.md",
+      "notion_id": "c410221954bc83d9bf328124220d6eae",
+      "original_title": "9-8 주문내역 준비 중 주문 상세보기 ",
+      "display_title": "[레거시] 9-8 주문내역 준비 중 주문 상세보기",
+      "original_output_sha256": "aa02e6bf9ebfaa58a5e2d810e9eb48243e5d2ae7b3edf701b8b6d90e6f1595c5",
+      "output_sha256": "3d6840cb500b116cd7413dd5501cb985fd7fef6b3da7a256d19ad89e52e98e8f"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/9-9-주문내역-장바구니-진입.md",
+      "notion_id": "ac80221954bc8369aae70146c35c81e5",
+      "original_title": "9-9 주문내역 장바구니 진입",
+      "display_title": "[레거시] 9-9 주문내역 장바구니 진입",
+      "original_output_sha256": "b1ce948a93c29dd906bf50983dec0df769f0d3c6fa13776cc4117d79c5328269",
+      "output_sha256": "c3e173de062c3b6bbe8380b27c9a1cc15cd25a0ade0a94353f766888cd159e2d"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-1.-시간표_졸업학점-계산기-(클릭).md",
+      "notion_id": "8b70221954bc82058abf0117750cc9a2",
+      "original_title": "3-1. 시간표_졸업학점 계산기 (클릭)",
+      "display_title": "[레거시] 3-1. 시간표_졸업학점 계산기 (클릭)",
+      "original_output_sha256": "fdba5edb1c7542e8a844197d0ee36a84c500c7543c107d622062484174a3c18f",
+      "output_sha256": "ad80e7f052990c09356cd6287b6461b78c6c13edb2dbca1b4b45d47db7c6c330"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-10.-졸업학점-계산기_이수-구분-드롭다운-(클릭).md",
+      "notion_id": "6e20221954bc82e4a1b501fb6487e7fe",
+      "original_title": "3-10. 졸업학점 계산기_이수 구분 드롭다운 (클릭)",
+      "display_title": "[레거시] 3-10. 졸업학점 계산기_이수 구분 드롭다운 (클릭)",
+      "original_output_sha256": "9e7f9f403d98fb3a7b163e5391a8e4b1d16626a275b43a3d3886416069ebbc35",
+      "output_sha256": "0daa4f618e4983d8b9366f8a338c8fba847b2ba7e4f38040c637cf76c982b457"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-11.-졸업학점-계산기_강의-개설-목록-(클릭).md",
+      "notion_id": "7a00221954bc83c3b47e81bbefe43013",
+      "original_title": "3-11. 졸업학점 계산기_강의 개설 목록 (클릭)",
+      "display_title": "[레거시] 3-11. 졸업학점 계산기_강의 개설 목록 (클릭)",
+      "original_output_sha256": "e732740141e85aba194c08ce24ee5c5e67cc8661ed7c700f498badce752c2f63",
+      "output_sha256": "76df8eb0b9002b8498dc8a1036f5a3c7d8f51e8275d3eae96daa7f69ff2fda71"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-12.-졸업학점-계산기_탈출_로고.md",
+      "notion_id": "2cc0221954bc82df89d2811ba8f5a2ce",
+      "original_title": "3-12. 졸업학점 계산기_탈출_로고",
+      "display_title": "[레거시] 3-12. 졸업학점 계산기_탈출_로고",
+      "original_output_sha256": "03239eafcae107dfd2d4663c46b044d9c0f4d5654304c50006f1e967dfddd7fb",
+      "output_sha256": "394edc146846de7417ff55c946ce0bd71cc74855989a75b9ec7f20eb6ac5385d"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-13.-졸업학점-계산기_탈출_헤더.md",
+      "notion_id": "ec40221954bc83889ac081611498fc6f",
+      "original_title": "3-13. 졸업학점 계산기_탈출_헤더",
+      "display_title": "[레거시] 3-13. 졸업학점 계산기_탈출_헤더",
+      "original_output_sha256": "a2ac31805b693d2975eb94a81ee01ed9c243b44616db33e402a12e550b87ceda",
+      "output_sha256": "f4a8c1f7bd66541cb240282f8156ca0178edc382d88ffe7bf8f725dd91d1a902"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-14.-졸업학점-계산기_탈출_푸터.md",
+      "notion_id": "7a10221954bc83e899fc01fafc145a82",
+      "original_title": "3-14. 졸업학점 계산기_탈출_푸터",
+      "display_title": "[레거시] 3-14. 졸업학점 계산기_탈출_푸터",
+      "original_output_sha256": "878caa2a166a48a9d9e3c3c5f17b54415929b9dd330f083efbea29341e0fdc05",
+      "output_sha256": "34a2e0c0278eaf80c14bead0b6baaade01abae045b1b4796d7e4d6caee036e77"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-15.-졸업학점-계산기_탈출_뒤로가기.md",
+      "notion_id": "2700221954bc83a6973d01eb3eee49d2",
+      "original_title": "3-15. 졸업학점 계산기_탈출_뒤로가기",
+      "display_title": "[레거시] 3-15. 졸업학점 계산기_탈출_뒤로가기",
+      "original_output_sha256": "f87ace95ba479431281549edc1c4c9b86e4ce8cf49676943f72b149ec9c6dfab",
+      "output_sha256": "d0c0832a5c40528d7c4fdaad2c9e5ccb9286f365ef073c59c0b0c16bfa7e6a54"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-16.-졸업학점-계산기_OS-스와이프.md",
+      "notion_id": "b2d0221954bc83ecbe0301b7706dd2f1",
+      "original_title": "3-16. 졸업학점 계산기_OS 스와이프",
+      "display_title": "[레거시] 3-16. 졸업학점 계산기_OS 스와이프",
+      "original_output_sha256": "9abc3096aef3bc41e05d201f50c28a26a2fda9a31cd7dff0d5766148abb01aff",
+      "output_sha256": "a4db0b81e49c87fda7d90bc5b01cc03baf8d28c68c52eeef50d8073d8d0c36e0"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-2.-졸업학점-계산기_로그인-(클릭).md",
+      "notion_id": "4ae0221954bc837080fd01ed040b89e4",
+      "original_title": "3-2. 졸업학점 계산기_로그인 (클릭)",
+      "display_title": "[레거시] 3-2. 졸업학점 계산기_로그인 (클릭)",
+      "original_output_sha256": "6ef8e1332ce52e85d9cb5ea0fe49c7a7434bf3acd371ea225039a84bbc399f71",
+      "output_sha256": "e80591660636535289c5f504a261197952d515d9c0ec78e04190f09e5e712aaa"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-3.-졸업학점-계산기_학과-드롭다운-(클릭).md",
+      "notion_id": "e530221954bc836fba1681298bedb887",
+      "original_title": "3-3. 졸업학점 계산기_학과 드롭다운 (클릭)",
+      "display_title": "[레거시] 3-3. 졸업학점 계산기_학과 드롭다운 (클릭)",
+      "original_output_sha256": "7ae33ea9659af8174c95cb7b75a9b51595ac620e399817f3a4f06e78dbeedaea",
+      "output_sha256": "dd73b49cac1c212dd5f07cba47d0b4dc63072cf8da59572b0880580e00411e7c"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-4.-졸업학점-계산기_학기-드롭다운-(클릭).md",
+      "notion_id": "4450221954bc83358fdd0178b3cc2689",
+      "original_title": "3-4. 졸업학점 계산기_학기 드롭다운 (클릭)",
+      "display_title": "[레거시] 3-4. 졸업학점 계산기_학기 드롭다운 (클릭)",
+      "original_output_sha256": "30ac24f4969eb06101c4f287a3087fa2b6c10b389ba595232f74537f461348c2",
+      "output_sha256": "a93ac5606aaae93cb2a9619ed763d8f586a6975d2d8c7b9703324305593a6db6"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-5.-졸업학점-계산기_강의-추가-(클릭).md",
+      "notion_id": "c6c0221954bc83b9becb811945553da4",
+      "original_title": "3-5. 졸업학점 계산기_강의 추가 (클릭)",
+      "display_title": "[레거시] 3-5. 졸업학점 계산기_강의 추가 (클릭)",
+      "original_output_sha256": "4484b0e74cbd5dd80b531c7618511f0a3a20bb2fb70d40442ff0a34b8c84865f",
+      "output_sha256": "30ab1a91219ce1000d42012bbf350329e2130a87677b926198eb50dd0145e3d3"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-6.-졸업학점-계산기_강의-삭제-(클릭).md",
+      "notion_id": "8670221954bc83e28142015637cb924e",
+      "original_title": "3-6. 졸업학점 계산기_강의 삭제 (클릭)",
+      "display_title": "[레거시] 3-6. 졸업학점 계산기_강의 삭제 (클릭)",
+      "original_output_sha256": "f6e9fd7d390667c02ea6130544bc83a88435ad543555a47a2beffabd51210414",
+      "output_sha256": "52c547cdb64b614a43c5824c550a02b5d8a6b33bd02a292009747c8be31e362e"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-7.-졸업학점-계산기_엑셀파일-추가-(경로-지정).md",
+      "notion_id": "b310221954bc827b842481a0e4e0f533",
+      "original_title": "3-7. 졸업학점 계산기_엑셀파일 추가 (경로 지정)",
+      "display_title": "[레거시] 3-7. 졸업학점 계산기_엑셀파일 추가 (경로 지정)",
+      "original_output_sha256": "53965934baa5e850ca762440861378bad3120a629be41c44f51a42ce50e706a9",
+      "output_sha256": "b02b87b58c0a8ccb7e25a20ca42f856e8e20530a0c31cd1a4befffa441762343"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-8.-졸업학점-계산기_엑셀파일-추가-(드래그&드롭).md",
+      "notion_id": "5110221954bc82f4b2778145161f0bb1",
+      "original_title": "3-8. 졸업학점 계산기_엑셀파일 추가 (드래그&드롭)",
+      "display_title": "[레거시] 3-8. 졸업학점 계산기_엑셀파일 추가 (드래그&드롭)",
+      "original_output_sha256": "71180ea675f05458d7ba0bc3e8596cd0554749cea19eb2e6e795c5271a059272",
+      "output_sha256": "82c7fc3ba208b68949c69b34d8dbfa33b448093da6df3e06ac5536c9b7c84f56"
+    },
+    {
+      "path": "event-log/19-졸업학점-계산기-레거시/3-9.-졸업학점-계산기_교양-개설-목록-(클릭).md",
+      "notion_id": "b6c0221954bc836ba26e8197fce3cc05",
+      "original_title": "3-9. 졸업학점 계산기_교양 개설 목록 (클릭)",
+      "display_title": "[레거시] 3-9. 졸업학점 계산기_교양 개설 목록 (클릭)",
+      "original_output_sha256": "6ccb6b2a0e08b46c14445cfbda740c3843ebad0cd84e15bf7f01af47475983dd",
+      "output_sha256": "3ad33590bf2c60ca73f1b737e3a8d2567bdddb14749ba76739ea0c6c766f4cbd"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/해결-2db02219.md",
+      "notion_id": "2db0221954bc8281b49881f9c2794a59",
+      "original_title": "해결 ",
+      "display_title": "[레거시] 해결",
+      "original_output_sha256": "8459088991a427af5f21a183e4cfd43a3605ef93c60cc36cf5ebaa2e00ed1bca",
+      "output_sha256": "8dd3b521a767b4f775df44e4ecd2a8bbf037b23a9f3dcabaeb745ea54783664d"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/해결-7a502219.md",
+      "notion_id": "7a50221954bc837da8d48136269b2ff0",
+      "original_title": "해결 ",
+      "display_title": "[레거시] 해결",
+      "original_output_sha256": "887d14876d7c47659b4afa700a2ddf023b1b08897cb159200b29e7b4ef9f021c",
+      "output_sha256": "8964364bb70e415e4c138ceb45698fa9b08c47c9eefd5867e47de1483b2d57ac"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/해결-(1)-b3302219.md",
+      "notion_id": "b330221954bc82a8be5d8122eb9cc100",
+      "original_title": "해결 (1)",
+      "display_title": "[레거시] 해결 (1)",
+      "original_output_sha256": "b5752d152716c1ced9cddb09e6ace407b60e4fffce0d610a891fe19356f6ae9f",
+      "output_sha256": "2f9dfbf128d2a5005c414ca178ba80ae9f2190704f8767d6f1aaa56a421be051"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/해결-(1)-d5102219.md",
+      "notion_id": "d510221954bc82f4a15581a2282b795b",
+      "original_title": "해결 (1)",
+      "display_title": "[레거시] 해결 (1)",
+      "original_output_sha256": "60534f184512f24b9644acbe352c5db193789ca10c3fabd6382eca2a1a8986f9",
+      "output_sha256": "165a5476547c92b22bf04bda3c21753780d6d67a642644e0146a31bde2e55026"
+    },
+    {
+      "path": "event-log/04-새-주변상점-레거시/해결-(1)-83402219.md",
+      "notion_id": "8340221954bc8302851b013308f1228f",
+      "original_title": "해결 (1)",
+      "display_title": "[레거시] 해결 (1)",
+      "original_output_sha256": "df673dcebbb98a1c6927e9ad8649b77d542a3b1ea7459b4e11eb275c1aab1a1d",
+      "output_sha256": "ddef8b9869f92f4bb7f448bbd4411c5975c4e0e85c6cfcdd906a5c10bfb64976"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/해결-(1)-a8602219.md",
+      "notion_id": "a860221954bc82e18c06814233be1f3a",
+      "original_title": "해결 (1)",
+      "display_title": "[레거시] 해결 (1)",
+      "original_output_sha256": "7bf284a6abf8f5bb90cdd8aee1a83f6a3cab737e361fa36f3d5a67ff1c890dc1",
+      "output_sha256": "acddec222e62ffe9e05e6a142e24d389c4172473f35b9e23e1cee7dd0e5bc167"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/해결-(1)-4b002219.md",
+      "notion_id": "4b00221954bc83f09e840162c4a0c857",
+      "original_title": "해결 (1)",
+      "display_title": "[레거시] 해결 (1)",
+      "original_output_sha256": "8f8916acf751586e520e2ac402a0bbfce364d952418c8b02beda9999f4a0d63d",
+      "output_sha256": "cb999cdf934d7f44d1d1748dafce58b4aa3bc124cbedda39a61f5306b2eb6b6f"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/해결-(1)-ddd02219.md",
+      "notion_id": "ddd0221954bc82f0805c01bcfb2f7111",
+      "original_title": "해결 (1)",
+      "display_title": "[레거시] 해결 (1)",
+      "original_output_sha256": "c39b15a4193dbabf41268d18ccf9fc5d5a756e193ac0b0c0a57f2ed34c1c0e69",
+      "output_sha256": "7ae4ec697341c8d7bce5cb30645cd4af1c5717a5194595b8e8eadbc80b014afa"
+    },
+    {
+      "path": "event-log/05-미래의-주변상점-레거시/해결-(2)-84b02219.md",
+      "notion_id": "84b0221954bc83528d6a014c7d77e545",
+      "original_title": "해결 (2)",
+      "display_title": "[레거시] 해결 (2)",
+      "original_output_sha256": "bcde32f9d9256667be14502e159cdf734f3b3881325efd95d878c1e9826a65c2",
+      "output_sha256": "56c4f3a4d99c0a71694b318618c793586798984bf1c4234a628388003765e7cc"
+    },
+    {
+      "path": "event-log/07-버스/3-1.-(Android-iOS)-버스_탭-메뉴_클릭.md",
+      "notion_id": "4100221954bc826db6ba81230c082b94",
+      "original_title": "3-1. (Android / iOS) 버스_탭 메뉴_클릭",
+      "display_title": "[레거시] 3-1. (Android / iOS) 버스_탭 메뉴_클릭",
+      "original_output_sha256": "e6a050eafa1507d87ea7e96906fd48e36119e65bdbe24b194cd284df4e31ee9b",
+      "output_sha256": "8cd1de79c964c5c5745ae9dcb58ee9fd7ea29f4ed84f78be6e07b6a5e993f47c"
+    },
+    {
+      "path": "event-log/07-버스/3-10.-버스_시간표_대성고속_목적지_클릭.md",
+      "notion_id": "16a0221954bc82999ea90189fa66e1be",
+      "original_title": "3-10. 버스_시간표_대성고속_목적지_클릭",
+      "display_title": "[레거시] 3-10. 버스_시간표_대성고속_목적지_클릭",
+      "original_output_sha256": "c3e0f55025b817e5176af94893b5b4e358e33bff619de664551fc03f02a1d15a",
+      "output_sha256": "6a2ff0d3af49a907859876478e2a9f381311f22e1788ca9036c4ef37fc777572"
+    },
+    {
+      "path": "event-log/07-버스/3-11.-버스_시간표_시내버스_목적지_클릭.md",
+      "notion_id": "9ad0221954bc823cbf5781cc98e20226",
+      "original_title": "3-11. 버스_시간표_시내버스_목적지_클릭",
+      "display_title": "[레거시] 3-11. 버스_시간표_시내버스_목적지_클릭",
+      "original_output_sha256": "0c127e760ea317b7c79ea030b23a8eef80ca7df00b576c842598e0546e1368bc",
+      "output_sha256": "cec60ae61fa22abd860b78e8ee3819512b85eb31e5bd65e0f4449e609b0d23ca"
+    },
+    {
+      "path": "event-log/07-버스/3-12.-버스_시간표_시내버스_버스-번호_클릭.md",
+      "notion_id": "cbf0221954bc82668ac38186162a54c3",
+      "original_title": "3-12. 버스_시간표_시내버스_버스 번호_클릭",
+      "display_title": "[레거시] 3-12. 버스_시간표_시내버스_버스 번호_클릭",
+      "original_output_sha256": "abb7f133367f7c4397b8ff3a336f6ba4dd039df28f1668a2142404bf44fff84a",
+      "output_sha256": "069d44e1f5bfca4e0c140b235c1702665e6377889154dbe5c24ababf048078fe"
+    },
+    {
+      "path": "event-log/07-버스/3-2.-버스_운행정보_출발지_클릭.md",
+      "notion_id": "27d0221954bc8392a64c81fed0bf3722",
+      "original_title": "3-2. 버스_운행정보_출발지_클릭",
+      "display_title": "[레거시] 3-2. 버스_운행정보_출발지_클릭",
+      "original_output_sha256": "0c1a911808bfaeef9f6778d067686a34e0a700f7ab5800775ee076033ffd2e9c",
+      "output_sha256": "9ec2ebd553eb7e5219cdf48734585e9e90cf0457b2eba0f8f564ec7887c7636e"
+    },
+    {
+      "path": "event-log/07-버스/3-3.-버스_운행정보_도착지_클릭.md",
+      "notion_id": "a3a0221954bc83d3a90e01a0cf64c5f1",
+      "original_title": "3-3. 버스_운행정보_도착지_클릭",
+      "display_title": "[레거시] 3-3. 버스_운행정보_도착지_클릭",
+      "original_output_sha256": "50fc87209dfc71d773a5aff32eb2a7329d386375e5513bfe30ab2a5a46177457",
+      "output_sha256": "3a03b9644939a7086f7e2bb0968e7dc11e8049a76c12cf4b15264fd80001a00b"
+    },
+    {
+      "path": "event-log/07-버스/3-4.-(Android-iOS)-버스_운행정보검색_출발지_클릭.md",
+      "notion_id": "47e0221954bc83e9a4090117ede06706",
+      "original_title": "3-4. (Android / iOS) 버스_운행정보검색_출발지_클릭",
+      "display_title": "[레거시] 3-4. (Android / iOS) 버스_운행정보검색_출발지_클릭",
+      "original_output_sha256": "6ffb675cdd46af79066bee940ad12d2a31f15fc9df75f1a455521dba31187f94",
+      "output_sha256": "d3aa3db86dd2ebf95b72dc7920b1e18eabb7aad2534ff44914fe00f9597925c2"
+    },
+    {
+      "path": "event-log/07-버스/3-5.-(Android-iOS)-버스_운행정보검색_목적지_클릭.md",
+      "notion_id": "98d0221954bc835dbe50816d4e9e65a8",
+      "original_title": "3-5. (Android / iOS) 버스_운행정보검색_목적지_클릭",
+      "display_title": "[레거시] 3-5. (Android / iOS) 버스_운행정보검색_목적지_클릭",
+      "original_output_sha256": "503c5b06289ba96cc8dc36d05250a2941433dde446e81c18d3c9ff05a32c4421",
+      "output_sha256": "304f35fb258e137fe51bb9437624ae0027be61651cb141d5b77ae8d0f2aa6ce1"
+    },
+    {
+      "path": "event-log/07-버스/3-6.-(Android-iOS)-버스_운행정보검색_조회_클릭.md",
+      "notion_id": "6f20221954bc83b7af1181d906c691cb",
+      "original_title": "3-6. (Android / iOS) 버스_운행정보검색_조회_클릭",
+      "display_title": "[레거시] 3-6. (Android / iOS) 버스_운행정보검색_조회_클릭",
+      "original_output_sha256": "82f44f113a933732f729634e323cc6fd67f516084110c0d56dd0994777929339",
+      "output_sha256": "90cefeb8017048c20894aae52b75a1e2e77ce3e65e84dd3f14485b895376b0c2"
+    },
+    {
+      "path": "event-log/07-버스/3-9.-버스_시간표_학교셔틀_시간&장소_클릭.md",
+      "notion_id": "6ce0221954bc8304bf2c0188ce32c3ef",
+      "original_title": "3-9. 버스_시간표_학교셔틀_시간&장소_클릭",
+      "display_title": "[레거시] 3-9. 버스_시간표_학교셔틀_시간&장소_클릭",
+      "original_output_sha256": "3100292f83a17fc559b696512e3e36713d0094056ea583b84e65def334d25f02",
+      "output_sha256": "8ffd725634f65dd21513693378e45458f93422558a041ee1dace0bf23a79098b"
+    },
+    {
+      "path": "event-log/08-게시판/11-18.분실물_게시물종류_클릭-(11-23-통합).md",
+      "notion_id": "04a0221954bc83c987980191e4eea42a",
+      "original_title": "11-18.분실물_게시물종류_클릭 (11-23 통합)",
+      "display_title": "[레거시] 11-18.분실물_게시물종류_클릭 (11-23 통합)",
+      "original_output_sha256": "bfe32e1d54adaf56225206a2952b4d26c83c2b28e90062e0ace2332202dedc6b",
+      "output_sha256": "7eb5125655bdc8aca006fa7ee645f62addd5d3430f0150b62f091a2703f1cae6"
+    },
+    {
+      "path": "event-log/08-게시판/3-3.-공지사항_아우누리-바로가기_클릭.md",
+      "notion_id": "c3f0221954bc82dc812b0152f61f6ff1",
+      "original_title": "3-3. 공지사항_아우누리 바로가기_클릭",
+      "display_title": "[레거시] 3-3. 공지사항_아우누리 바로가기_클릭",
+      "original_output_sha256": "f726350b9cb221dc26c4be2cb17efa9ce6d212d8ced65720353ac89276ff0210",
+      "output_sha256": "0999ca786220ad967a9e9ccac791b0c63b2f3b46de4d56b59bac0a0108930070"
+    },
+    {
+      "path": "event-log/08-게시판/3-4.-공지사항_새로운-서비스-요청하기_클릭.md",
+      "notion_id": "a410221954bc827cad1f8184f7daa26c",
+      "original_title": "3-4. 공지사항_새로운 서비스 요청하기_클릭",
+      "display_title": "[레거시] 3-4. 공지사항_새로운 서비스 요청하기_클릭",
+      "original_output_sha256": "2988a4ae8f6ea3ae68bd66a272c3263a896329ea168312e645ad7ef90ed9994b",
+      "output_sha256": "db02e0eb14692c33bef82092baf0319fee6f7b17d6c6f684e209b5aebb0bb725"
+    },
+    {
+      "path": "event-log/08-게시판/3-5.-공지사항_BCSD-Lab-알아보기_클릭.md",
+      "notion_id": "3610221954bc8242806401ac4c10546b",
+      "original_title": "3-5. 공지사항_BCSD Lab 알아보기_클릭",
+      "display_title": "[레거시] 3-5. 공지사항_BCSD Lab 알아보기_클릭",
+      "original_output_sha256": "81d6f74161834f6593b1d2e02c281a57587a0106c6a06934557fca71b933e193",
+      "output_sha256": "1be7793c6a58261cfa8044e2f55e3c9655d9b8dbb5b6fe5d6f2c0c87d39adc55"
+    },
+    {
+      "path": "event-log/08-게시판/6-3.-[검색-키워드]-입력값-DB저장.md",
+      "notion_id": "eb30221954bc83d4b020013668e5172e",
+      "original_title": "6-3. [검색 키워드] 입력값 >> DB저장",
+      "display_title": "[레거시] 6-3. [검색 키워드] 입력값 >> DB저장",
+      "original_output_sha256": "1da7bb9c5237b81940e7a92a312a10e12ba650153bb58c5e2b4741ebfaad5e8e",
+      "output_sha256": "f75f79575a162d4fa52da650e29def14b765f1efa96267bb70f30cd24da5e346"
+    },
+    {
+      "path": "event-log/08-게시판/7-3.-새-키워드-추가_클릭.md",
+      "notion_id": "dcf0221954bc823f9f7e81801cc043ec",
+      "original_title": "7-3. 새 키워드 추가_클릭",
+      "display_title": "[레거시] 7-3. 새 키워드 추가_클릭",
+      "original_output_sha256": "b6c52e671a46971c20be31644b9d7419f06f1869e8e1ae356141bc9767d5ea06",
+      "output_sha256": "3c83c5e51b8f31dc4af9250a7214e05e7d07516905908ff34ac14bd2b7fb61a5"
+    },
+    {
+      "path": "event-log/08-게시판/7-4.-[알림받을-키워드]-입력값-DB저장-(1).md",
+      "notion_id": "d410221954bc8342ba9c81d99f7d0e49",
+      "original_title": "7-4. [알림받을 키워드] 입력값 >> DB저장 (1)",
+      "display_title": "[레거시] 7-4. [알림받을 키워드] 입력값 >> DB저장 (1)",
+      "original_output_sha256": "2b0b4ba389dd3c306095af329a271dc295ea6e3de4689a755618df19573d126c",
+      "output_sha256": "33464a46db347d0b1ab41913e14804cbacf39b227e21525763cd3ddab2e125b1"
+    },
+    {
+      "path": "event-log/08-게시판/8-1.-더보기_클릭.md",
+      "notion_id": "39e0221954bc825a870101b32fcf2fe7",
+      "original_title": "8-1. 더보기_클릭",
+      "display_title": "[레거시] 8-1. 더보기_클릭",
+      "original_output_sha256": "3128d0c3a781df3ff09ad3c523cb0635ead8a74ea2791a921915fb467c60ea04",
+      "output_sha256": "2e2cd98aa4dbc76459283f1e00299251be90adc0fd50a7f73f100a293bfe4aee"
+    },
+    {
+      "path": "event-log/08-게시판/8-2.-지금-인기있는-공지-배너_클릭.md",
+      "notion_id": "cd30221954bc83b8b22b81648fd98eaf",
+      "original_title": "8-2. 지금 인기있는 공지 배너_클릭",
+      "display_title": "[레거시] 8-2. 지금 인기있는 공지 배너_클릭",
+      "original_output_sha256": "986366af5e10f0fac948efcf594bf0b82de097eedfac2c53b7df2f57f926198e",
+      "output_sha256": "41bb74fcd56ecb0ade9e1eff4a5feaf68abf8cc272cf4d6bdc3678413e6e0b7d"
+    },
+    {
+      "path": "event-log/08-게시판/8-3.-키워드-관리-진입-배너_클릭.md",
+      "notion_id": "cfd0221954bc82d7913c01d7e9442395",
+      "original_title": "8-3. 키워드 관리 진입 배너_클릭",
+      "display_title": "[레거시] 8-3. 키워드 관리 진입 배너_클릭",
+      "original_output_sha256": "62cb91d0f9bc8b72ba45e73dd05b9f195e110d7025987bd76f1c8de3ec990dd3",
+      "output_sha256": "2184f2760f066da7dc0b6a3f34e2eea3800ccf53d0f3067d644eeac4c7a57454"
+    },
+    {
+      "path": "event-log/09-배너/0-1.-메인_모달진입.md",
+      "notion_id": "7b60221954bc82b884ca01988afdbbc2",
+      "original_title": "0-1. 메인_모달진입",
+      "display_title": "[레거시] 0-1. 메인_모달진입",
+      "original_output_sha256": "f21e9c4b541e310efbd40610f042de69cd497b4f983b2325a5e0580d089cabaf",
+      "output_sha256": "8723684a7362f902b981011dc0f41d763beaeb614a86ca25333a221e7137343a"
+    }
+  ]
+}

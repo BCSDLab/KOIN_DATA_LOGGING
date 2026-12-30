@@ -1,0 +1,470 @@
+{
+  "reason": "User requested removal of the real-estate legacy service and club pages misplaced under callvan; current real-estate and club pages/images preserved.",
+  "parent_notion_page": "9f50221954bc8343ae29812ee3f81e69",
+  "pages": [
+    {
+      "path": "event-log/11-콜밴팟/2-1.-동아리_동아리-클릭.md",
+      "notion_id": "9700221954bc8218a50c01dc154164c7",
+      "title": "2-1. 동아리_동아리 클릭",
+      "original_output_sha256": "4ba94cbf1877a40d8d4f2a975f4459e6cd9c4ad71baa9025ae7363eac1cd5b79",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/2-2.동아리_동아리-생성하기-클릭.md",
+      "notion_id": "79b0221954bc831292bf81ee7a39c7b2",
+      "title": "2-2.동아리_동아리 생성하기 클릭",
+      "original_output_sha256": "4d6e5fce6bbc0b4b0b260a6967c21a2cbaeb11343cb139dc22823d0206883f1d",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/2-3.동아리_동아리-카테고리-클릭.md",
+      "notion_id": "39f0221954bc8379bb518116cec36fb5",
+      "title": "2-3.동아리_동아리 카테고리 클릭",
+      "original_output_sha256": "9f85e67e2d257518e191b4b339dbfabf70f45fb6b2d88802c231a2bf976e1735",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/2-4.동아리_동아리-메인화면-좋아요-클릭.md",
+      "notion_id": "6930221954bc82f588ed015453c82e40",
+      "title": "2-4.동아리_동아리 메인화면 좋아요 클릭",
+      "original_output_sha256": "9ad58c3606f6f058ec18691c8e005ce98a47b44254654762dfb624934fb7bf8d",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/2-5.동아리_동아리-메인화면-좋아요-해제.md",
+      "notion_id": "3500221954bc839b9f1381344d0b4033",
+      "title": "2-5.동아리_동아리 메인화면 좋아요 해제",
+      "original_output_sha256": "3fbfc8e10a628579f836110ad9edd51d56f310620286861e0bcc7ec9ac2e3d32",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/2.6-동아리_모집-중인-동아리-토글-클릭.md",
+      "notion_id": "2e50221954bc8311942a010a84a9948a",
+      "title": "2.6 동아리_모집 중인 동아리 토글 클릭",
+      "original_output_sha256": "bb9d37b9948059abc2f82d9a28a82015e49de3b87a3cd9772bcf10a16e39300d",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/2.7-동아리_동아리-검색.md",
+      "notion_id": "8090221954bc835080fd818d4da5e5f8",
+      "title": "2.7 동아리_동아리 검색",
+      "original_output_sha256": "8c073dc96fa34d807206342292f0d2e9e94ece4a713cc36cd1d88d623a61db39",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/3-1.-동아리_동아리-생성취소.md",
+      "notion_id": "5ec0221954bc82abb8228102239cfeb5",
+      "title": "3-1. 동아리_동아리 생성취소",
+      "original_output_sha256": "cae7b7b1007e6b797950a6a1af84e88372eb560629396c525ddc16abf98bef4e",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/3-2.-동아리_동아리-생성요청.md",
+      "notion_id": "eaa0221954bc826c821581567b5c1063",
+      "title": "3-2. 동아리_동아리 생성요청",
+      "original_output_sha256": "d3964a5b6e5125b29883ae681cfc4c42c7b999c7f0285599e74ed65bc4669aa8",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/3-3.-동아리_동아리-생성요청_확인.md",
+      "notion_id": "0d00221954bc83e9b229812d9584e321",
+      "title": "3-3. 동아리_동아리 생성요청_확인",
+      "original_output_sha256": "765530695d8cdb4695fe7be444dc4aee8531960335b0174305fe1f960547761f",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/3-4.-동아리_동아리-권한요청.md",
+      "notion_id": "9cb0221954bc83d88fa7014e63259e2b",
+      "title": "3-4. 동아리_동아리 권한요청",
+      "original_output_sha256": "bdc6d6813b62b7d55293a2644c2cd76f406372295b9f9bf6adcc730a0a59ef1f",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5-1.동아리_수정하기-클릭.md",
+      "notion_id": "cf50221954bc8329ace681369c068db0",
+      "title": "5-1.동아리_수정하기 클릭",
+      "original_output_sha256": "4f29fd0588ee0ebcda0845c2de619a48d4a95b53700e4211d4466899d40f080e",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5-10.동아리_상세소개-수정하기_저장하기-클릭.md",
+      "notion_id": "86c0221954bc827487be8160a1020457",
+      "title": "5-10.동아리_상세소개 수정하기_저장하기 클릭",
+      "original_output_sha256": "dd12fef3c0839f1232ceb83d6143aa713c9a1d7ebb16ec41b546d00aae4ab4b9",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5-11.동아리_상세소개-수정하기_취소하기-클릭.md",
+      "notion_id": "5020221954bc82f9bd54013ab1fc22dc",
+      "title": "5-11.동아리_상세소개 수정하기_취소하기 클릭",
+      "original_output_sha256": "28d9880093d000416b3b30d568f3d9d8ee6a6092c292172289ee5bdf2d098036",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5-12.동아리_상세소개-좋아요-클릭.md",
+      "notion_id": "fb90221954bc8366ba480186a6f3a003",
+      "title": "5-12.동아리_상세소개 좋아요 클릭",
+      "original_output_sha256": "18af6b5e9fbdbf9633ddeb5a05a7ab383dac66aaf4b1756a221f272ae0ac67b3",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5-13.동아리_상세소개-좋아요-해제.md",
+      "notion_id": "a5e0221954bc83e696c60140889f9234",
+      "title": "5-13.동아리_상세소개 좋아요 해제",
+      "original_output_sha256": "656c5202837310f45ca9713a808f52c21e43462292b7e7d5b2a53b8ed7cce2de",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5-2.동아리_정보수정-저장.md",
+      "notion_id": "f390221954bc825ba26a015234d783db",
+      "title": "5-2.동아리_정보수정 저장",
+      "original_output_sha256": "42c79bb789792c275a1950c1edd3a9a39bb0688e2206f5fca84649b624717eea",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5-3.동아리_정보수정-취소.md",
+      "notion_id": "38e0221954bc827083078171a7f29f98",
+      "title": "5-3.동아리_정보수정 취소",
+      "original_output_sha256": "3e27f4d02c55eb770dd859a53939d7bbfb795c4ce2eaf2091c60e95f9137802b",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5-4.동아리_권한위임-클릭.md",
+      "notion_id": "4b60221954bc828f9a930115f18a2235",
+      "title": "5-4.동아리_권한위임 클릭",
+      "original_output_sha256": "7567b32e9cd75af6eca424b3d8168a2795e406b9c3cae6fe17d7013b2daac999",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5-5.동아리_권한위임-확인.md",
+      "notion_id": "6fd0221954bc82a3ae0001ca81b572ac",
+      "title": "5-5.동아리_권한위임 확인",
+      "original_output_sha256": "64e38c9a33682bd086aa19a64223855b87f49b9bcd5f06a7e8d67520a46eafce",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5-6.동아리_탭-클릭(추가사항).md",
+      "notion_id": "8330221954bc832aa767819373b6d754",
+      "title": "5-6.동아리_탭 클릭(추가사항)",
+      "original_output_sha256": "05b03c900306dd23e1d4f003d076c7041ad3f79b6aba4ac0eb12a8d8eb0f36df",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5-7.동아리_상세소개-수정하기-클릭.md",
+      "notion_id": "d450221954bc822d8db9811f34a1fb29",
+      "title": "5-7.동아리_상세소개 수정하기 클릭",
+      "original_output_sha256": "e7c5c948abff29a444ce6ef627a0b4b025285a156711e36817d0113cfd2c7d1e",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5-8.동아리_상세소개-수정하기_저장-클릭.md",
+      "notion_id": "3340221954bc8270bda8018bab247d76",
+      "title": "5-8.동아리_상세소개 수정하기_저장 클릭",
+      "original_output_sha256": "32fb411f18a7bb24f80d5476612079d080650eefa667a47c954549ed4693ee35",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5-9.동아리_상세소개-수정하기_취소-클릭.md",
+      "notion_id": "b4e0221954bc82038fe281ddf90b3e66",
+      "title": "5-9.동아리_상세소개 수정하기_취소 클릭",
+      "original_output_sha256": "7e25b72b8faa77eb92e2621b7b480b6a6a5005ab46fcd8351d7d36e49a6bd256",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5.14동아리_모집알림-클릭.md",
+      "notion_id": "1bf0221954bc8278a05601ec1c617aa9",
+      "title": "5.14동아리_모집알림 클릭",
+      "original_output_sha256": "13519b1addeba292fec778588d299c6343cb524e25856370a83611f0fe3d8381",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5.15동아리_모집알림-받기.md",
+      "notion_id": "ebc0221954bc83cfbd1701078774d54b",
+      "title": "5.15동아리_모집알림 받기",
+      "original_output_sha256": "1d921630796f2a38e1fe0a0de8c567bc15300eee313d22a2b5a0fc9d15d0ff59",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/5.16동아리_모집알림-취소.md",
+      "notion_id": "2ef0221954bc8275bada017c27727d3d",
+      "title": "5.16동아리_모집알림 취소",
+      "original_output_sha256": "73732bf7bbad6cb4270de6cc390d4bf8a9056e751418d87d2b0b771638136282",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/6.10동아리_행사삭제확정-클릭.md",
+      "notion_id": "f6f0221954bc8303adbb0153cb5be7c4",
+      "title": "6.10동아리_행사삭제확정 클릭",
+      "original_output_sha256": "3741e86d4b509f5509e1569c8f2f99078ed46f5aab33e33712750175b3307d21",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/6.1동아리_행사-클릭.md",
+      "notion_id": "02b0221954bc8373891501f125e9eac0",
+      "title": "6.1동아리_행사 클릭",
+      "original_output_sha256": "9aa1781b9eae3eaa8c73de698155b9832f767a10d7e478cd31f491c07cf344ab",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/6.2동아리_행사필터-클릭.md",
+      "notion_id": "8950221954bc825d9bb58133f47d9ab0",
+      "title": "6.2동아리_행사필터 클릭",
+      "original_output_sha256": "df64b500f475c92d3e0d2c9c76fae7b7bf0954994c3c84cab47215b9baf081d7",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/6.3동아리_행사생성-클릭.md",
+      "notion_id": "d750221954bc8272bf9781df840dd0d9",
+      "title": "6.3동아리_행사생성 클릭",
+      "original_output_sha256": "476a8f229f8f7ef249ef47686477409cd2b82b3add4103390ad44ff6aef78e16",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/6.4동아리_행사생성확정-클릭.md",
+      "notion_id": "a300221954bc83178c1b81ca7c24ddff",
+      "title": "6.4동아리_행사생성확정 클릭",
+      "original_output_sha256": "86eaafcdb475fe298a8cfa2920bd23612611ce25fbd407b26c0553dd1041e338",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/6.5동아리_행사생성취소-클릭.md",
+      "notion_id": "f690221954bc82d2b8c08120b2f5cba4",
+      "title": "6.5동아리_행사생성취소 클릭",
+      "original_output_sha256": "6e981946a242818bc8b986c39e1c432bf3093751c0c964135adbed795236c479",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/6.6동아리_행사수정-클릭.md",
+      "notion_id": "0470221954bc83e6876501502fb26b22",
+      "title": "6.6동아리_행사수정 클릭",
+      "original_output_sha256": "b0c16c85ed42ee6c6952a5eb1144595906efbe355a2540670fd7f5b6d2bb197e",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/6.7동아리_행사수정확정-클릭.md",
+      "notion_id": "b120221954bc83438484818c41305a51",
+      "title": "6.7동아리_행사수정확정 클릭",
+      "original_output_sha256": "c403017daff688b0849ea67b99403d328891c15a1ffa0d1ffee0fa4bea48a4de",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/6.8동아리_행사수정취소-클릭.md",
+      "notion_id": "da20221954bc8213bf4d814e0b03f51a",
+      "title": "6.8동아리_행사수정취소 클릭",
+      "original_output_sha256": "5350f9ad2c2868500c7cd93e9679821571c52dd2f87d4b92d60653f570997844",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/6.9동아리_행사삭제-클릭.md",
+      "notion_id": "2830221954bc82248a99814370e9b303",
+      "title": "6.9동아리_행사삭제 클릭",
+      "original_output_sha256": "a18d184d325874b4494786b57bd022b3897dad5a212be7df04645edb352d7874",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/4-1.-동아리_Q&A추가.md",
+      "notion_id": "41a0221954bc834cad6e01fd66c7ca83",
+      "title": "4-1. 동아리_Q&A추가",
+      "original_output_sha256": "411dd4765e4c5007e0c2535cb104e14babb146e23fcfb94566af0d0b02e1ed32",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/4-2.-동아리_Q&A추가_확인.md",
+      "notion_id": "7bc0221954bc83df82fa817ac8b3f63c",
+      "title": "4-2. 동아리_Q&A추가_확인",
+      "original_output_sha256": "c0676e967150c25ac560002e008449445c2c4757c17173ab92534a1c65bb4076",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/11-콜밴팟/4-3.-동아리_댓글-삭제.md",
+      "notion_id": "7b00221954bc832bb07901cf3383c22b",
+      "title": "4-3. 동아리_댓글 삭제",
+      "original_output_sha256": "7fad68abfe1c1d5830508a86022be0b53dc8085a13109d4110f178785b9da108",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/1-1-헤더_복덕방-진입(클릭).md",
+      "notion_id": "bbe0221954bc8334a4d881f54738091c",
+      "title": "1-1 헤더_복덕방 진입(클릭)",
+      "original_output_sha256": "b04924c46a79cdfeae1a3925a86c5e6f9de0183ffa667413a1717458fa458507",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/1-2-푸터_복덕방-진입-(클릭).md",
+      "notion_id": "6800221954bc832b8d9201be10a3ddec",
+      "title": "1-2 푸터_복덕방 진입 (클릭)",
+      "original_output_sha256": "d896246af318290f15660994000bd9a79c2a35569b385300dfd9ce91466b720b",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/2-1-복덕방-목록_방-카드-(클릭)---추가된-로깅.md",
+      "notion_id": "f3f0221954bc83d0b49d81a68a5988ff",
+      "title": "2-1 복덕방 목록_방 카드 (클릭) - 추가된 로깅",
+      "original_output_sha256": "419b53cd5a1228f33996e3b77349352028dbc452cc63dab929262d79a7069809",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/2-2-복덕방-목록_검색창-클릭.md",
+      "notion_id": "2320221954bc83a0b7b2819e9b0099e8",
+      "title": "2-2 복덕방 목록_검색창 클릭",
+      "original_output_sha256": "142e54712d8954736ff2d2d2207da68eb279e543aaa98afec3302916a157a237",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/2-3-복덕방-목록_검색-실행.md",
+      "notion_id": "27b0221954bc83d480fd812c1a61717e",
+      "title": "2-3 복덕방 목록_검색 실행",
+      "original_output_sha256": "ba2132d71a8c59e16e974afc80d2189de685860910d20f3fc7890c7df91dd643",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/2-4-복덕방-목록_추천-검색어-선택.md",
+      "notion_id": "0bb0221954bc82d4a36581f4f824e83f",
+      "title": "2-4 복덕방 목록_추천 검색어 선택",
+      "original_output_sha256": "724d00333c32f7b8c7819aa21ff6b909f8ffb693e4e9611f4ea7457905c9e836",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/2-5-복덕방-목록_거래-유형-필터-선택.md",
+      "notion_id": "0c90221954bc825b8a3e81003cda3a84",
+      "title": "2-5 복덕방 목록_거래 유형 필터 선택",
+      "original_output_sha256": "5dd0d9bb5749d73bfd10b4c8c1588a79858444c7366f84b4475d16e19d738a88",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/2-6-복덕방-목록_지도-묶음-마커-클릭.md",
+      "notion_id": "fe50221954bc821db23a01319250d1ea",
+      "title": "2-6 복덕방 목록_지도 묶음 마커 클릭",
+      "original_output_sha256": "5f461737f839c3cd0b9468e161df8389937b533593ded421f16ca1dc7e507ad4",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/2-7-복덕방-목록_지도-확대·축소-버튼-클릭.md",
+      "notion_id": "6e70221954bc832bbf2501a6326bdfed",
+      "title": "2-7 복덕방 목록_지도 확대·축소 버튼 클릭",
+      "original_output_sha256": "5f397adb25e4ea302572604fc5c31d2c5246a95c169afe197a3f881fab287613",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/3-1-복덕방-상세_사진-넘기기-(클릭)---추가된-로깅.md",
+      "notion_id": "3af0221954bc82e2947901c8639f7e05",
+      "title": "3-1 복덕방 상세_사진 넘기기 (클릭) - 추가된 로깅",
+      "original_output_sha256": "899bb97bff0e4cc5fd550988e98094ed3cfb498d9058ec2ed42d4c38f9d4e970",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/3-2-복덕방-상세_사진-크게-보기-클릭.md",
+      "notion_id": "a350221954bc83d89009013cefd1f9fa",
+      "title": "3-2 복덕방 상세_사진 크게 보기 클릭",
+      "original_output_sha256": "983f2f17eaeb182462672b8e085495fc305333e691f2211f6a11be3f68c22c39",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/3-3-복덕방-확대-사진_이전·다음-클릭.md",
+      "notion_id": "f6a0221954bc8202a72b0172a7b184d6",
+      "title": "3-3 복덕방 확대 사진_이전·다음 클릭",
+      "original_output_sha256": "8185ed3ca21596543d29b3a328a80c6d7050d6f6fbbd6ccb65ed42e7b96269a2",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/3-4-복덕방-확대-사진_닫기-클릭.md",
+      "notion_id": "2df0221954bc834f97e7811101f52523",
+      "title": "3-4 복덕방 확대 사진_닫기 클릭",
+      "original_output_sha256": "992cf2b9471bf8d2d020795b76a4903ca4ebf04e19044a01052c347698649396",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/4-1-복덕방-목록_데이터-조회-오류-안내-노출.md",
+      "notion_id": "3150221954bc837ab723815697d0945a",
+      "title": "4-1 복덕방 목록_데이터 조회 오류 안내 노출",
+      "original_output_sha256": "fda35fcc0eb57c756c4edee5e74d8ba5c41c8dd95db09edc2f31d760469beedb",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/4-2-복덕방-목록_오류-다시-시도하기-클릭.md",
+      "notion_id": "2020221954bc83c78219016cc4549a98",
+      "title": "4-2 복덕방 목록_오류 다시 시도하기 클릭",
+      "original_output_sha256": "140668e4f708e3839cbfc97f9a99b2c4b32591303e90e5b37a89b7abebe5634a",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/4-3-복덕방-목록_검색-결과-없음-안내-노출.md",
+      "notion_id": "9190221954bc838db8ee81cda15f812e",
+      "title": "4-3 복덕방 목록_검색 결과 없음 안내 노출",
+      "original_output_sha256": "ddd16ec093d2a018c5fce0692e9b6e3de3b3e6f6a4fe93b9b0704029c22e2ed3",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/4-4-복덕방-목록_검색-결과-없음에서-돌아가기-클릭.md",
+      "notion_id": "a5d0221954bc82d3bfd3813293b484d6",
+      "title": "4-4 복덕방 목록_검색 결과 없음에서 돌아가기 클릭",
+      "original_output_sha256": "d5b54e8374d5db958a310b6f7fe68ad1f80719241ce867e0860afc19c803571b",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    },
+    {
+      "path": "event-log/22-복덕방-레거시/[레거시]-1-3-햄버거_복덕방-진입-(클릭).md",
+      "notion_id": "e950221954bc8290b4338129a7a4e1b8",
+      "title": "[레거시] 1-3 햄버거_복덕방 진입 (클릭)",
+      "original_output_sha256": "bc7c306ce2553ca9eff3c2604ee6e5a04121ed5c21c7b413e1d3f7de0430cefc",
+      "user_confirmed": true,
+      "notion_status": "in_trash"
+    }
+  ]
+}

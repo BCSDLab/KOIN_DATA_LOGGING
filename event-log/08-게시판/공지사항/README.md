@@ -26,16 +26,16 @@
 | [6-3. 공지글 검색_검색하기_클릭](../6-3.-%EA%B3%B5%EC%A7%80%EA%B8%80-%EA%B2%80%EC%83%89_%EA%B2%80%EC%83%89%ED%95%98%EA%B8%B0_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/90a0221954bc826086c001f65f1a9c37) |
 | [6-4. 공지글 검색_공지상세_클릭 ](../6-4.-%EA%B3%B5%EC%A7%80%EA%B8%80-%EA%B2%80%EC%83%89_%EA%B3%B5%EC%A7%80%EC%83%81%EC%84%B8_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/e390221954bc8224b5e28106ea0aa3c4) |
 
-## 레거시 원문
+## 레거시
 
 과거 정의·이미지를 보존한 이력입니다. 현행 전송 계약으로 새로 등록하지 않습니다.
 
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
-| [2-3. 공지사항_클릭 (레거시)](../2-3.-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_%ED%81%B4%EB%A6%AD-%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | ANDROID, IOS | [원문](https://app.notion.com/p/adc0221954bc82c99b1a0195e579b8a6) |
-| [3-3. 공지사항_아우누리 바로가기_클릭](../3-3.-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_%EC%95%84%EC%9A%B0%EB%88%84%EB%A6%AC-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/c3f0221954bc82dc812b0152f61f6ff1) |
-| [3-4. 공지사항_새로운 서비스 요청하기_클릭](../3-4.-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9A%94%EC%B2%AD%ED%95%98%EA%B8%B0_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/a410221954bc827cad1f8184f7daa26c) |
-| [3-5. 공지사항_BCSD Lab 알아보기_클릭](../3-5.-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_BCSD-Lab-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/3610221954bc8242806401ac4c10546b) |
-| [6-3. [검색 키워드] 입력값 >> DB저장](../6-3.-%5B%EA%B2%80%EC%83%89-%ED%82%A4%EC%9B%8C%EB%93%9C%5D-%EC%9E%85%EB%A0%A5%EA%B0%92-DB%EC%A0%80%EC%9E%A5.md) | ANDROID, IOS | [원문](https://app.notion.com/p/eb30221954bc83d4b020013668e5172e) |
-| [8-1. 더보기_클릭](../8-1.-%EB%8D%94%EB%B3%B4%EA%B8%B0_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/39e0221954bc825a870101b32fcf2fe7) |
-| [8-2. 지금 인기있는 공지 배너_클릭](../8-2.-%EC%A7%80%EA%B8%88-%EC%9D%B8%EA%B8%B0%EC%9E%88%EB%8A%94-%EA%B3%B5%EC%A7%80-%EB%B0%B0%EB%84%88_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/cd30221954bc83b8b22b81648fd98eaf) |
+| [[레거시] 2-3. 공지사항_클릭 (레거시)](../2-3.-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_%ED%81%B4%EB%A6%AD-%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | ANDROID, IOS | [원문](https://app.notion.com/p/adc0221954bc82c99b1a0195e579b8a6) |
+| [[레거시] 3-3. 공지사항_아우누리 바로가기_클릭](../3-3.-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_%EC%95%84%EC%9A%B0%EB%88%84%EB%A6%AC-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/c3f0221954bc82dc812b0152f61f6ff1) |
+| [[레거시] 3-4. 공지사항_새로운 서비스 요청하기_클릭](../3-4.-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9A%94%EC%B2%AD%ED%95%98%EA%B8%B0_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/a410221954bc827cad1f8184f7daa26c) |
+| [[레거시] 3-5. 공지사항_BCSD Lab 알아보기_클릭](../3-5.-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_BCSD-Lab-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/3610221954bc8242806401ac4c10546b) |
+| [[레거시] 6-3. [검색 키워드] 입력값 >> DB저장](../6-3.-%5B%EA%B2%80%EC%83%89-%ED%82%A4%EC%9B%8C%EB%93%9C%5D-%EC%9E%85%EB%A0%A5%EA%B0%92-DB%EC%A0%80%EC%9E%A5.md) | ANDROID, IOS | [원문](https://app.notion.com/p/eb30221954bc83d4b020013668e5172e) |
+| [[레거시] 8-1. 더보기_클릭](../8-1.-%EB%8D%94%EB%B3%B4%EA%B8%B0_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/39e0221954bc825a870101b32fcf2fe7) |
+| [[레거시] 8-2. 지금 인기있는 공지 배너_클릭](../8-2.-%EC%A7%80%EA%B8%88-%EC%9D%B8%EA%B8%B0%EC%9E%88%EB%8A%94-%EA%B3%B5%EC%A7%80-%EB%B0%B0%EB%84%88_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS | [원문](https://app.notion.com/p/cd30221954bc83b8b22b81648fd98eaf) |

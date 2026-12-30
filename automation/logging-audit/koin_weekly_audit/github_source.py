@@ -9,6 +9,8 @@ from urllib.parse import quote
 
 from .contracts import clean
 from .notion_source import IncompleteSource
+from .presentation import apply_legacy_presentation
+from .retirements import apply_retirements
 
 
 class GitHubSource:
@@ -52,6 +54,8 @@ class GitHubSource:
                     raise ValueError('Invalid canonical document path')
                 if not re.fullmatch(r'[a-f0-9]{64}', item['output_sha256']):
                     raise ValueError('Canonical document hash missing')
+            apply_retirements(self.root, index)
+            apply_legacy_presentation(self.root, index)
             tracked = set(tracked_files)
             if set(index) - tracked:
                 raise IncompleteSource('Canonical specification missing', code='github_manifest_missing')
