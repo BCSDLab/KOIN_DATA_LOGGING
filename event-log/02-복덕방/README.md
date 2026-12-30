@@ -4,6 +4,8 @@
 
 Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 목록입니다.
 
+## 현행 명세
+
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
 | [1-1 헤더_복덕방 진입(클릭)](1-1-%ED%97%A4%EB%8D%94_%EB%B3%B5%EB%8D%95%EB%B0%A9-%EC%A7%84%EC%9E%85%28%ED%81%B4%EB%A6%AD%29.md) | WEB | [원문](https://app.notion.com/p/59d0221954bc83a396ac01c634b62eb2) |
@@ -25,4 +27,11 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 | [3-3 복덕방 확대 사진_이전·다음 클릭](3-3-%EB%B3%B5%EB%8D%95%EB%B0%A9-%ED%99%95%EB%8C%80-%EC%82%AC%EC%A7%84_%EC%9D%B4%EC%A0%84%C2%B7%EB%8B%A4%EC%9D%8C-%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/63a0221954bc8335928d011d63f47861) |
 | [3-4 복덕방 확대 사진_닫기 클릭](3-4-%EB%B3%B5%EB%8D%95%EB%B0%A9-%ED%99%95%EB%8C%80-%EC%82%AC%EC%A7%84_%EB%8B%AB%EA%B8%B0-%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/1a90221954bc83f38a92819fecc537b6) |
 | [3-5 복덕방 상세_전화 문의하기 클릭 (모바일)](3-5-%EB%B3%B5%EB%8D%95%EB%B0%A9-%EC%83%81%EC%84%B8_%EC%A0%84%ED%99%94-%EB%AC%B8%EC%9D%98%ED%95%98%EA%B8%B0-%ED%81%B4%EB%A6%AD-%28%EB%AA%A8%EB%B0%94%EC%9D%BC%29.md) | ANDROID, IOS | [원문](https://app.notion.com/p/cd30221954bc833a832e81168ed898e2) |
+
+## 레거시
+
+이 서비스의 과거 명세와 이미지를 보존합니다. 현행 구현에는 위의 현행 명세를 사용하세요.
+
+| 명세 | 플랫폼 | Notion |
+| --- | --- | --- |
 | [[레거시] 1-3 햄버거_복덕방 진입 (클릭)](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-1-3-%ED%96%84%EB%B2%84%EA%B1%B0_%EB%B3%B5%EB%8D%95%EB%B0%A9-%EC%A7%84%EC%9E%85-%28%ED%81%B4%EB%A6%AD%29.md) | WEB | [원문](https://app.notion.com/p/d2b0221954bc825582d381a1f20a400e) |

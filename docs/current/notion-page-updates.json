@@ -2187,6 +2187,195 @@
         "output_sha256": "69e1a4aa87deac1686020e0d87dde77f98b6a2782923d17258dc814ebdafc45a",
         "image_ids": []
       }
+    },
+    {
+      "source": {
+        "id": "63c0221954bc8244a74481cf49b740ef",
+        "title": "[레거시] 1-4.메인_식단_B코너_클릭",
+        "service": "식단",
+        "url": "https://app.notion.com/p/63c0221954bc8244a74481cf49b740ef",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/63c0221954bc8244a74481cf49b740ef",
+          "상태": "레거시",
+          "생성일": "2026-11-23T13:38:22.374Z",
+          "이름": "\\[레거시\\] 1-4.메인\\_식단\\_B코너\\_클릭",
+          "태그": [
+            "1. 메인_식단"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- 설명 : 메인화면에서 B코너 버튼 클릭\n- event\\_label : “main\\_menu\\_corner”\n- value : “B코너<b>”</b>\n- event\\_category : “click”\n- 참고사진\n\n<image source=\"notion-file-block://00002219-54bc-8270-b202-010429eb45ac/9163836e-81d9-4bc3-8521-d1eb07653108?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n\n- 웹\n\n<image source=\"notion-file-block://f4502219-54bc-82d0-a06e-01c6efafb695/d7a2e3a7-a668-4536-ab9a-2715e5ae0b1b?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅<br />레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅<br />보관된 이전 안내입니다. 신규 구현·전송에 적용하지 않습니다.\n\n- 레거시: 코너별로 나뉘어 있던 메인 식단 코너 클릭을 1-3 하나의 라벨로 합치고 코너는 value로 구분한다. 새 로깅을 만들지 않는다.\n- 대체 로깅 : 1-3.메인\\_식단\\_A코너\\_클릭 (cafeteria\\_\\_main\\_\\_corner\\_\\_select)\n\n### 참고사진 (레거시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n해당 없음 (레거시)\n</column>\n</columns>\n</toggle>",
+        "last_edited_at": "2026-11-23T13:38:22.374Z"
+      },
+      "manifest": {
+        "notion_id": "63c0221954bc8244a74481cf49b740ef",
+        "service": "식단",
+        "title": "[레거시] 1-4.메인_식단_B코너_클릭",
+        "path": "event-log/06-식단/1-4.메인_식단_B코너_클릭.md",
+        "notion_url": "https://app.notion.com/p/63c0221954bc8244a74481cf49b740ef",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:38:22.374Z",
+        "source_body_sha256": "491dac2bce1a735a53296b27f192d138fe9fca65265e1ea239cbb3c374120e5d",
+        "output_sha256": "04896c808b855b8f793ca2fda23115a529547793842eba23a50a0952f3ace766",
+        "image_ids": [
+          "9163836e-81d9-4bc3-8521-d1eb07653108",
+          "d7a2e3a7-a668-4536-ab9a-2715e5ae0b1b"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "6cb0221954bc826cb25d814b5def4f6e",
+        "title": "[레거시] 1-6.메인_식단_능수관_클릭",
+        "service": "식단",
+        "url": "https://app.notion.com/p/6cb0221954bc826cb25d814b5def4f6e",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/6cb0221954bc826cb25d814b5def4f6e",
+          "상태": "레거시",
+          "생성일": "2026-11-23T13:38:24.870Z",
+          "이름": "\\[레거시\\] 1-6.메인\\_식단\\_능수관\\_클릭",
+          "태그": [
+            "1. 메인_식단"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- 설명 : 메인화면에서 능수관 버튼 클릭\n- event\\_label : “main\\_menu\\_corner”\n- value : “능수관<b>”</b>\n- event\\_category : “click”\n- 참고사진\n\n<image source=\"notion-file-block://d8202219-54bc-839d-93e6-81300a49e159/c53ba230-95b3-4a75-8804-235ff74b61e2?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n\n- 웹\n\n<image source=\"notion-file-block://7b702219-54bc-8264-997c-018b2dcc7463/b206960b-ac28-4719-89a8-f44da93c8c2c?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅<br />레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅<br />보관된 이전 안내입니다. 신규 구현·전송에 적용하지 않습니다.\n\n- 레거시: 코너별로 나뉘어 있던 메인 식단 코너 클릭을 1-3 하나의 라벨로 합치고 코너는 value로 구분한다. 새 로깅을 만들지 않는다.\n- 대체 로깅 : 1-3.메인\\_식단\\_A코너\\_클릭 (cafeteria\\_\\_main\\_\\_corner\\_\\_select)\n\n### 참고사진 (레거시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n해당 없음 (레거시)\n</column>\n</columns>\n</toggle>",
+        "last_edited_at": "2026-11-23T13:38:24.870Z"
+      },
+      "manifest": {
+        "notion_id": "6cb0221954bc826cb25d814b5def4f6e",
+        "service": "식단",
+        "title": "[레거시] 1-6.메인_식단_능수관_클릭",
+        "path": "event-log/06-식단/1-6.메인_식단_능수관_클릭.md",
+        "notion_url": "https://app.notion.com/p/6cb0221954bc826cb25d814b5def4f6e",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:38:24.870Z",
+        "source_body_sha256": "3808e739f7abba68e06a9b0ad61eccedc5355d4b94ab53177e1b6d0f3c002cf2",
+        "output_sha256": "855db706d1d62ffc2ef3995d18341e5b02bef819e29c0e0a775d3f4a589d2e20",
+        "image_ids": [
+          "c53ba230-95b3-4a75-8804-235ff74b61e2",
+          "b206960b-ac28-4719-89a8-f44da93c8c2c"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "e180221954bc83f7928f0130c04c1dbb",
+        "title": "[레거시] 1-7.메인_식단_2캠퍼스_클릭",
+        "service": "식단",
+        "url": "https://app.notion.com/p/e180221954bc83f7928f0130c04c1dbb",
+        "platforms": [
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/e180221954bc83f7928f0130c04c1dbb",
+          "상태": "레거시",
+          "생성일": "2026-11-23T13:38:23.539Z",
+          "이름": "\\[레거시\\] 1-7.메인\\_식단\\_2캠퍼스\\_클릭",
+          "태그": [
+            "1. 메인_식단"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- 설명 : 메인화면에서 2캠퍼스 버튼 클릭\n- event\\_label : “main\\_menu\\_corner”\n- value : “2캠퍼스<b>”</b>\n- event\\_category : “click”\n- 참고사진\n- 웹\n\n<image source=\"notion-file-block://91e02219-54bc-8309-a14d-8149d69ef13e/919d931f-715f-44bd-84f7-97d7b785d356?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅<br />레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅<br />보관된 이전 안내입니다. 신규 구현·전송에 적용하지 않습니다.\n\n- 레거시: 코너별로 나뉘어 있던 메인 식단 코너 클릭을 1-3 하나의 라벨로 합치고 코너는 value로 구분한다(2캠퍼스도 value). 새 로깅을 만들지 않는다.\n- 대체 로깅 : 1-3.메인\\_식단\\_A코너\\_클릭 (cafeteria\\_\\_main\\_\\_corner\\_\\_select)\n\n### 참고사진 (레거시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n해당 없음 (레거시, 웹 전용 버튼)\n</column>\n</columns>\n</toggle>",
+        "last_edited_at": "2026-11-23T13:38:23.539Z"
+      },
+      "manifest": {
+        "notion_id": "e180221954bc83f7928f0130c04c1dbb",
+        "service": "식단",
+        "title": "[레거시] 1-7.메인_식단_2캠퍼스_클릭",
+        "path": "event-log/06-식단/1-7.메인_식단_2캠퍼스_클릭.md",
+        "notion_url": "https://app.notion.com/p/e180221954bc83f7928f0130c04c1dbb",
+        "platforms": [
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:38:23.539Z",
+        "source_body_sha256": "0771e8a96d9a65118ea2605973ac29606759f91043f4abfab2fd02d5e59c6e4b",
+        "output_sha256": "c427943a767874530b40c3aeaf6fb47967ec7696d4f574ee3e5f7ab66a085f93",
+        "image_ids": [
+          "919d931f-715f-44bd-84f7-97d7b785d356"
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "ef50221954bc8279a0930195d183fd59",
+        "title": "[레거시] 1-5.메인_식단_C코너_클릭",
+        "service": "식단",
+        "url": "https://app.notion.com/p/ef50221954bc8279a0930195d183fd59",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "properties": {
+          "platform": [
+            "ANDROID",
+            "IOS",
+            "WEB"
+          ],
+          "url": "https://app.notion.com/p/ef50221954bc8279a0930195d183fd59",
+          "상태": "레거시",
+          "생성일": "2026-11-23T13:38:24.712Z",
+          "이름": "\\[레거시\\] 1-5.메인\\_식단\\_C코너\\_클릭",
+          "태그": [
+            "1. 메인_식단"
+          ]
+        },
+        "original_body": "<toggle>\n과거 로깅\n\n- 설명 : 메인화면에서 C코너 버튼 클릭\n- event\\_label : “main\\_menu\\_corner”\n- value : “C코너<b>”</b>\n- event\\_category : “click”\n- 참고사진\n\n<image source=\"notion-file-block://9b502219-54bc-8365-80a4-016c772e01c9/c7ff6cc6-7bac-4ead-a943-8a7ae200ee4e?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n\n- 웹\n\n<image source=\"notion-file-block://81a02219-54bc-83a1-a3ce-01aae7df7ed8/6bd8ae22-c965-4e38-8176-11052c0175a5?space_id=00e17904-c460-49e3-92ca-bfb21f542967&name=image.png\" />\n</toggle>\n\n<toggle>\n새 로깅<br />레거시.\n</toggle>\n\n<toggle>\n과거 로깅 검토 초안 · 새 로깅<br />보관된 이전 안내입니다. 신규 구현·전송에 적용하지 않습니다.\n\n- 레거시: 코너별로 나뉘어 있던 메인 식단 코너 클릭을 1-3 하나의 라벨로 합치고 코너는 value로 구분한다. 새 로깅을 만들지 않는다.\n- 대체 로깅 : 1-3.메인\\_식단\\_A코너\\_클릭 (cafeteria\\_\\_main\\_\\_corner\\_\\_select)\n\n### 참고사진 (레거시)\n\n<columns>\n<column ratio=\"50\">\n<b>웹</b>\n\n<b>참고사진 · 웹</b>\n\n해당 없음 (레거시)\n</column>\n<column ratio=\"50\">\n<b>모바일</b>\n\n<b>참고사진 · 모바일</b>\n\n해당 없음 (레거시)\n</column>\n</columns>\n</toggle>",
+        "last_edited_at": "2026-11-23T13:38:24.712Z"
+      },
+      "manifest": {
+        "notion_id": "ef50221954bc8279a0930195d183fd59",
+        "service": "식단",
+        "title": "[레거시] 1-5.메인_식단_C코너_클릭",
+        "path": "event-log/06-식단/1-5.메인_식단_C코너_클릭.md",
+        "notion_url": "https://app.notion.com/p/ef50221954bc8279a0930195d183fd59",
+        "platforms": [
+          "ANDROID",
+          "IOS",
+          "WEB"
+        ],
+        "status": "완료",
+        "source_last_edited_at": "2026-11-23T13:38:24.712Z",
+        "source_body_sha256": "444b16298451c299641cf75df7ef26c93e01cbed54f25a0cd9a300d44725fb09",
+        "output_sha256": "d042cb2572c141939be7266425ab71565168886749328fc829cf1c9b3634e100",
+        "image_ids": [
+          "c7ff6cc6-7bac-4ead-a943-8a7ae200ee4e",
+          "6bd8ae22-c965-4e38-8176-11052c0175a5"
+        ]
+      }
     }
   ]
 }

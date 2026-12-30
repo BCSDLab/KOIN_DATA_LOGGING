@@ -175,6 +175,22 @@ test('unknown current page update is rejected',t=>{
  assert.ok(verifyCurrent(f.root).errors.some(e=>e.includes('Invalid current page update identity')));
 });
 
+test('legacy title transition requires the exact prefix and matching lifecycle',t=>{
+ const f=fixture(t),snapshot=fs.readFileSync(path.join(f.root,META+'/source-pages.json.gz'));
+ const old=JSON.parse(zlib.gunzipSync(snapshot))[0];
+ const source={...old,title:'[레거시] '+old.title,properties:{...old.properties,상태:'레거시'}};
+ const body=f.read(f.doc).replace('# Sample\n','# '+source.title+'\n').replace(JSON.stringify(old.properties),JSON.stringify(source.properties));
+ f.write(f.doc,body);
+ const manifest={...f.manifest.pages[0],title:source.title,output_sha256:sha256(body)};
+ const save=()=>f.write('docs/current/notion-page-updates.json',JSON.stringify({pages:[{source,manifest}]}));
+ save();assert.deepEqual(verifyCurrent(f.root).errors,[]);
+ assert.deepEqual(fs.readFileSync(path.join(f.root,META+'/source-pages.json.gz')),snapshot);
+ source.properties.상태='완료';save();
+ assert.ok(verifyCurrent(f.root).errors.some(e=>e.includes('Invalid current page update identity')));
+ source.properties.상태='레거시';source.title='다른 페이지';manifest.title=source.title;save();
+ assert.ok(verifyCurrent(f.root).errors.some(e=>e.includes('Invalid current page update identity')));
+});
+
 test('current update may remove a misplaced photo without changing the archived snapshot',t=>{
  const f=fixture(t),snapshot=fs.readFileSync(path.join(f.root,META+'/source-pages.json.gz'));
  const old=JSON.parse(zlib.gunzipSync(snapshot))[0];
