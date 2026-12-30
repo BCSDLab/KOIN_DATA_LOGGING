@@ -1,0 +1,203 @@
+{
+  "current_contract": false,
+  "pages": [
+    {
+      "original_path": "event-log/22-복덕방-레거시/1-1-헤더_복덕방-진입(클릭).md",
+      "archive_path": "_archive/real-estate-legacy/1-1-헤더_복덕방-진입(클릭).md",
+      "original_notion_id": "bbe0221954bc8334a4d881f54738091c",
+      "archived_notion_id": "44602219-54bc-816c-b5f5-dd513b158735",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc816cb5f5dd513b158735?pvs=204",
+      "original_sha256": "b04924c46a79cdfeae1a3925a86c5e6f9de0183ffa667413a1717458fa458507",
+      "archive_sha256": "b1f9dcdc7e5de3fecdd38f4cbeebfe767bf2632afdef248b062663dccb395356",
+      "status": "historical_reference",
+      "image_references": 1
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/1-2-푸터_복덕방-진입-(클릭).md",
+      "archive_path": "_archive/real-estate-legacy/1-2-푸터_복덕방-진입-(클릭).md",
+      "original_notion_id": "6800221954bc832b8d9201be10a3ddec",
+      "archived_notion_id": "44602219-54bc-8140-96bc-c5d144ce2a40",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc814096bcc5d144ce2a40?pvs=204",
+      "original_sha256": "d896246af318290f15660994000bd9a79c2a35569b385300dfd9ce91466b720b",
+      "archive_sha256": "a61e9a14a3ba2ceb8428fedb3680546e96d8205abe2dcfa5dd93d01a02be8834",
+      "status": "historical_reference",
+      "image_references": 1
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/2-1-복덕방-목록_방-카드-(클릭)---추가된-로깅.md",
+      "archive_path": "_archive/real-estate-legacy/2-1-복덕방-목록_방-카드-(클릭)---추가된-로깅.md",
+      "original_notion_id": "f3f0221954bc83d0b49d81a68a5988ff",
+      "archived_notion_id": "44602219-54bc-8108-8dd7-e38173a62566",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc81088dd7e38173a62566?pvs=204",
+      "original_sha256": "419b53cd5a1228f33996e3b77349352028dbc452cc63dab929262d79a7069809",
+      "archive_sha256": "7d11d23f0375871976341c06496d1e9323a880baaef769d9e9e7630bc089ac00",
+      "status": "historical_reference",
+      "image_references": 1
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/2-2-복덕방-목록_검색창-클릭.md",
+      "archive_path": "_archive/real-estate-legacy/2-2-복덕방-목록_검색창-클릭.md",
+      "original_notion_id": "2320221954bc83a0b7b2819e9b0099e8",
+      "archived_notion_id": "44602219-54bc-818b-9f04-e9960e6ff7fe",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc818b9f04e9960e6ff7fe?pvs=204",
+      "original_sha256": "142e54712d8954736ff2d2d2207da68eb279e543aaa98afec3302916a157a237",
+      "archive_sha256": "18b982327f0ec726ead7ba114b1510f10f5bcb4bd3296d51cfc75f308f20768f",
+      "status": "historical_reference",
+      "image_references": 0
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/2-3-복덕방-목록_검색-실행.md",
+      "archive_path": "_archive/real-estate-legacy/2-3-복덕방-목록_검색-실행.md",
+      "original_notion_id": "27b0221954bc83d480fd812c1a61717e",
+      "archived_notion_id": "44602219-54bc-81f4-bc0d-e99c65506be6",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc81f4bc0de99c65506be6?pvs=204",
+      "original_sha256": "ba2132d71a8c59e16e974afc80d2189de685860910d20f3fc7890c7df91dd643",
+      "archive_sha256": "f2d55030e5e5691232a2062cfc3cc65ce12ce304de2f4527947335a2a0a3fdca",
+      "status": "historical_reference",
+      "image_references": 0
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/2-4-복덕방-목록_추천-검색어-선택.md",
+      "archive_path": "_archive/real-estate-legacy/2-4-복덕방-목록_추천-검색어-선택.md",
+      "original_notion_id": "0bb0221954bc82d4a36581f4f824e83f",
+      "archived_notion_id": "44602219-54bc-81d5-b230-c4b91ee4e255",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc81d5b230c4b91ee4e255?pvs=204",
+      "original_sha256": "724d00333c32f7b8c7819aa21ff6b909f8ffb693e4e9611f4ea7457905c9e836",
+      "archive_sha256": "78c778b1f88ecb6d722f1f388ee74a3382755fe293c2d83eab1960db07e3b370",
+      "status": "historical_reference",
+      "image_references": 0
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/2-5-복덕방-목록_거래-유형-필터-선택.md",
+      "archive_path": "_archive/real-estate-legacy/2-5-복덕방-목록_거래-유형-필터-선택.md",
+      "original_notion_id": "0c90221954bc825b8a3e81003cda3a84",
+      "archived_notion_id": "44602219-54bc-81bf-9218-f7582285dbe9",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc81bf9218f7582285dbe9?pvs=204",
+      "original_sha256": "5dd0d9bb5749d73bfd10b4c8c1588a79858444c7366f84b4475d16e19d738a88",
+      "archive_sha256": "839dfab6cdd72c0f16e33c4f92da021f138b9dce91102beec306b291d6c70cae",
+      "status": "historical_reference",
+      "image_references": 0
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/2-6-복덕방-목록_지도-묶음-마커-클릭.md",
+      "archive_path": "_archive/real-estate-legacy/2-6-복덕방-목록_지도-묶음-마커-클릭.md",
+      "original_notion_id": "fe50221954bc821db23a01319250d1ea",
+      "archived_notion_id": "44602219-54bc-8168-8c5b-c335d4e16655",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc81688c5bc335d4e16655?pvs=204",
+      "original_sha256": "5f461737f839c3cd0b9468e161df8389937b533593ded421f16ca1dc7e507ad4",
+      "archive_sha256": "0d272c530c9cdef73c7978f82b1f4be5ed857acfecf17c95d2a6f19a813d9571",
+      "status": "historical_reference",
+      "image_references": 0
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/2-7-복덕방-목록_지도-확대·축소-버튼-클릭.md",
+      "archive_path": "_archive/real-estate-legacy/2-7-복덕방-목록_지도-확대·축소-버튼-클릭.md",
+      "original_notion_id": "6e70221954bc832bbf2501a6326bdfed",
+      "archived_notion_id": "44602219-54bc-8112-86be-ebef78c5e083",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc811286beebef78c5e083?pvs=204",
+      "original_sha256": "5f397adb25e4ea302572604fc5c31d2c5246a95c169afe197a3f881fab287613",
+      "archive_sha256": "cdffd5b2cb859581a521314c523b389f89b6ef95a443f9cd8915baae3d3922a2",
+      "status": "historical_reference",
+      "image_references": 0
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/3-1-복덕방-상세_사진-넘기기-(클릭)---추가된-로깅.md",
+      "archive_path": "_archive/real-estate-legacy/3-1-복덕방-상세_사진-넘기기-(클릭)---추가된-로깅.md",
+      "original_notion_id": "3af0221954bc82e2947901c8639f7e05",
+      "archived_notion_id": "44602219-54bc-819b-afbf-e52769f46a52",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc819bafbfe52769f46a52?pvs=204",
+      "original_sha256": "899bb97bff0e4cc5fd550988e98094ed3cfb498d9058ec2ed42d4c38f9d4e970",
+      "archive_sha256": "a19a6212559a8b439bd27f374b93dca89b882a6b9a26a90038a6cf11c8666a71",
+      "status": "historical_reference",
+      "image_references": 1
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/3-2-복덕방-상세_사진-크게-보기-클릭.md",
+      "archive_path": "_archive/real-estate-legacy/3-2-복덕방-상세_사진-크게-보기-클릭.md",
+      "original_notion_id": "a350221954bc83d89009013cefd1f9fa",
+      "archived_notion_id": "44602219-54bc-8103-bf3a-d52e21a8a21d",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc8103bf3ad52e21a8a21d?pvs=204",
+      "original_sha256": "983f2f17eaeb182462672b8e085495fc305333e691f2211f6a11be3f68c22c39",
+      "archive_sha256": "e48209049bfdb0cc0611926884f4a4cb89ce12e23547200c07707288696fbb14",
+      "status": "historical_reference",
+      "image_references": 0
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/3-3-복덕방-확대-사진_이전·다음-클릭.md",
+      "archive_path": "_archive/real-estate-legacy/3-3-복덕방-확대-사진_이전·다음-클릭.md",
+      "original_notion_id": "f6a0221954bc8202a72b0172a7b184d6",
+      "archived_notion_id": "44602219-54bc-8150-addc-fd9d830f5f8c",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc8150addcfd9d830f5f8c?pvs=204",
+      "original_sha256": "8185ed3ca21596543d29b3a328a80c6d7050d6f6fbbd6ccb65ed42e7b96269a2",
+      "archive_sha256": "f2abbe6b9173742429fddab2b991d074afbea3d06e31c0ae2074bda7970f0ce8",
+      "status": "historical_reference",
+      "image_references": 0
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/3-4-복덕방-확대-사진_닫기-클릭.md",
+      "archive_path": "_archive/real-estate-legacy/3-4-복덕방-확대-사진_닫기-클릭.md",
+      "original_notion_id": "2df0221954bc834f97e7811101f52523",
+      "archived_notion_id": "44602219-54bc-817e-9acc-c72cfb14e10e",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc817e9accc72cfb14e10e?pvs=204",
+      "original_sha256": "992cf2b9471bf8d2d020795b76a4903ca4ebf04e19044a01052c347698649396",
+      "archive_sha256": "66d4ad03654558e1149670a5cc3e9938779c1ba0c5eff4c5b87ceae3e9138af9",
+      "status": "historical_reference",
+      "image_references": 0
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/4-1-복덕방-목록_데이터-조회-오류-안내-노출.md",
+      "archive_path": "_archive/real-estate-legacy/4-1-복덕방-목록_데이터-조회-오류-안내-노출.md",
+      "original_notion_id": "3150221954bc837ab723815697d0945a",
+      "archived_notion_id": "44602219-54bc-81d8-81dc-ee8d26172dde",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc81d881dcee8d26172dde?pvs=204",
+      "original_sha256": "fda35fcc0eb57c756c4edee5e74d8ba5c41c8dd95db09edc2f31d760469beedb",
+      "archive_sha256": "ea9c5ee27862ac10505a13fdc4cef03fbadd7d98022085172f30625409dc70eb",
+      "status": "unconfirmed_legacy_draft",
+      "image_references": 0
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/4-2-복덕방-목록_오류-다시-시도하기-클릭.md",
+      "archive_path": "_archive/real-estate-legacy/4-2-복덕방-목록_오류-다시-시도하기-클릭.md",
+      "original_notion_id": "2020221954bc83c78219016cc4549a98",
+      "archived_notion_id": "44602219-54bc-81e4-b25c-f25f60ae59df",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc81e4b25cf25f60ae59df?pvs=204",
+      "original_sha256": "140668e4f708e3839cbfc97f9a99b2c4b32591303e90e5b37a89b7abebe5634a",
+      "archive_sha256": "3029456313cf99d846dcf991149004a3607e55e01042297e9d6938f56f230626",
+      "status": "unconfirmed_legacy_draft",
+      "image_references": 0
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/4-3-복덕방-목록_검색-결과-없음-안내-노출.md",
+      "archive_path": "_archive/real-estate-legacy/4-3-복덕방-목록_검색-결과-없음-안내-노출.md",
+      "original_notion_id": "9190221954bc838db8ee81cda15f812e",
+      "archived_notion_id": "44602219-54bc-81eb-a1bd-cb50c77ae131",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc81eba1bdcb50c77ae131?pvs=204",
+      "original_sha256": "ddd16ec093d2a018c5fce0692e9b6e3de3b3e6f6a4fe93b9b0704029c22e2ed3",
+      "archive_sha256": "7ce0ca018a3d97941abc2a4e9696fa05f9839d0cb9273e6548946b033ba4b12b",
+      "status": "unconfirmed_legacy_draft",
+      "image_references": 0
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/4-4-복덕방-목록_검색-결과-없음에서-돌아가기-클릭.md",
+      "archive_path": "_archive/real-estate-legacy/4-4-복덕방-목록_검색-결과-없음에서-돌아가기-클릭.md",
+      "original_notion_id": "a5d0221954bc82d3bfd3813293b484d6",
+      "archived_notion_id": "44602219-54bc-81d2-8458-c734a6cbe188",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc81d28458c734a6cbe188?pvs=204",
+      "original_sha256": "d5b54e8374d5db958a310b6f7fe68ad1f80719241ce867e0860afc19c803571b",
+      "archive_sha256": "01f386c9b979d69ec542c2e46992a802d0bf439bece4ce9d091ea8db74c2c71b",
+      "status": "unconfirmed_legacy_draft",
+      "image_references": 0
+    },
+    {
+      "original_path": "event-log/22-복덕방-레거시/[레거시]-1-3-햄버거_복덕방-진입-(클릭).md",
+      "archive_path": "_archive/real-estate-legacy/[레거시]-1-3-햄버거_복덕방-진입-(클릭).md",
+      "original_notion_id": "e950221954bc8290b4338129a7a4e1b8",
+      "archived_notion_id": "44602219-54bc-81ce-9931-cefb0d64142c",
+      "archived_notion_url": "https://app.notion.com/p/4460221954bc81ce9931cefb0d64142c?pvs=204",
+      "original_sha256": "bc7c306ce2553ca9eff3c2604ee6e5a04121ed5c21c7b413e1d3f7de0430cefc",
+      "archive_sha256": "3ed6d9f698f7b3dc10384f1097e5eec61a7ead98864b9610cd0bb417d87d10e9",
+      "status": "historical_reference",
+      "image_references": 0
+    }
+  ]
+}
