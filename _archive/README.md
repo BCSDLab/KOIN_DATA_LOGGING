@@ -16,3 +16,5 @@
 - [현재 Notion 원본 755개·이미지 전체 대조](live-notion-validation.md)
 
 - [빈 사진 구간·레거시 표시 정리](presentation-cleanup.md)
+
+- [복덕방 과거 원문 18개](real-estate-legacy/README.md): 현행과 분리한 보관본이며, 미확정 초안 4개를 구분합니다.
