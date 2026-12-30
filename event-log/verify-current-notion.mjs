@@ -104,7 +104,7 @@ export function verifyCurrent(root,{imageCache}={}){
    const s=item.source,m=item.manifest,previous=sourceMap.get(s.id);
    const at=pages.findIndex(p=>p.notion_id===s.id);
    const valid=Boolean(previous&&at>=0&&m.notion_id===s.id&&m.path===pages[at].path&&
-    s.title===previous.title&&s.service===previous.service&&s.url===previous.url&&
+    (s.title===previous.title||(s.title==='[레거시] '+previous.title&&m.title===s.title&&s.properties?.['상태']==='레거시'))&&s.service===previous.service&&s.url===previous.url&&
     s.original_body&&!updatedIds.has(s.id));
    check(valid,'Invalid current page update identity '+s.id);
    if(!valid)continue;

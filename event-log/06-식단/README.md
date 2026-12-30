@@ -8,10 +8,6 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 
 | 명세 | 플랫폼 | Notion |
 | --- | --- | --- |
-| [1-4.메인_식단_B코너_클릭](1-4.%EB%A9%94%EC%9D%B8_%EC%8B%9D%EB%8B%A8_B%EC%BD%94%EB%84%88_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/63c0221954bc8244a74481cf49b740ef) |
-| [1-5.메인_식단_C코너_클릭](1-5.%EB%A9%94%EC%9D%B8_%EC%8B%9D%EB%8B%A8_C%EC%BD%94%EB%84%88_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/ef50221954bc8279a0930195d183fd59) |
-| [1-6.메인_식단_능수관_클릭](1-6.%EB%A9%94%EC%9D%B8_%EC%8B%9D%EB%8B%A8_%EB%8A%A5%EC%88%98%EA%B4%80_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/6cb0221954bc826cb25d814b5def4f6e) |
-| [1-7.메인_식단_2캠퍼스_클릭](1-7.%EB%A9%94%EC%9D%B8_%EC%8B%9D%EB%8B%A8_2%EC%BA%A0%ED%8D%BC%EC%8A%A4_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/e180221954bc83f7928f0130c04c1dbb) |
 | [1. 품절 제보 버튼_식단 진입](1.-%ED%92%88%EC%A0%88-%EC%A0%9C%EB%B3%B4-%EB%B2%84%ED%8A%BC_%EC%8B%9D%EB%8B%A8-%EC%A7%84%EC%9E%85.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/f130221954bc82869d1801c00916d5d2) |
 | [2-1. 헤더_식단_클릭](2-1.-%ED%97%A4%EB%8D%94_%EC%8B%9D%EB%8B%A8_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/f910221954bc8272a94c01214f79c69d) |
 | [2-2. 푸터_식단_클릭](2-2.-%ED%91%B8%ED%84%B0_%EC%8B%9D%EB%8B%A8_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/94a0221954bc8259b72881253ad084f0) |
@@ -44,3 +40,7 @@ Notion 기준 페이지와 이미지·과거/새 로깅 구간을 함께 옮긴 
 | [[레거시] 1-3.메인_식단_A코너_클릭 (레거시)](1-3.%EB%A9%94%EC%9D%B8_%EC%8B%9D%EB%8B%A8_A%EC%BD%94%EB%84%88_%ED%81%B4%EB%A6%AD-%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/3480221954bc83b6b1fc8153afb62f05) |
 | [[레거시] 2-3. 햄버거_식단_클릭 (레거시)](2-3.-%ED%96%84%EB%B2%84%EA%B1%B0_%EC%8B%9D%EB%8B%A8_%ED%81%B4%EB%A6%AD-%28%EB%A0%88%EA%B1%B0%EC%8B%9C%29.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/ebc0221954bc834e9ab381b45b95ffca) |
 | [[레거시] 메인_식단_더보기버튼_클릭(확인필요)](%5B%EB%A0%88%EA%B1%B0%EC%8B%9C%5D-%EB%A9%94%EC%9D%B8_%EC%8B%9D%EB%8B%A8_%EB%8D%94%EB%B3%B4%EA%B8%B0%EB%B2%84%ED%8A%BC_%ED%81%B4%EB%A6%AD%28%ED%99%95%EC%9D%B8%ED%95%84%EC%9A%94%29.md) | ANDROID, IOS | [원문](https://app.notion.com/p/42a0221954bc826ca46e0103871c84da) |
+| [[레거시] 1-4.메인_식단_B코너_클릭](1-4.%EB%A9%94%EC%9D%B8_%EC%8B%9D%EB%8B%A8_B%EC%BD%94%EB%84%88_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/63c0221954bc8244a74481cf49b740ef) |
+| [[레거시] 1-5.메인_식단_C코너_클릭](1-5.%EB%A9%94%EC%9D%B8_%EC%8B%9D%EB%8B%A8_C%EC%BD%94%EB%84%88_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/ef50221954bc8279a0930195d183fd59) |
+| [[레거시] 1-6.메인_식단_능수관_클릭](1-6.%EB%A9%94%EC%9D%B8_%EC%8B%9D%EB%8B%A8_%EB%8A%A5%EC%88%98%EA%B4%80_%ED%81%B4%EB%A6%AD.md) | ANDROID, IOS, WEB | [원문](https://app.notion.com/p/6cb0221954bc826cb25d814b5def4f6e) |
+| [[레거시] 1-7.메인_식단_2캠퍼스_클릭](1-7.%EB%A9%94%EC%9D%B8_%EC%8B%9D%EB%8B%A8_2%EC%BA%A0%ED%8D%BC%EC%8A%A4_%ED%81%B4%EB%A6%AD.md) | WEB | [원문](https://app.notion.com/p/e180221954bc83f7928f0130c04c1dbb) |
